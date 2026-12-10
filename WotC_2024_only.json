@@ -128340,6 +128340,20 @@
               "description": "When either you hit a target with an attack roll using a magic weapon or your Steel Defender hits a target, you can channel magical energy through the strike to create one of the following effects:\n\nDestructive Energy. The target takes an extra 2d6 Force damage.\n\nRestorative Energy. Choose one creature or object you can see within 30 feet of the target. Healing energy flows into the chosen recipient, restoring 2d6 Hit Points to it.\n\nYou can use this energy a number of times equal to your Intelligence modifier (minimum of once), but you can do so no more than once per turn. You regain all expended uses when you finish a Long Rest.",
               "source": "Eberron: Forge of the Artificer p. 19",
               "subclass": "sc_artificer_battle_smith",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "arcane_jolt",
+                  "label": "Arcane Jolt",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all"
+                }
+              ],
               "scalingRolls": [
                 {
                   "description": "Extra Force Damage",
@@ -128358,7 +128372,7 @@
                 },
                 {
                   "description": "Heal",
-                  "level": 9,
+                  "level": 15,
                   "formula": "4d6"
                 }
               ],
@@ -128383,11 +128397,6 @@
               "name": "Replicate Armor",
               "uses": 1,
               "subclass": "sc_artificer_armorer"
-            },
-            {
-              "name": "Arcane Jolt",
-              "uses": 5,
-              "subclass": "sc_artificer_battle_smith"
             }
           ]
         },
