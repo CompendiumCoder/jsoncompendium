@@ -7418,6 +7418,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -10995,6 +10996,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "R",
         "properties": [
+          "M",
           "F",
           "V"
         ]
@@ -16881,6 +16883,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -20040,6 +20043,7 @@
         "damage": "3d12",
         "damageType": "S",
         "properties": [
+          "M",
           "H",
           "2H"
         ]
@@ -20468,6 +20472,7 @@
         "damage": "2d6",
         "damageType": "B",
         "properties": [
+          "M",
           "H",
           "2H"
         ]
@@ -21987,6 +21992,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -24821,7 +24827,7 @@
       "rarity": "uncommon",
       "magical": true,
       "weight": 4,
-      "proficiency": "martial, mace",
+      "proficiency": "simple, mace",
       "weapon": {
         "damage": "1d6",
         "damageType": "B"
@@ -24852,7 +24858,7 @@
       "rarity": "uncommon",
       "magical": true,
       "weight": 4,
-      "proficiency": "martial, mace",
+      "proficiency": "simple, mace",
       "weapon": {
         "damage": "1d6",
         "damageType": "B"
@@ -25864,6 +25870,7 @@
       "weight": 2,
       "proficiency": "martial, war pick",
       "weapon": {
+        "properties": ["M"],
         "damage": "1d8",
         "damageType": "P"
       },
@@ -26476,6 +26483,7 @@
         "damageType": "B",
         "range": "20/60",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -28318,6 +28326,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -29623,6 +29632,7 @@
         "damage": "1d12",
         "damageType": "S",
         "properties": [
+          "M",
           "H",
           "2H"
         ]
@@ -29698,6 +29708,7 @@
         "damage": "1d6",
         "damageType": "P",
         "properties": [
+          "M",
           "F",
           "L"
         ]
@@ -41783,6 +41794,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "B",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -42814,6 +42826,7 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
+          "M",
           "V"
         ]
       },
@@ -47707,6 +47720,7 @@
         "damage": "2d6",
         "damageType": "S",
         "properties": [
+          "M",
           "H",
           "2H"
         ]
@@ -51109,6 +51123,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Acererak fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -51473,6 +51488,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -51684,6 +51700,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dracolich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -51881,6 +51898,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -52094,6 +52112,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -52293,6 +52312,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -52695,6 +52715,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -52881,6 +52902,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -53374,6 +53396,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dracolich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -53572,6 +53595,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -53775,6 +53799,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -53941,6 +53966,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -54108,6 +54134,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -54407,6 +54434,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Aerisi fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -57659,6 +57687,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Alustriel fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -58004,6 +58033,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Alyxian fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -58204,6 +58234,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Alyxian fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -58372,6 +58403,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Alyxian fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -58667,6 +58699,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Alyxian fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -59139,6 +59172,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the assassin fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -59760,6 +59794,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -61290,6 +61325,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -61508,6 +61544,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -61872,6 +61909,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -62070,6 +62108,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon turtle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -62288,6 +62327,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -62494,6 +62534,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -62685,6 +62726,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -62893,6 +62935,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -63091,6 +63134,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the sea serpent fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -63265,6 +63309,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -63436,6 +63481,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -63616,6 +63662,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -66900,6 +66947,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Aphemia fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -67741,6 +67789,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Arasta fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -67962,6 +68011,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the archaic fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -68490,6 +68540,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zariel fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -68874,6 +68925,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the archon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -69514,6 +69566,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Arcturia fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -72750,6 +72803,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Ashtyrranthor fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -72953,6 +73007,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the aspect fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -73170,6 +73225,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the aspect fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -73631,6 +73687,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Asteria fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -73809,6 +73866,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the spider fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -74064,6 +74122,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the astral dreadnought fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -74232,6 +74291,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dreadnought fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -75941,6 +76001,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Aurelia fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -76139,6 +76200,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day in This Form)",
+          "tracking": "legendary_resistance",
           "description": "If Auril fails a saving throw, she can choose to succeed instead."
         },
         {
@@ -76349,6 +76411,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day in This Form)",
+          "tracking": "legendary_resistance",
           "description": "If Auril fails a saving throw, she can choose to succeed instead."
         },
         {
@@ -76569,6 +76632,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (1/Day in This Form)",
+          "tracking": "legendary_resistance",
           "description": "If Auril fails a saving throw, she can choose to succeed instead."
         },
         {
@@ -76726,6 +76790,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Aurinax fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -76908,6 +76973,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Aurnozci fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -80829,6 +80895,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Bael fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -81054,6 +81121,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Bael fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -81246,6 +81314,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the baernaloth fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -81697,6 +81766,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Bak Mei fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -81853,6 +81923,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the bakunawa fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -81989,6 +82060,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the balhannoth fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -82114,6 +82186,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the balhannoth fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -82616,6 +82689,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Baphomet fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -82833,6 +82907,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Baphomet fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -85397,6 +85472,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the wurm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -85537,6 +85613,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Bel fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -85963,6 +86040,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Belashyrra fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -86255,6 +86333,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Beledros fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -88759,6 +88838,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -91492,6 +91572,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -94631,6 +94712,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Borborygmos fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -96541,6 +96623,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -97686,6 +97769,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -100094,6 +100178,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Burney fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -105033,6 +105118,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Charmayne fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -105918,6 +106004,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Chishinix fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -107510,6 +107597,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the spider fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -107781,6 +107869,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -111756,6 +111845,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -112717,6 +112807,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the horror fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -113669,6 +113760,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -113823,6 +113915,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -113991,6 +114084,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -114154,6 +114248,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -114316,6 +114411,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -114471,6 +114567,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cradle fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -115732,6 +115829,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -116263,6 +116361,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -117249,6 +117348,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the titan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -121499,6 +121599,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the deathwolf fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -123350,6 +123451,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Demogorgon fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -123546,6 +123648,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Demogorgon fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -125232,6 +125335,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the lich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -129957,6 +130061,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the shard fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -131802,6 +131907,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragonborn fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -131944,6 +132050,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragonborn fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -132101,6 +132208,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragonborn fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -142634,6 +142742,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dullahan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -144190,6 +144299,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Dyrrn fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -145338,6 +145448,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -146762,6 +146873,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the elder brain fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -146957,6 +147069,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the elder brain fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -147166,6 +147279,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -147794,6 +147908,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the tempest fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -147953,6 +148068,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the tempest fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -148406,6 +148522,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the lich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -149503,6 +149620,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Ember fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -150268,6 +150386,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -150627,6 +150746,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the cluster fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -151104,6 +151224,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the infiltrator fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -152722,6 +152843,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Euryale fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -153318,6 +153440,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Exethanter fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -154565,6 +154688,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Ezzat fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -156787,6 +156911,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the false lich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -157277,6 +157402,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the hag fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -158329,6 +158455,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Felgolos fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -161822,6 +161949,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -166708,6 +166836,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the fomorian fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -166896,6 +167025,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the Forest Master fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -168056,6 +168186,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Fraz-Urb'luu fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -168282,6 +168413,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Fraz-Urb'luu fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -168729,6 +168861,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the froghemoth fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -169410,6 +169543,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -171096,6 +171230,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Galazeth fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -172097,6 +172232,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Galvan fails a saving throw while wearing the Blue Dragon Mask, he can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -172622,6 +172758,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Gar fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -172801,6 +172938,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Gar fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -174379,6 +174517,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Geryon fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -174597,6 +174736,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Geryon fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -175140,6 +175280,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the ghost dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -178808,6 +178949,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giff fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -180521,6 +180663,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the githyanki fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -180982,6 +181125,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the githzerai fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -182991,6 +183135,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Glyster fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -184836,6 +184981,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -185973,6 +186119,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the Goose Mother fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -187585,6 +187732,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Graz'zt fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -187796,6 +187944,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Graz'zt fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -188283,6 +188432,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -188448,6 +188598,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the emissary fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -189054,6 +189205,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -189573,6 +189725,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Gremorly fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -190040,6 +190193,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the champion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -190208,6 +190362,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the champion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -190378,6 +190533,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the champion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -194493,6 +194649,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Halaster fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -196391,6 +196548,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Harshnag fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -196694,6 +196852,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Hashutu fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -198581,6 +198740,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistances (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the hertilod fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -198917,6 +199077,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the hexton fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -199104,6 +199265,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the medusa fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -199939,6 +200101,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the high fae fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -200097,6 +200260,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -201816,6 +201980,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the hollow dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -204241,6 +204406,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Hulgaz fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -205055,6 +205221,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Hutijin fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -205310,6 +205477,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Hutijin fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -206526,6 +206694,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Hythonia fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -207839,6 +208008,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Iggwilv fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -208083,6 +208253,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the illithilich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -208987,6 +209158,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Imix fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -212712,6 +212884,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -213315,6 +213488,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Isperia fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -214018,6 +214192,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Iymrith fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -214223,6 +214398,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Iymrith fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -214398,6 +214574,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Iymrith fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -214708,6 +214885,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the jabberwock fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -216055,6 +216233,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Jarad fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -216735,6 +216914,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Jarlaxle fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -218541,6 +218721,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Juiblex fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -218757,6 +218938,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Juiblex fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -221702,6 +221884,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Kas fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -222248,6 +222431,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Kaylan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -223801,6 +223985,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Keresta fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -224647,6 +224832,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the ki-rin fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -224897,6 +225083,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the ki-rin fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -225746,6 +225933,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the King of Feathers fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -226347,6 +226535,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Klauth fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -228749,6 +228938,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the kolyarut fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -229467,6 +229657,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Kostchtchie fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -232062,6 +232253,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Illmarrow fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -234348,6 +234540,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Lazav fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -235560,6 +235753,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the emissary fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -235930,6 +236124,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the leviathan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -236083,6 +236278,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the leviathan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -236352,6 +236548,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Lhammaruntosz fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -236749,6 +236946,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the lich fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -240330,6 +240528,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Soth fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -241729,6 +241928,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "When the loup garou fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -245931,6 +246131,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Malaxxix fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -247573,6 +247774,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Marlos fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -248064,6 +248266,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the marut fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -248209,6 +248412,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the marut fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -250147,6 +250351,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the maw of Sekolah fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -253821,6 +254026,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Miirym fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -254337,6 +254543,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the mind flayer fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -256681,6 +256888,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Miska fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -258046,6 +258254,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Moloch fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -258293,6 +258502,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Moloch fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -258626,6 +258836,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the molydeus fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -258830,6 +259041,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the molydeus fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -259623,6 +259835,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the peryton fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -261809,6 +262022,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Muiral fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -265536,6 +265750,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the necrichor fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -269693,6 +269908,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance 2/Day",
+          "tracking": "legendary_resistance",
           "description": "If the beast fails a saving throw, it can choose to succeed instead."
         },
         {
@@ -271818,6 +272034,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Nintra fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -271999,6 +272216,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Niv-Mizzet fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -273400,6 +273618,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Nurvureem fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -274920,6 +275139,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the ghost fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -276873,6 +277093,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Ogrémoch fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -277607,6 +277828,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Olhydra fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -278966,6 +279188,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the Oracle fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -280182,6 +280405,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Orcus fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -280381,6 +280605,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Orcus fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -280970,6 +281195,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Orinix fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -282820,6 +283046,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the corrupter fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -285306,6 +285533,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Pazrodine fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -287047,6 +287275,7 @@
         {
           "id": "action_5",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the phoenix fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -287207,6 +287436,7 @@
         {
           "id": "action_6",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the phoenix fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -288107,6 +288337,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the incarnate fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -288999,6 +289230,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Polukranos fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -295635,6 +295867,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Rak Tulkhesh fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -295846,6 +296079,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Rakdos fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -297833,6 +298067,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -301913,6 +302148,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the refraction fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -302946,6 +303182,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the impaler fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -303095,6 +303332,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the juggernaut fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -303255,6 +303493,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the slasher fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -303762,6 +304001,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Renwick fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -303995,6 +304235,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Rerak fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -304889,6 +305130,7 @@
         {
           "id": "action_6",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Rezmir fails a saving throw while wearing the Black Dragon Mask, she can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -306481,6 +306723,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the riverine fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -308436,6 +308679,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Runara fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -308993,6 +309237,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "When Ruxithid fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -311467,6 +311712,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Sandesyl fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -311638,6 +311884,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Sangora fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -312054,6 +312301,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -313680,6 +313928,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -313866,6 +314115,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -314040,6 +314290,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -314234,6 +314485,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -314432,6 +314684,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -314621,6 +314874,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (6/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the scion fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 6,
@@ -317618,6 +317872,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "While wearing the Mask of the Dragon Queen, if Severin fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -319124,6 +319379,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Shadrix fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -321271,6 +321527,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Shemeshka fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -322345,6 +322602,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Sholeh fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -323111,6 +323369,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the sibriex fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -323310,6 +323569,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the sibriex fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -323684,6 +323944,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -327929,6 +328190,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the skull lord fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -328143,6 +328405,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the skull lord fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -328986,6 +329249,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Slarkrethel fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -332853,6 +333117,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the specter fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -335766,6 +336031,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -339621,6 +339887,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -340650,6 +340917,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -340934,6 +341202,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the giant fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -341323,6 +341592,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Strahd fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -341779,6 +342049,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Strahd fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -342490,6 +342761,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Sul Khatesh fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -347559,6 +347831,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Tanazir fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -348271,6 +348544,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Var fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -348484,6 +348758,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Tasha fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -349221,6 +349496,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the hart fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -349381,6 +349657,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the spirit fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -350807,6 +351084,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Themberchaud fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -352594,6 +352872,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Thousand Teeth fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -353861,6 +354140,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Tiamat fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -354661,6 +354941,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Titivilus fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -356327,6 +356608,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -360616,6 +360898,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the amalgam fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -360892,6 +361175,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Tromokratis fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -361116,6 +361400,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Trostani fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -362950,6 +363235,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the dragon fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -366194,6 +366480,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Valindra fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -366975,6 +367262,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the vampire fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -367212,6 +367500,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the vampire fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -367581,6 +367870,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the statue fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -368084,6 +368374,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (2/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Vanifer fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 2,
@@ -369068,6 +369359,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance 5/Day",
+          "tracking": "legendary_resistance",
           "description": "If Vecna fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -369323,6 +369615,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (5/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Vecna fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 5,
@@ -370305,6 +370598,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the veiled presence fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -370866,6 +371160,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Velomachus fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -371816,6 +372111,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Verminaard fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -373939,6 +374235,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Voalsh fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -375659,6 +375956,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the colossus fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -380079,6 +380377,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (4/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the greatwyrm fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 4,
@@ -381213,6 +381512,7 @@
         {
           "id": "action_4",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Windfall fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -382192,6 +382492,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the witchkite fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -387714,6 +388015,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Yan-C-Bin fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -388147,6 +388449,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Yeenoghu fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -388342,6 +388645,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Yeenoghu fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -388645,6 +388949,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (1/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Yestabrod fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 1,
@@ -389397,6 +389702,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Ygorl fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -396522,6 +396828,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the zaratan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -396709,6 +397016,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the zaratan fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -397066,6 +397374,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zariel fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -397280,6 +397589,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zariel fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -397754,6 +398064,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zegana fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -399541,6 +399852,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If the zodar fails a saving throw, it can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -399890,6 +400202,7 @@
         {
           "id": "action_3",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zorak fails a saving throw, he can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -400698,6 +401011,7 @@
         {
           "id": "action_1",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zuggtmoy fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -400898,6 +401212,7 @@
         {
           "id": "action_2",
           "name": "Legendary Resistance (3/Day)",
+          "tracking": "legendary_resistance",
           "description": "If Zuggtmoy fails a saving throw, she can choose to succeed instead.",
           "recharge": {
             "uses": 3,
@@ -401310,8 +401625,8 @@
                   "type": "attack",
                   "mode": "bonus_damage",
                   "amount": {
-                    "kind": "named_progression",
-                    "key": "barbarian_rage_damage"
+                    "kind": "level_table",
+                    "rows": [{"level": 1, "value": 2}, {"level": 9, "value": 3}, {"level": 16, "value": 4}]
                   },
                   "gate": {
                     "duration": "while_raging",
@@ -401353,6 +401668,7 @@
             {
               "id": "cf_barbarian_1_unarmored_defense",
               "name": "Unarmored Defense",
+              "stacking": {"group": "unarmored-defense"},
               "description": "While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.",
               "source": "Player's Handbook (2014) p. 48",
               "resolution": "automatic",
@@ -401379,6 +401695,7 @@
           "resources": [
             {
               "name": "Rage",
+              "spendCondition": "rage",
               "uses": 2,
               "recovery": "long_rest"
             }
@@ -401596,6 +401913,55 @@
             {
               "id": "cf_barbarian_3_divine_fury_path_of_the_zealot",
               "name": "Divine Fury (Path of the Zealot)",
+              "bonusDamage": {
+                "name": "Divine Fury",
+                "usage": "First qualifying hit on each of your turns",
+                "appliesTo": "Weapon or Unarmed Strike",
+                "damageType": "Necrotic or Radiant (chosen when you gain the feature)",
+                "requiredCondition": "rage",
+                "rolls": [
+                  {
+                    "level": 3,
+                    "formula": "1d6+1"
+                  },
+                  {
+                    "level": 4,
+                    "formula": "1d6+2"
+                  },
+                  {
+                    "level": 6,
+                    "formula": "1d6+3"
+                  },
+                  {
+                    "level": 8,
+                    "formula": "1d6+4"
+                  },
+                  {
+                    "level": 10,
+                    "formula": "1d6+5"
+                  },
+                  {
+                    "level": 12,
+                    "formula": "1d6+6"
+                  },
+                  {
+                    "level": 14,
+                    "formula": "1d6+7"
+                  },
+                  {
+                    "level": 16,
+                    "formula": "1d6+8"
+                  },
+                  {
+                    "level": 18,
+                    "formula": "1d6+9"
+                  },
+                  {
+                    "level": 20,
+                    "formula": "1d6+10"
+                  }
+                ]
+              },
               "description": "Starting when you choose this path at 3rd level, you can channel divine fury into your weapon strikes. While you're raging, the first creature you hit on each of your turns with a weapon attack takes extra damage equal to 1d6 + half your barbarian level. The extra damage is necrotic or radiant; you choose the type of damage when you gain this feature.",
               "source": "Xanathar's Guide to Everything p. 11",
               "resolution": "mixed",
@@ -401703,6 +402069,7 @@
           "resources": [
             {
               "name": "Rage",
+              "spendCondition": "rage",
               "uses": 3,
               "recovery": "long_rest"
             }
@@ -401718,6 +402085,7 @@
             {
               "id": "cf_barbarian_5_extra_attack",
               "name": "Extra Attack",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 49",
               "resolution": "manual",
@@ -401917,6 +402285,7 @@
           "resources": [
             {
               "name": "Rage",
+              "spendCondition": "rage",
               "uses": 4,
               "recovery": "long_rest"
             }
@@ -402146,6 +402515,7 @@
           "resources": [
             {
               "name": "Rage",
+              "spendCondition": "rage",
               "uses": 5,
               "recovery": "long_rest"
             }
@@ -402361,6 +402731,7 @@
           "resources": [
             {
               "name": "Rage",
+              "spendCondition": "rage",
               "uses": 6,
               "recovery": "long_rest"
             }
@@ -402525,6 +402896,24 @@
                   "type": "resource_grant",
                   "resourceKey": "bardic_inspiration",
                   "label": "Bardic Inspiration",
+                  "displayRolls": [
+                    {
+                      "level": 1,
+                      "formula": "d6"
+                    },
+                    {
+                      "level": 5,
+                      "formula": "d8"
+                    },
+                    {
+                      "level": 10,
+                      "formula": "d10"
+                    },
+                    {
+                      "level": 15,
+                      "formula": "d12"
+                    }
+                  ],
                   "max": {
                     "kind": "ability_mod",
                     "ability": "cha",
@@ -403048,6 +403437,7 @@
             {
               "id": "cf_bard_6_extra_attack_college_of_valor",
               "name": "Extra Attack (College of Valor)",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Starting at 6th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 55",
               "resolution": "manual",
@@ -403070,6 +403460,7 @@
             {
               "id": "cf_bard_6_extra_attack_college_of_swords",
               "name": "Extra Attack (College of Swords)",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Starting at 6th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Xanathar's Guide to Everything p. 15",
               "resolution": "manual",
@@ -405220,6 +405611,7 @@
           "resources": [
             {
               "name": "Channel Divinity",
+              "sharedPool": "channel_divinity",
               "uses": 1,
               "recovery": "short_rest"
             }
@@ -405461,6 +405853,7 @@
           "resources": [
             {
               "name": "Channel Divinity",
+              "sharedPool": "channel_divinity",
               "uses": 2,
               "recovery": "short_rest"
             }
@@ -406227,6 +406620,7 @@
           "resources": [
             {
               "name": "Channel Divinity",
+              "sharedPool": "channel_divinity",
               "uses": 3,
               "recovery": "short_rest"
             }
@@ -406427,6 +406821,7 @@
             {
               "id": "cf_druid_1_spellcasting",
               "name": "Spellcasting",
+              "progressionRole": "spellcasting",
               "description": "Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will. See chapter 10 for the general rules of spellcasting and chapter 11 for the druid spell list.\n Cantrips. At 1st level, you know two cantrips of your choice from the druid spell list. You learn additional druid cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Druid table.\n Preparing and Casting Spells. The Druid table shows how many spell slots you have to cast your druid spells of 1st level and higher. To cast one of these druid spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of druid spells that are available for you to cast, choosing from the druid spell list. When you do so, choose a number of druid spells equal to your Wisdom modifier + your druid level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 3rd-level druid, you have four 1st-level and two 2nd-level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st-level spell cure wounds, you can cast it using a 1st-level or 2nd-level slot. Casting the spell doesn't remove it from your list of prepared spells. You can also change your list of prepared spells when you finish a long rest. Preparing a new list of druid spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list. Spellcasting Ability. Wisdom is your spellcasting ability for your druid spells, since your magic draws upon your devotion and attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a druid spell you cast and when making an attack roll with one.\n Spell save DC = 8 + Wisdom modifier + Proficiency Bonus\n Spell attack modifier = Wisdom modifier + Proficiency Bonus\n Ritual Casting. You can cast a druid spell as a ritual if that spell has the ritual tag and you have the spell prepared.\n Spellcasting Focus. You can use a druidic focus as a spellcasting focus for your druid spells",
               "source": "Player's Handbook (2014) p. 64",
               "resolution": "automatic"
@@ -408479,6 +408874,7 @@
             {
               "id": "cf_fighter_5_extra_attack",
               "name": "Extra Attack",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class and to four when you reach 20th level in this class.",
               "source": "Player's Handbook (2014) p. 72",
               "resolution": "manual",
@@ -408809,6 +409205,7 @@
             {
               "id": "cf_fighter_11_extra_attack_2",
               "name": "Extra Attack (2)",
+              "stacking": {"group": "extra-attack", "rank": 2},
               "description": "At 11th level, you can attack three times whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 72",
               "resolution": "manual",
@@ -409211,6 +409608,7 @@
             {
               "id": "cf_fighter_20_extra_attack_3",
               "name": "Extra Attack (3)",
+              "stacking": {"group": "extra-attack", "rank": 3},
               "description": "At 20th level, you can attack four times whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 72",
               "resolution": "manual",
@@ -409250,6 +409648,7 @@
       "choices": [
         {
           "id": "cc_fighter_fighting_style",
+          "replacementKind": "fighting_style",
           "name": "Fighting Style",
           "options": [
             {
@@ -409551,6 +409950,7 @@
             {
               "id": "cf_monk_1_unarmored_defense",
               "name": "Unarmored Defense",
+              "stacking": {"group": "unarmored-defense"},
               "description": "Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.",
               "source": "Player's Handbook (2014) p. 76",
               "resolution": "automatic",
@@ -409976,6 +410376,7 @@
             {
               "id": "cf_monk_5_extra_attack",
               "name": "Extra Attack",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 76",
               "resolution": "manual",
@@ -410772,6 +411173,7 @@
             {
               "id": "cf_paladin_2_spellcasting",
               "name": "Spellcasting",
+              "progressionRole": "spellcasting",
               "description": "By 2nd level, you have learned to draw on divine magic through meditation and prayer to cast spells as a cleric does. See chapter 10 for the general rules of spellcasting and chapter 11 for the paladin spell list.\n Preparing and Casting Spells. The Paladin table shows how many spell slots you have to cast your paladin spells. To cast one of your paladin spells of 1st level or higher, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of paladin spells that are available for you to cast, choosing from the paladin spell list. When you do so, choose a number of paladin spells equal to your Charisma modifier + half your paladin level, rounded down (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 5th-level paladin, you have four 1st-level and two 2nd-level spell slots. With a Charisma of 14, your list of prepared spells can include four spells of 1st or 2nd-level, in any combination. If you prepare the 1st-level spell cure wounds, you can cast it using a 1st-level or a 2nd-level slot. Casting the spell doesn't remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of paladin spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list. Spellcasting Ability. Charisma is your spellcasting ability for your paladin spells, since their power derives from the strength of your convictions. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a paladin spell you cast and when making an attack roll with one.\n Spell save DC = 8 + Charisma modifier + Proficiency Bonus\n Spell attack modifier = Charisma modifier + Proficiency Bonus\n Spellcasting Focus. You can use a holy symbol as a spellcasting focus for your paladin spells.",
               "source": "Player's Handbook (2014) p. 84",
               "resolution": "automatic"
@@ -410789,6 +411191,7 @@
             {
               "id": "cf_paladin_2_fighting_style",
               "name": "Fighting Style",
+              "choiceGroupId": "cc_paladin_fighting_style",
               "description": "At 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take the same Fighting Style option more than once, even if you get to choose again.\n (You can find a list of all fighting styles in ‘Feats’)",
               "source": "Player's Handbook (2014) p. 84",
               "resolution": "automatic"
@@ -411729,6 +412132,7 @@
             },
             {
               "name": "Channel Divinity",
+              "sharedPool": "channel_divinity",
               "uses": 1,
               "recovery": "short_rest"
             }
@@ -411771,6 +412175,7 @@
             {
               "id": "cf_paladin_5_extra_attack",
               "name": "Extra Attack",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 82",
               "resolution": "manual",
@@ -412543,6 +412948,7 @@
       "choices": [
         {
           "id": "cc_paladin_fighting_style",
+          "replacementKind": "fighting_style",
           "name": "Fighting Style",
           "options": [
             {
@@ -412785,6 +413191,7 @@
             {
               "id": "cf_ranger_2_spellcasting",
               "name": "Spellcasting",
+              "progressionRole": "spellcasting",
               "description": "By the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does. See chapter 10 for the general rules of spellcasting and chapter 11 for the ranger spell list.\n Spell Slots. The Ranger table shows how many spell slots you have to cast your ranger spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st-level spell animal friendship and have a 1st-level and a 2nd-level spell slot available, you can cast animal friendship using either slot.\n Spells Known of 1st Level and Higher. You know two 1st-level spells of your choice from the ranger spell list. The Spells Known column of the Ranger table shows when you learn more ranger spells of your choice. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 5th level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the ranger spells you know and replace it with another spell from the ranger spell list, which also must be of a level for which you have spell slots.\n Spellcasting Ability. Wisdom is your spellcasting ability for your ranger spells, since your magic draws on your attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a ranger spell you cast and when making an attack roll with one.\n Spell save DC = 8 + Wisdom modifier + Proficiency Bonus\n Spell attack modifier = Wisdom modifier + Proficiency Bonus\n Ranger Spells Known: Level | Spells Known 1 | - 2 | 2 3 | 3 4 | 3 5 | 4 6 | 4 7 | 5 8 | 5 9 | 6 10 | 6 11 | 7 12 | 7 13 | 8 14 | 8 15 | 9 16 | 9 17 | 10 18 | 10 19 | 11 20 | 11",
               "source": "Player's Handbook (2014) p. 91",
               "resolution": "automatic"
@@ -412792,6 +413199,7 @@
             {
               "id": "cf_ranger_2_fighting_style",
               "name": "Fighting Style",
+              "choiceGroupId": "cc_ranger_fighting_style",
               "description": "At 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.\n (You can find a list of all fighting styles in 'Feats')",
               "source": "Player's Handbook (2014) p. 91",
               "resolution": "automatic"
@@ -413632,6 +414040,7 @@
             {
               "id": "cf_ranger_5_extra_attack",
               "name": "Extra Attack",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (2014) p. 89",
               "resolution": "manual",
@@ -414534,6 +414943,7 @@
       "choices": [
         {
           "id": "cc_ranger_fighting_style",
+          "replacementKind": "fighting_style",
           "name": "Fighting Style",
           "options": [
             {
@@ -414760,6 +415170,54 @@
             {
               "id": "cf_rogue_1_sneak_attack",
               "name": "Sneak Attack",
+              "bonusDamage": {
+                "name": "Sneak Attack",
+                "usage": "Once per turn, qualifying weapon hit",
+                "appliesTo": "Weapon",
+                "damageType": "Weapon damage type",
+                "rolls": [
+                  {
+                    "level": 1,
+                    "formula": "1d6"
+                  },
+                  {
+                    "level": 3,
+                    "formula": "2d6"
+                  },
+                  {
+                    "level": 5,
+                    "formula": "3d6"
+                  },
+                  {
+                    "level": 7,
+                    "formula": "4d6"
+                  },
+                  {
+                    "level": 9,
+                    "formula": "5d6"
+                  },
+                  {
+                    "level": 11,
+                    "formula": "6d6"
+                  },
+                  {
+                    "level": 13,
+                    "formula": "7d6"
+                  },
+                  {
+                    "level": 15,
+                    "formula": "8d6"
+                  },
+                  {
+                    "level": 17,
+                    "formula": "9d6"
+                  },
+                  {
+                    "level": 19,
+                    "formula": "10d6"
+                  }
+                ]
+              },
               "description": "Beginning at 1st level, you know how to strike subtly and exploit a foe's distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a finesse or a ranged weapon. You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll. The amount of the extra damage increases by 1d6 every odd level you gain in this class, to a maximum of 10d6 at 19th level.",
               "source": "Player's Handbook (2014) p. 94",
               "resolution": "mixed",
@@ -415947,6 +416405,7 @@
             {
               "id": "cf_sorcerer_1_spellcasting",
               "name": "Spellcasting",
+              "progressionRole": "spellcasting",
               "description": "An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells. See chapter 10 for the general rules of spellcasting and chapter 11 for the sorcerer spell list.\n Cantrips. At 1st level, you know four cantrips of your choice from the sorcerer spell list. You learn an additional sorcerer cantrip of your choice at 4th level and another at 10th level.\n Spell Slots. The Sorcerer table shows how many spell slots you have to cast your sorcerer spells of 1st level and higher. To cast one of these sorcerer spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st-level spell burning hands and have a 1st-level and a 2nd-level spell slot available, you can cast burning hands using either slot.\n Spells Known of 1st Level and Higher. You know two 1st-level spells of your choice from the sorcerer spell list. You learn an additional sorcerer spell of your choice at each level except 12th, 14th, 16th, 18th, 19th, and 20th. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the sorcerer spells you know and replace it with another spell from the sorcerer spell list, which also must be of a level for which you have spell slots. Spellcasting Ability. Charisma is your spellcasting ability for your sorcerer spells, since the power of your magic relies on your ability to project your will into the world. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a sorcerer spell you cast and when making an attack roll with one.\n Spell save DC = 8 + Charisma modifier + Proficiency Bonus\n Spell attack modifier = Charisma modifier + Proficiency Bonus\n Spellcasting Focus. You can use an arcane focus as a spellcasting focus for your sorcerer spells.\n Sorcerer Spells Known: Level | Spells Known 1 | 2 2 | 3 3 | 4 4 | 5 5 | 6 6 | 7 7 | 8 8 | 9 9 | 10 10 | 11 11 | 12 12 | 12 13 | 13 14 | 13 15 | 14 16 | 14 17 | 15 18 | 15 19 | 15 20 | 15",
               "source": "Player's Handbook (2014) p. 99",
               "resolution": "automatic"
@@ -415973,8 +416432,8 @@
                   "type": "hit_points",
                   "mode": "max_bonus",
                   "amount": {
-                    "kind": "character_level",
-                    "multiplier": 1
+                    "kind": "class_level",
+                    "className": "Sorcerer"
                   }
                 },
                 {
@@ -417623,6 +418082,7 @@
         ]
       },
       "spellcasting": {
+        "prepareNewSpells": false,
         "ability": "cha",
         "list": "sl_warlock",
         "slotRecovery": "short_rest"
@@ -418169,6 +418629,7 @@
               "hidden": true,
               "subclass": "sc_warlock_the_hexblade",
               "effects": [
+                {"type": "attack", "mode": "designate_weapon", "ability": "cha", "designation": "proficient_one_handed"},
                 {
                   "type": "proficiency_grant",
                   "category": "armor",
@@ -418519,6 +418980,7 @@
             {
               "id": "cf_warlock_3_pact_boon_pact_of_the_chain",
               "name": "Pact Boon: Pact of the Chain",
+              "pactBoon": "chain",
               "description": "You learn the find familiar spell and can cast it as a ritual. The spell doesn't count against your number of spells known. When you cast the spell, you can choose one of the normal forms for your familiar or one of the following special forms: imp, pseudodragon, quasit, or sprite. Additionally, when you take the Attack action, you can forgo one of your own attacks to allow your familiar to use its reaction to make one attack of its own.",
               "source": "Player's Handbook (2014) p. 105",
               "resolution": "manual",
@@ -418529,6 +418991,8 @@
             {
               "id": "cf_warlock_3_pact_boon_pact_of_the_blade",
               "name": "Pact Boon: Pact of the Blade",
+              "pactBoon": "blade",
+              "effects": [{"type": "attack", "mode": "designate_weapon", "ability": "cha", "designation": "any"}],
               "description": "You can use your action to create a pact weapon in your empty hand. You can choose the form that this melee weapon takes each time you create it (see chapter 5 for weapon options). You are proficient with it while you wield it. This weapon counts as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage. Your pact weapon disappears if it is more than 5 feet away from you for 1 minute or more. It also disappears if you use this feature again, if you dismiss the weapon (no action required), or if you die. You can transform one magic weapon into your pact weapon by performing a special ritual while you hold the weapon. You perform the ritual over the course of 1 hour, which can be done during a short rest. You can then dismiss the weapon, shunting it into an extradimensional space, and it appears whenever you create your pact weapon thereafter. You can't affect an artifact or a sentient weapon in this way. The weapon ceases being your pact weapon if you die, if you perform the 1-hour ritual on a different weapon, or if you use a 1-hour ritual to break your bond to it. The weapon appears at your feet if it is in the extradimensional space when the bond breaks.",
               "source": "Player's Handbook (2014) p. 105",
               "resolution": "manual",
@@ -418539,6 +419003,7 @@
             {
               "id": "cf_warlock_3_pact_boon_pact_of_the_tome",
               "name": "Pact Boon: Pact of the Tome",
+              "pactBoon": "tome",
               "description": "Your patron gives you a grimoire called a Book of Shadows. When you gain this feature, choose three cantrips from any class's spell list. The cantrips do not need to be from the same spell list. While the book is on your person, you can cast those cantrips at will. They don't count against your number of cantrips known. Any cantrip you cast with this feature is considered a warlock cantrip for you. If you lose your Book of Shadows, you can perform a 1-hour ceremony to receive a replacement from your patron. This ceremony can be performed during a short or long rest, and it destroys the previous book. The book turns to ash when you die.",
               "source": "Player's Handbook (2014) p. 105",
               "resolution": "automatic",
@@ -418566,6 +419031,7 @@
             {
               "id": "cf_warlock_3_pact_boon_pact_of_the_talisman",
               "name": "Pact Boon: Pact of the Talisman",
+              "pactBoon": "talisman",
               "description": "Your patron gives you an amulet, a talisman that can aid the wearer when the need is great. When the wearer fails an ability check, they can add a d4 to the roll, potentially turning the roll into a success. This benefit can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest. If you lose the talisman, you can perform a 1-hour ceremony to receive a replacement from your patron. This ceremony can be performed during a short or long rest, and it destroys the previous amulet. The talisman turns to ash when you die.",
               "source": "Tasha's Cauldron of Everything p. 105",
               "resolution": "manual",
@@ -419047,6 +419513,7 @@
             },
             {
               "id": "cf_warlock_12_eldritch_versatility",
+              "replacesSpellChoices": ["fc_warlock_mystic_arcanum_6"],
               "name": "Eldritch Versatility",
               "description": "Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can do one of the following, representing a change of focus in your occult studies:\n\n• Replace one cantrip you learned from this class's Pact Magic feature with another cantrip from the warlock spell list.\n\n• Replace the option you chose for the Pact Boon feature with one of that feature's other options.\n\n• If you're 12th level or higher, replace one spell from your Mystic Arcanum feature with another warlock spell of the same level.\n If this change makes you ineligible for any of your Eldritch Invocations, you must also replace them now, choosing invocations for which you qualify.",
               "source": "Tasha's Cauldron of Everything p. 70",
@@ -419271,6 +419738,7 @@
           "features": [
             {
               "id": "cf_warlock_16_eldritch_versatility",
+              "replacesSpellChoices": ["fc_warlock_mystic_arcanum_6", "fc_warlock_mystic_arcanum_7", "fc_warlock_mystic_arcanum_8"],
               "name": "Eldritch Versatility",
               "description": "Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can do one of the following, representing a change of focus in your occult studies:\n\n• Replace one cantrip you learned from this class's Pact Magic feature with another cantrip from the warlock spell list.\n\n• Replace the option you chose for the Pact Boon feature with one of that feature's other options.\n\n• If you're 12th level or higher, replace one spell from your Mystic Arcanum feature with another warlock spell of the same level.\n If this change makes you ineligible for any of your Eldritch Invocations, you must also replace them now, choosing invocations for which you qualify.",
               "source": "Tasha's Cauldron of Everything p. 70",
@@ -419362,6 +419830,7 @@
           "features": [
             {
               "id": "cf_warlock_19_eldritch_versatility",
+              "replacesSpellChoices": ["fc_warlock_mystic_arcanum_6", "fc_warlock_mystic_arcanum_7", "fc_warlock_mystic_arcanum_8", "fc_warlock_mystic_arcanum_9"],
               "name": "Eldritch Versatility",
               "description": "Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can do one of the following, representing a change of focus in your occult studies:\n\n• Replace one cantrip you learned from this class's Pact Magic feature with another cantrip from the warlock spell list.\n\n• Replace the option you chose for the Pact Boon feature with one of that feature's other options.\n\n• If you're 12th level or higher, replace one spell from your Mystic Arcanum feature with another warlock spell of the same level.\n If this change makes you ineligible for any of your Eldritch Invocations, you must also replace them now, choosing invocations for which you qualify.",
               "source": "Tasha's Cauldron of Everything p. 70",
@@ -419450,6 +419919,7 @@
       "choices": [
         {
           "id": "cc_warlock_pact_boon",
+          "replacementKind": "pact_boon",
           "name": "Pact Boon",
           "options": [
             {
@@ -419540,6 +420010,7 @@
         ]
       },
       "spellcasting": {
+        "prepareFromSpellbook": true,
         "ability": "int",
         "list": "sl_wizard",
         "preparedSpellChanges": "long_rest",
@@ -420105,6 +420576,7 @@
             {
               "id": "cf_wizard_6_extra_attack_bladesinging",
               "name": "Extra Attack (Bladesinging)",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Starting at 6th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. Moreover, you can cast one of your cantrips in place of one of those attacks. Sword Coast Adventurer's Guide p. 141",
               "source": "Tasha's Cauldron of Everything p. 76,",
               "resolution": "manual",
@@ -420997,6 +421469,7 @@
             {
               "id": "cf_artificer_1_spellcasting",
               "name": "Spellcasting",
+              "progressionRole": "spellcasting",
               "description": "You've studied the workings of magic and how to cast spells, channeling the magic through objects. To observers, you don't appear to be casting spells in a conventional way; you appear to produce wonders from mundane items and outlandish inventions.\n Tools Required: You produce your artificer spell effects through your tools. You must have a spellcasting focus—specifically thieves' tools or some kind of artisan's tool—in hand when you cast any spell with this Spellcasting feature (meaning the spell has an 'M' component when you cast it). You must be proficient with the tool to use it in this way. See chapter 5, \"Equipment,\" in the Player's Handbook for descriptions of these tools. After you gain the Infuse Item feature at 2nd level, you can also use any item bearing one of your infusions as a spellcasting focus.\n The Magic of Artifice: As an artificer, you use tools when you cast your spells. When describing your spellcasting, think about how you're using a tool. For example, if you cast cure wounds using alchemist's supplies, you could be quickly producing a salve. If you cast it using tinker's tools, you might have a miniature mechanical spider that binds wounds. The effect of the spell is the same either way. Such details don't limit you in any way or provide you with any benefit beyond the spell's effects. You don't have to justify how you're using tools to cast a spell. But describing your spellcasting creatively is a fun way to distinguish yourself from other spellcasters.\n Cantrips: (0-Level Spells) You know two cantrips of your choice from the artificer spell list. At higher levels, you learn additional artificer cantrips of your choice, as shown in the Cantrips Known column of the Artificer table. When you gain a level in this class, you can replace one of the artificer cantrips you know with another cantrip from the artificer spell list.\n Preparing and Casting Spells: The Artificer table shows how many spell slots you have to cast your artificer spells. To cast one of your artificer spells of 1st level or higher, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of artificer spells that are available for you to cast, choosing from the artificer spell list. When you do so, choose a number of artificer spells equal to your Intelligence modifier + half your artificer level, rounded down (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 5th-level artificer, you have four 1st-level and two 2nd-level spell slots. With an Intelligence of 14, your list of prepared spells can include four spells of 1st or 2nd level, in any combination. If you prepare the 1st-level spell cure wounds, you can cast it using a 1st-level or a 2nd-level slot. Casting the spell doesn't remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of artificer spells requires time spent tinkering with your spellcasting focuses: at least 1 minute per spell level for each spell on your list.\n Spellcasting Ability: Intelligence is your spellcasting ability for your artificer spells; your understanding of the theory behind magic allows you to wield these spells with superior skill. You use your Intelligence whenever an artificer spell refers to your spellcasting ability. In addition, you use your Intelligence modifier when setting the saving throw DC for an artificer spell you cast and when making an attack roll with one.\n Spell save DC = 8 + Intelligence modifier + Proficiency Bonus\n Spell attack modifier = Intelligence modifier + Proficiency Bonus\n Ritual Casting: You can cast an artificer spell as a ritual if that spell has the ritual tag and you have the spell prepared. Tasha's Cauldron of Everything p. 11",
               "source": "Eberron: Rising from the Last War p. 55,",
               "resolution": "automatic"
@@ -421448,6 +421921,7 @@
             {
               "id": "cf_artificer_5_extra_attack_armorer",
               "name": "Extra Attack (Armorer)",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "At 5th level, you can attack twice, rather than once, whenever you take the Attack action on your turn.",
               "source": "Tasha's Cauldron of Everything p. 16",
               "resolution": "manual",
@@ -421470,6 +421944,7 @@
             {
               "id": "cf_artificer_5_extra_attack_battle_smith",
               "name": "Extra Attack (Battle Smith)",
+              "stacking": {"group": "extra-attack", "rank": 1},
               "description": "Starting at 5th level, you can attack twice, rather than once, whenever you take the Attack action on your turn. Tasha's Cauldron of Everything p. 20",
               "source": "Eberron: Rising from the Last War p. 61,",
               "resolution": "manual",
@@ -421850,6 +422325,7 @@
   "species": [
     {
       "id": "r_dragonborn",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dragonborn",
       "speed": 30,
@@ -422077,6 +422553,7 @@
     },
     {
       "id": "r_dwarf_hill",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dwarf, Hill",
       "speed": 25,
@@ -422218,6 +422695,7 @@
     },
     {
       "id": "r_dwarf_mountain",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dwarf, Mountain",
       "speed": 25,
@@ -422360,6 +422838,7 @@
     },
     {
       "id": "r_elf_drow_dark",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Elf, Drow / Dark",
       "speed": 30,
@@ -422669,6 +423148,7 @@
     },
     {
       "id": "r_elf_wood",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Elf, Wood",
       "speed": 35,
@@ -422785,6 +423265,7 @@
     },
     {
       "id": "r_gnome_forest",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Gnome, Forest",
       "speed": 25,
@@ -422878,6 +423359,7 @@
     },
     {
       "id": "r_gnome_rock",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Gnome, Rock",
       "speed": 25,
@@ -423059,6 +423541,7 @@
     },
     {
       "id": "r_half_orc",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Half-Orc",
       "speed": 30,
@@ -423157,6 +423640,7 @@
     },
     {
       "id": "r_halfling_lightfoot",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Halfling, Lightfoot",
       "speed": 25,
@@ -423231,6 +423715,7 @@
     },
     {
       "id": "r_halfling_stout",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Halfling, Stout",
       "speed": 25,
@@ -423357,6 +423842,7 @@
     },
     {
       "id": "r_tiefling",
+      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Tiefling",
       "speed": 30,
@@ -432388,6 +432874,7 @@
       "name": "Invocation: Agonizing Blast",
       "source": "Player's Handbook (2014) p. 110",
       "kind": "invocation",
+      "effects": [{"type": "modifier", "target": "spell_damage", "mode": "bonus", "amount": {"kind": "ability_mod", "ability": "cha"}, "spellId": "s_eldritch_blast"}],
       "description": [
         "Prerequisite: Eldritch Blast cantrip When you cast eldritch blast, add your Charisma modifier to the damage it deals on a hit."
       ]
@@ -442736,6 +443223,8 @@
     },
     {
       "id": "s_hex",
+      "concentrationCondition": "hexed",
+      "conditionOptions": {"name": "Hexed", "repeatablePerCaster": true, "selectAbility": true},
       "ruleset": "5e",
       "name": "Hex",
       "source": "Player's Handbook (2014) p. 251",
@@ -442932,6 +443421,8 @@
     },
     {
       "id": "s_hunters_mark",
+      "concentrationCondition": "marked",
+      "conditionOptions": {"name": "Marked", "repeatablePerCaster": true},
       "ruleset": "5e",
       "name": "Hunter's Mark",
       "source": "Player's Handbook (2014) p. 251",
@@ -444583,6 +445074,8 @@
     },
     {
       "id": "s_mage_armor",
+      "selfCastCondition": "mage_armor",
+      "conditionOptions": {"name": "Mage Armor", "unarmoredAc": {"base": 13, "ability": "dex"}},
       "ruleset": "5e",
       "name": "Mage Armor",
       "source": "Player's Handbook (2014) p. 256",

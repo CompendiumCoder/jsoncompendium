@@ -168,7 +168,8 @@
         "twoHandedDamage": "2d6",
         "damageType": "S",
         "properties": [
-          "2H"
+          "2H",
+          "M"
         ]
       },
       "modifiers": [
@@ -276,7 +277,8 @@
         "twoHandedDamage": "1d10",
         "damageType": "S",
         "properties": [
-          "V"
+          "V",
+          "M"
         ]
       },
       "modifiers": [
