@@ -128537,7 +128537,21 @@
                   "formula": "1d10"
                 }
               ],
-              "resolution": "mixed"
+              "resolution": "mixed",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "giant-stature",
+                  "label": "Giant Stature",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all"
+                }
+              ]
             },
             {
               "id": "level_3_feature_12",
@@ -128651,7 +128665,39 @@
             {
               "id": "level_3_feature_22",
               "name": "Level 3: Steel Defender (Battle Smith)",
-              "companionScaling": {"monsterId": "m_steel_defender", "ability": "int", "hpBase": 5, "hpPerClassLevel": 5, "acBase": 12, "savesUseOwnerProficiency": true, "passivePerceptionBase": 10, "traits": {"action_1": "PB {proficiency} (your Proficiency Bonus).", "action_2": "{ac} (12 + your Intelligence modifier).", "action_3": "{hp} (5 + five times your Artificer level); {classLevel}d8 Hit Dice."}, "attack": {"id": "action_1", "dice": "1d8", "flatBonus": 2, "damageType": "force", "label": "Force Damage", "reach": "5 ft."}, "healing": {"id": "action_2", "dice": "2d8", "text": "The defender, or one Construct or object it can see within 5 feet of it, regains {roll} Hit Points."}, "reaction": {"id": "action_1", "fromLevel": 15, "dice": "1d4", "text": "The attacker also takes {roll} Force damage (Improved Defender)."}},
+              "companionScaling": {
+                "monsterId": "m_steel_defender",
+                "ability": "int",
+                "hpBase": 5,
+                "hpPerClassLevel": 5,
+                "acBase": 12,
+                "savesUseOwnerProficiency": true,
+                "passivePerceptionBase": 10,
+                "traits": {
+                  "action_1": "PB {proficiency} (your Proficiency Bonus).",
+                  "action_2": "{ac} (12 + your Intelligence modifier).",
+                  "action_3": "{hp} (5 + five times your Artificer level); {classLevel}d8 Hit Dice."
+                },
+                "attack": {
+                  "id": "action_1",
+                  "dice": "1d8",
+                  "flatBonus": 2,
+                  "damageType": "force",
+                  "label": "Force Damage",
+                  "reach": "5 ft."
+                },
+                "healing": {
+                  "id": "action_2",
+                  "dice": "2d8",
+                  "text": "The defender, or one Construct or object it can see within 5 feet of it, regains {roll} Hit Points."
+                },
+                "reaction": {
+                  "id": "action_1",
+                  "fromLevel": 15,
+                  "dice": "1d4",
+                  "text": "The attacker also takes {roll} Force damage (Improved Defender)."
+                }
+              },
               "description": "Your tinkering has borne you a companion, a Steel Defender (see the bestiary). You determine the defender's appearance and whether it has two legs or four; your choices don't affect the defender's game statistics. The defender is Friendly to you and your allies and obeys you. It vanishes if you die.\n\nThe Defender in Combat. In combat, the defender acts during your turn. It can move and take its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action. If you have the Incapacitated condition, the defender acts on its own and isn't limited to the Dodge action.\n\nRestoring or Replacing the Defender. If the defender has died within the last hour, you can take a Magic action to touch it and expend a spell slot. The defender returns to life after 1 minute with all its Hit Points restored. Whenever you finish a Long Rest, you can create a new defender if you have Smith's Tools in hand. If you already have a defender from this feature, the first one vanishes.",
               "source": "Eberron: Forge of the Artificer p. 18",
               "subclass": "sc_artificer_battle_smith",
@@ -128728,11 +128774,6 @@
               "name": "Elixirs",
               "uses": 2,
               "subclass": "sc_artificer_alchemist"
-            },
-            {
-              "name": "Giant Stature",
-              "uses": 3,
-              "subclass": "sc_artificer_armorer"
             },
             {
               "name": "Adventurer's Atlas",
@@ -128870,13 +128911,22 @@
               "name": "Level 7: Flash of Genius",
               "description": "When you or a creature you can see within 30 feet of you fails an ability check or a saving throw, you can take a Reaction to add a bonus to the roll, potentially causing it to succeed. The bonus equals your Intelligence modifier (minimum of +1). You can take this Reaction a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.",
               "source": "Eberron: Forge of the Artificer p. 10",
-              "resolution": "manual"
-            }
-          ],
-          "resources": [
-            {
-              "name": "Flash of Genius",
-              "uses": 1
+              "resolution": "manual",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "flash-of-genius",
+                  "label": "Flash of Genius",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
+              ]
             }
           ]
         },
@@ -129118,7 +129168,22 @@
               "name": "Level 14: Advanced Artifice",
               "description": "Your skill with magic items deepens, granting you the following benefits.\n\nMagic Item Savant. You can attune to up to five magic items at once rather than three.\n\nRefreshed Genius. When you finish a Short Rest, you regain one expended use of your Flash of Genius feature.\n\nExpanded Replication. When you learn a plan for your Replicate Magic Item feature, you can now also choose from the Magic Item Plans (Artificer Level 14+) table.\n\nMagic Item Plans (Artificer Level 14+):\nMagic Item Plan | Attunement\nArmor +2 | No\nArrow-Catching Shield | Yes\nFlame Tongue | Yes\nRing of Free Action | Yes\nRing of Protection | Yes\nRing of the Ram | Yes\nRare Wondrous Item that isn't cursed* | Varies\n\n* You can learn this option multiple times and must select a different item each time; each item selected counts as a different plan",
               "source": "Eberron: Forge of the Artificer p. 11",
-              "resolution": "manual"
+              "resolution": "manual",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "flash-of-genius",
+                  "label": "Flash of Genius",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "short_rest",
+                  "restoreAmount": "one",
+                  "actionType": "reaction"
+                }
+              ]
             }
           ],
           "resources": [
@@ -129207,7 +129272,21 @@
               "description": "Your Arcane Armor gains additional benefits based on its model, as detailed below.\n\nDreadnaught. The damage die of your Force Demolisher increases to 2d6 Force damage. In addition, when you use your Giant Stature, your reach increases by 10 feet, your size can increase to Large or Huge (your choice), and you have Advantage on Strength checks and Strength saving throws for the duration.\n\nGuardian. The damage die of your Thunder Pulse increases to 1d10 Thunder damage. In addition, when a Huge or smaller creature you can see ends its turn within 30 feet of you, you can take a Reaction to magically force that creature to make a Strength saving throw against your spell save DC. On a failed save, you pull the creature up to 25 feet directly toward you to an unoccupied space. If you pull the target to a space within 5 feet of yourself, you can make a melee weapon attack against it as part of this Reaction. You can take this Reaction a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.\n\nInfiltrator. The damage die of your Lightning Launcher increases to 2d6 Lightning damage. Any creature that takes Lightning damage from your Lightning Launcher glimmers with magical light until the start of your next turn. The glimmering creature sheds Dim Light in a 5-foot radius, and it has Disadvantage on attack rolls against you, as the light jolts it if it attacks you. Additionally, as a Bonus Action, you can gain a Fly Speed equal to twice your Speed until the end of the current turn. You can take this Bonus Action a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.",
               "source": "Eberron: Forge of the Artificer p. 16",
               "subclass": "sc_artificer_armorer",
-              "resolution": "manual"
+              "resolution": "manual",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "perfected-armor",
+                  "label": "Perfected Armor",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all"
+                }
+              ]
             },
             {
               "id": "level_15_feature_3",
@@ -129281,11 +129360,6 @@
               "name": "Elixirs",
               "uses": 5,
               "subclass": "sc_artificer_alchemist"
-            },
-            {
-              "name": "Perfected Armor",
-              "uses": 5,
-              "subclass": "sc_artificer_armorer"
             }
           ]
         },
@@ -129477,7 +129551,20 @@
                   "mode": "bonus_damage",
                   "amount": {
                     "kind": "level_table",
-                    "rows": [{"level": 1, "value": 2}, {"level": 9, "value": 3}, {"level": 16, "value": 4}]
+                    "rows": [
+                      {
+                        "level": 1,
+                        "value": 2
+                      },
+                      {
+                        "level": 9,
+                        "value": 3
+                      },
+                      {
+                        "level": 16,
+                        "value": 4
+                      }
+                    ]
                   },
                   "gate": {
                     "duration": "while_raging",
@@ -129517,7 +129604,9 @@
             {
               "id": "level_1_feature_4",
               "name": "Level 1: Unarmored Defense",
-              "stacking": {"group": "unarmored-defense"},
+              "stacking": {
+                "group": "unarmored-defense"
+              },
               "description": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.",
               "source": "Player's Handbook (5.5e) p. 51",
               "effects": [
@@ -129561,7 +129650,9 @@
             {
               "name": "Rage",
               "spendCondition": "rage",
-              "uses": 2
+              "uses": 2,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -129731,7 +129822,9 @@
             {
               "name": "Rage",
               "spendCondition": "rage",
-              "uses": 3
+              "uses": 3,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Warrior of the Gods",
@@ -129830,7 +129923,9 @@
             {
               "name": "Rage",
               "spendCondition": "rage",
-              "uses": 4
+              "uses": 4,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Warrior of the Gods",
@@ -129937,7 +130032,9 @@
             {
               "name": "Rage",
               "spendCondition": "rage",
-              "uses": 5
+              "uses": 5,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Warrior of the Gods",
@@ -130072,7 +130169,9 @@
             {
               "name": "Rage",
               "spendCondition": "rage",
-              "uses": 6
+              "uses": 6,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Warrior of the Gods",
@@ -130309,7 +130408,7 @@
                   "kind": "expertise",
                   "known": {
                     "2": 2,
-                    "9": 2
+                    "9": 4
                   }
                 }
               ],
@@ -131238,7 +131337,9 @@
           "resources": [
             {
               "name": "Channel Divinity",
-              "uses": 2
+              "uses": 2,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -131551,6 +131652,17 @@
                   "from": "artisan_tools"
                 },
                 {
+                  "kind": "proficiency",
+                  "category": "skill",
+                  "count": 2,
+                  "from": [
+                    "Arcana",
+                    "History",
+                    "Nature",
+                    "Religion"
+                  ]
+                },
+                {
                   "kind": "expertise",
                   "known": {
                     "3": 2
@@ -131740,7 +131852,9 @@
           "resources": [
             {
               "name": "Channel Divinity",
-              "uses": 3
+              "uses": 3,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -132061,7 +132175,9 @@
           "resources": [
             {
               "name": "Channel Divinity",
-              "uses": 4
+              "uses": 4,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -132350,8 +132466,21 @@
                   "resourceKey": "wild-shape",
                   "label": "Wild Shape",
                   "max": {
-                    "kind": "fixed",
-                    "value": 2
+                    "kind": "level_table",
+                    "rows": [
+                      {
+                        "level": 2,
+                        "value": 2
+                      },
+                      {
+                        "level": 6,
+                        "value": 3
+                      },
+                      {
+                        "level": 17,
+                        "value": 4
+                      }
+                    ]
                   },
                   "reset": "short_rest",
                   "restoreAmount": "one"
@@ -133655,7 +133784,8 @@
             {
               "name": "Second Wind",
               "uses": 2,
-              "recovery": "short_rest"
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -133806,7 +133936,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 4,
-              "subclass": "sc_fighter_psi_warrior"
+              "subclass": "sc_fighter_psi_warrior",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Telekinetic Movement",
@@ -133824,7 +133956,8 @@
             {
               "name": "Second Wind",
               "uses": 3,
-              "recovery": "short_rest"
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -133835,7 +133968,10 @@
             {
               "id": "level_5_feature_1",
               "name": "Level 5: Extra Attack",
-              "stacking": {"group": "extra-attack", "rank": 1},
+              "stacking": {
+                "group": "extra-attack",
+                "rank": 1
+              },
               "description": "You can attack twice instead of once whenever you take the Attack action on your turn.",
               "source": "Player's Handbook (5.5e) p. 92",
               "resolution": "manual"
@@ -133852,7 +133988,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 6,
-              "subclass": "sc_fighter_psi_warrior"
+              "subclass": "sc_fighter_psi_warrior",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -133958,8 +134096,10 @@
             },
             {
               "name": "Psionic Energy Dice",
-              "uses": 6,
-              "subclass": "sc_fighter_psi_warrior"
+              "uses": 8,
+              "subclass": "sc_fighter_psi_warrior",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -134021,7 +134161,8 @@
             {
               "name": "Second Wind",
               "uses": 4,
-              "recovery": "short_rest"
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -134063,7 +134204,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 10,
-              "subclass": "sc_fighter_psi_warrior"
+              "subclass": "sc_fighter_psi_warrior",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -134170,7 +134313,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 12,
-              "subclass": "sc_fighter_psi_warrior"
+              "subclass": "sc_fighter_psi_warrior",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -134382,12 +134527,56 @@
                   "formula": "1d12"
                 }
               ],
-              "resolution": "mixed"
+              "resolution": "mixed",
+              "effects": [
+                {
+                  "type": "attack",
+                  "mode": "weapon_ability_override",
+                  "ability": "dex",
+                  "gate": {
+                    "armorState": "no_armor",
+                    "shieldAllowed": false,
+                    "notes": "unarmed_or_monk_weapon"
+                  }
+                },
+                {
+                  "type": "attack",
+                  "mode": "damage_die_override",
+                  "amount": {
+                    "kind": "dice_level_table",
+                    "rows": [
+                      {
+                        "level": 1,
+                        "dice": "1d6"
+                      },
+                      {
+                        "level": 5,
+                        "dice": "1d8"
+                      },
+                      {
+                        "level": 11,
+                        "dice": "1d10"
+                      },
+                      {
+                        "level": 17,
+                        "dice": "1d12"
+                      }
+                    ]
+                  },
+                  "gate": {
+                    "armorState": "no_armor",
+                    "shieldAllowed": false,
+                    "notes": "unarmed_or_monk_weapon"
+                  }
+                }
+              ]
             },
             {
               "id": "level_1_feature_4",
               "name": "Level 1: Unarmored Defense",
-              "stacking": {"group": "unarmored-defense"},
+              "stacking": {
+                "group": "unarmored-defense"
+              },
               "description": "While you aren't wearing armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.",
               "source": "Player's Handbook (5.5e) p. 101",
               "effects": [
@@ -135166,7 +135355,8 @@
           "Martial Weapons"
         ],
         "spellcasting": {
-          "progression": "half"
+          "progression": "half",
+          "rounding": "up"
         }
       },
       "subclasses": {
@@ -135676,7 +135866,9 @@
           "resources": [
             {
               "name": "Channel Divinity",
-              "uses": 2
+              "uses": 2,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Lay on Hands",
@@ -135997,7 +136189,9 @@
           "resources": [
             {
               "name": "Channel Divinity",
-              "uses": 3
+              "uses": 3,
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Lay on Hands",
@@ -136134,18 +136328,28 @@
                   "formula": "2d10"
                 }
               ],
-              "resolution": "mixed"
+              "resolution": "mixed",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "elemental-rebuke",
+                  "label": "Elemental Rebuke",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "cha",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
+              ]
             }
           ],
           "resources": [
             {
               "name": "Lay on Hands",
               "uses": 75
-            },
-            {
-              "name": "Elemental Rebuke",
-              "uses": 1,
-              "subclass": "sc_paladin_oath_of_the_noble_genies"
             }
           ]
         },
@@ -136349,7 +136553,8 @@
           "Martial Weapons"
         ],
         "spellcasting": {
-          "progression": "half"
+          "progression": "half",
+          "rounding": "up"
         }
       },
       "subclasses": {
@@ -137912,7 +138117,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 4,
-              "subclass": "sc_rogue_soulknife"
+              "subclass": "sc_rogue_soulknife",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -137944,7 +138151,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 6,
-              "subclass": "sc_rogue_soulknife"
+              "subclass": "sc_rogue_soulknife",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -138043,7 +138252,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 8,
-              "subclass": "sc_rogue_soulknife"
+              "subclass": "sc_rogue_soulknife",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -138119,7 +138330,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 10,
-              "subclass": "sc_rogue_soulknife"
+              "subclass": "sc_rogue_soulknife",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             },
             {
               "name": "Psychic Veil",
@@ -138211,7 +138424,22 @@
               "description": "You gain the following benefits.\n\nCutthroat. You regain one expended use of Bloodthirst when you finish a Short Rest.\n\nMurderous Intent. When you roll for your Sneak Attack damage, you can treat a roll of a 1 or 2 on the die as a 3.",
               "source": "Forgotten Realms: Heroes of Faerûn p. 24",
               "subclass": "sc_rogue_scion_of_the_three",
-              "resolution": "manual"
+              "resolution": "manual",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "bloodthirst",
+                  "label": "Bloodthirst",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "short_rest",
+                  "restoreAmount": "one",
+                  "actionType": "reaction"
+                }
+              ]
             }
           ],
           "resources": [
@@ -138228,7 +138456,9 @@
             {
               "name": "Psionic Energy Dice",
               "uses": 12,
-              "subclass": "sc_rogue_soulknife"
+              "subclass": "sc_rogue_soulknife",
+              "recovery": "short_rest",
+              "restoreAmount": "one"
             }
           ]
         },
@@ -139786,11 +140016,6 @@
           ],
           "resources": [
             {
-              "name": "Clairvoyant Combatant",
-              "uses": 1,
-              "recovery": "short_rest"
-            },
-            {
               "name": "Healing Light",
               "uses": 7,
               "subclass": "sc_warlock_celestial_patron"
@@ -140436,7 +140661,23 @@
               "name": "Level 2: Scholar",
               "description": "While studying magic, you also specialized in another field of study. Choose one of the following skills in which you have proficiency: Arcana, History, Investigation, Medicine, Nature, or Religion. You have Expertise in the chosen skill.",
               "source": "Player's Handbook (5.5e) p. 166",
-              "resolution": "manual"
+              "resolution": "manual",
+              "choices": [
+                {
+                  "kind": "expertise",
+                  "known": {
+                    "2": 1
+                  },
+                  "from": [
+                    "Arcana",
+                    "History",
+                    "Investigation",
+                    "Medicine",
+                    "Nature",
+                    "Religion"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -140595,7 +140836,21 @@
               "description": "As a Bonus Action, you invoke an elven magic called the Bladesong, provided you aren't wearing armor or using a Shield. The Bladesong lasts for 1 minute and ends early if you have the Incapacitated condition, if you don armor or a Shield, or if you use two hands to make an attack with a weapon. You can dismiss the Bladesong at any time (no action required). While the Bladesong is active, you gain the following benefits. You can invoke the Bladesong a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest. You regain one expended use when you use Arcane Recovery.\n\nAgility. You gain a bonus to your AC equal to your Intelligence modifier (minimum of +1), and your Speed increases by 10 feet. In addition, you have Advantage on Dexterity (Acrobatics) checks.\n\nBladework. Whenever you attack with a weapon with which you have proficiency, you can use your Intelligence modifier for the attack and damage rolls instead of using Strength or Dexterity.\n\nFocus. When you make a Constitution saving throw to maintain Concentration, you can add your Intelligence modifier to the total.",
               "source": "Forgotten Realms: Heroes of Faerûn p. 26",
               "subclass": "sc_wizard_bladesinger",
-              "resolution": "manual"
+              "resolution": "manual",
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "bladesong",
+                  "label": "Bladesong",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "reset": "long_rest",
+                  "restoreAmount": "all"
+                }
+              ]
             },
             {
               "id": "level_3_feature_16",
@@ -140649,11 +140904,6 @@
               "name": "Portent",
               "uses": 2,
               "subclass": "sc_wizard_diviner"
-            },
-            {
-              "name": "Bladesong",
-              "uses": 1,
-              "subclass": "sc_wizard_bladesinger"
             }
           ]
         },
@@ -141229,6 +141479,16 @@
           "resolution": "mixed",
           "effects": [
             {
+              "type": "resource_grant",
+              "resourceKey": "healing_hands_uses",
+              "label": "Healing Hands",
+              "max": {
+                "kind": "fixed",
+                "value": 1
+              },
+              "reset": "long_rest"
+            },
+            {
               "type": "action",
               "activation": "action",
               "description": "Touch a creature and roll a number of d4s equal to your Proficiency Bonus; the creature regains that many Hit Points.",
@@ -141292,6 +141552,10 @@
                       "amount": {
                         "kind": "named_progression",
                         "key": "equal_to_speed"
+                      },
+                      "gate": {
+                        "duration": "special",
+                        "notes": "Only while activated."
                       }
                     }
                   ]
@@ -141598,7 +141862,11 @@
                 "kind": "named_progression",
                 "key": "equal_to_speed"
               },
-              "requiredLevel": 5
+              "requiredLevel": 5,
+              "gate": {
+                "duration": "special",
+                "notes": "Only while activated."
+              }
             },
             {
               "type": "resource_grant",
@@ -141613,7 +141881,8 @@
             }
           ],
           "resolutionNotes": [
-            "Bonus Action activation, 10-minute duration, and the 'ends early on Incapacitated' condition remain in prose; the fly-speed grant, level gate, and once-per-Long-Rest use are typed."
+            "Bonus Action activation, 10-minute duration, and the 'ends early on Incapacitated' condition remain in prose; the fly-speed grant, level gate, and once-per-Long-Rest use are typed.",
+            "The speed and advantage apply only while the trait is activated, so the sheet never counts them on its own."
           ]
         }
       ]
@@ -141709,6 +141978,15 @@
           "resolution": "mixed",
           "effects": [
             {
+              "type": "resource_grant",
+              "resourceKey": "stonecunning_uses",
+              "label": "Stonecunning",
+              "max": {
+                "kind": "proficiency_bonus"
+              },
+              "reset": "long_rest"
+            },
+            {
               "type": "senses",
               "mode": "grant",
               "senses": [
@@ -141716,7 +141994,10 @@
                   "kind": "tremorsense",
                   "range": 60
                 }
-              ]
+              ],
+              "gate": {
+                "duration": "special"
+              }
             },
             {
               "type": "action",
@@ -142580,7 +142861,11 @@
               "appliesTo": [
                 "Strength"
               ],
-              "requiredLevel": 5
+              "requiredLevel": 5,
+              "gate": {
+                "duration": "special",
+                "notes": "Only while activated."
+              }
             },
             {
               "type": "speed",
@@ -142589,7 +142874,11 @@
                 "kind": "fixed",
                 "value": 10
               },
-              "requiredLevel": 5
+              "requiredLevel": 5,
+              "gate": {
+                "duration": "special",
+                "notes": "Only while activated."
+              }
             },
             {
               "type": "resource_grant",
@@ -142604,7 +142893,8 @@
             }
           ],
           "resolutionNotes": [
-            "Bonus Action activation, 10-minute duration, and the Large size change itself remain in prose; the Strength-check advantage, speed bonus, level gate, and once-per-Long-Rest use are typed."
+            "Bonus Action activation, 10-minute duration, and the Large size change itself remain in prose; the Strength-check advantage, speed bonus, level gate, and once-per-Long-Rest use are typed.",
+            "The speed and advantage apply only while the trait is activated, so the sheet never counts them on its own."
           ]
         },
         {
@@ -142838,6 +143128,15 @@
           "description": "You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus. You can use this trait a number of times equal to your Proficiency Bonus. and you regain all expended uses when you finish a Short or Long Rest.",
           "resolution": "automatic",
           "effects": [
+            {
+              "type": "resource_grant",
+              "resourceKey": "adrenaline_rush_uses",
+              "label": "Adrenaline Rush",
+              "max": {
+                "kind": "proficiency_bonus"
+              },
+              "reset": "short_rest"
+            },
             {
               "type": "action",
               "activation": "bonus_action",
@@ -145083,12 +145382,28 @@
           "Investigation",
           "Persuasion"
         ],
-        "tools": [
-          "Dice Set",
-          "Dragonchess Set",
-          "Playing Card Set",
-          "Three-Dragon Ante Set"
-        ],
+        "tools": {
+          "choose": 1,
+          "from": [
+            "Alchemist's Supplies",
+            "Brewer's Supplies",
+            "Calligrapher's Supplies",
+            "Carpenter's Tools",
+            "Cartographer's Tools",
+            "Cobbler's Tools",
+            "Cook's Utensils",
+            "Glassblower's Tools",
+            "Jeweler's Tools",
+            "Leatherworker's Tools",
+            "Mason's Tools",
+            "Painter's Supplies",
+            "Potter's Tools",
+            "Smith's Tools",
+            "Tinker's Tools",
+            "Weaver's Tools",
+            "Woodcarver's Tools"
+          ]
+        },
         "abilityScores": [
           "Strength",
           "Intelligence",
@@ -145144,25 +145459,28 @@
           "Investigation",
           "Sleight of Hand"
         ],
-        "tools": [
-          "Alchemist's Supplies",
-          "Brewer's Supplies",
-          "Calligrapher's Supplies",
-          "Carpenter's Tools",
-          "Cartographer's Tools",
-          "Cobbler's Tools",
-          "Cook's Utensils",
-          "Glassblower's Tools",
-          "Jeweler's Tools",
-          "Leatherworker's Tools",
-          "Mason's Tools",
-          "Painter's Supplies",
-          "Potter's Tools",
-          "Smith's Tools",
-          "Tinker's Tools",
-          "Weaver's Tools",
-          "Woodcarver's Tools"
-        ],
+        "tools": {
+          "choose": 1,
+          "from": [
+            "Alchemist's Supplies",
+            "Brewer's Supplies",
+            "Calligrapher's Supplies",
+            "Carpenter's Tools",
+            "Cartographer's Tools",
+            "Cobbler's Tools",
+            "Cook's Utensils",
+            "Glassblower's Tools",
+            "Jeweler's Tools",
+            "Leatherworker's Tools",
+            "Mason's Tools",
+            "Painter's Supplies",
+            "Potter's Tools",
+            "Smith's Tools",
+            "Tinker's Tools",
+            "Weaver's Tools",
+            "Woodcarver's Tools"
+          ]
+        },
         "abilityScores": [
           "Strength",
           "Dexterity",
@@ -145229,12 +145547,15 @@
           "Insight",
           "Perception"
         ],
-        "tools": [
-          "Dice Set",
-          "Dragonchess Set",
-          "Playing Card Set",
-          "Three-Dragon Ante Set"
-        ],
+        "tools": {
+          "choose": 1,
+          "from": [
+            "Dice Set",
+            "Dragonchess Set",
+            "Playing Card Set",
+            "Three-Dragon Ante Set"
+          ]
+        },
         "abilityScores": [
           "Strength",
           "Constitution",
@@ -145830,12 +146151,15 @@
           "Perception",
           "Survival"
         ],
-        "tools": [
-          "Dice Set",
-          "Dragonchess Set",
-          "Playing Card Set",
-          "Three-Dragon Ante Set"
-        ],
+        "tools": {
+          "choose": 1,
+          "from": [
+            "Dice Set",
+            "Dragonchess Set",
+            "Playing Card Set",
+            "Three-Dragon Ante Set"
+          ]
+        },
         "abilityScores": [
           "Constitution",
           "Intelligence",
@@ -145906,18 +146230,21 @@
           "Performance",
           "Stealth"
         ],
-        "tools": [
-          "Bagpipes",
-          "Drum",
-          "Dulcimer",
-          "Flute",
-          "Lute",
-          "Lyre",
-          "Horn",
-          "Pan Flute",
-          "Shawm",
-          "Viol"
-        ],
+        "tools": {
+          "choose": 1,
+          "from": [
+            "Bagpipes",
+            "Drum",
+            "Dulcimer",
+            "Flute",
+            "Lute",
+            "Lyre",
+            "Horn",
+            "Pan Flute",
+            "Shawm",
+            "Viol"
+          ]
+        },
         "abilityScores": [
           "Dexterity",
           "Intelligence",
@@ -147833,8 +148160,14 @@
                 "quantity": 1
               },
               {
-                "kind": "choiceRef",
-                "choiceKey": "background.tools",
+                "kind": "itemChoice",
+                "choiceKey": "background.equipment.A.2",
+                "itemIds": [
+                  "i_dice_set",
+                  "i_dragonchess_set",
+                  "i_playing_cards",
+                  "i_three_dragon_ante_set"
+                ],
                 "quantity": 1,
                 "sourceLabel": "Gaming Set (any)"
               },
@@ -154015,7 +154348,7 @@
               },
               "gate": {
                 "armorState": "not_unarmored",
-                "notes": "Medium armor only, and only while Dexterity is 16+"
+                "notes": "medium_armor_dex_cap:16"
               },
               "summary": "+1 AC in Medium armor when Dexterity is 16+"
             }
@@ -154049,7 +154382,7 @@
               },
               "gate": {
                 "armorState": "not_unarmored",
-                "notes": "Medium armor only, and only while Dexterity is 16+"
+                "notes": "medium_armor_dex_cap:16"
               },
               "summary": "+1 AC in Medium armor when Dexterity is 16+"
             }
@@ -157092,7 +157425,7 @@
                 "Constitution"
               ],
               "gate": {
-                "notes": "Only saving throws made to maintain Concentration"
+                "notes": "concentration_only"
               },
               "summary": "Advantage on Constitution saves to maintain Concentration"
             }
@@ -157125,7 +157458,7 @@
                 "Constitution"
               ],
               "gate": {
-                "notes": "Only saving throws made to maintain Concentration"
+                "notes": "concentration_only"
               },
               "summary": "Advantage on Constitution saves to maintain Concentration"
             }
@@ -157158,7 +157491,7 @@
                 "Constitution"
               ],
               "gate": {
-                "notes": "Only saving throws made to maintain Concentration"
+                "notes": "concentration_only"
               },
               "summary": "Advantage on Constitution saves to maintain Concentration"
             }

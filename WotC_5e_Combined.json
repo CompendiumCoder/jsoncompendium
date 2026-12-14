@@ -401778,6 +401778,29 @@
               ]
             },
             {
+              "id": "cf_barbarian_3_totem_spirit_path_of_the_totem_warrior",
+              "name": "Totem Spirit (Path of the Totem Warrior)",
+              "description": "At 3rd level you choose a totem animal and gain its feature. You need a physical totem object, such as an amulet, that holds fur or feathers, claws, teeth, or bones of that animal.",
+              "source": "Player's Handbook (2014) p. 50",
+              "subclass": "sc_barbarian_path_of_the_totem_warrior",
+              "choices": [
+                {
+                  "id": "fc_barbarian_totem_spirit",
+                  "kind": "selection",
+                  "label": "Totem Spirit",
+                  "count": 1,
+                  "options": [
+                    "Bear",
+                    "Eagle",
+                    "Wolf",
+                    "Elk",
+                    "Tiger"
+                  ]
+                }
+              ],
+              "resolution": "automatic"
+            },
+            {
               "id": "cf_barbarian_3_bear_path_of_the_totem_warrior",
               "name": "Bear (Path of the Totem Warrior)",
               "description": "While raging, you have resistance to all damage except psychic damage. The spirit of the bear makes you tough enough to stand up to any punishment.",
@@ -401806,32 +401829,26 @@
                     "duration": "while_raging"
                   }
                 }
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totem_spirit",
+                "option": "Bear"
+              }
             },
             {
               "id": "cf_barbarian_3_eagle_path_of_the_totem_warrior",
               "name": "Eagle (Path of the Totem Warrior)",
               "description": "While you're raging and aren't wearing heavy armor, other creatures have disadvantage on opportunity attack rolls against you, and you can use the Dash action as a bonus action on your turn. The spirit of the eagle makes you into a predator who can weave through the fray with ease.",
               "source": "Player's Handbook (2014) p. 50",
-              "resolution": "mixed",
+              "resolution": "manual",
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
-              "effects": [
-                {
-                  "type": "speed",
-                  "mode": "grant_mode",
-                  "movementMode": "fly",
-                  "amount": {
-                    "kind": "named_progression",
-                    "key": "equal_to_speed"
-                  },
-                  "gate": {
-                    "duration": "while_raging"
-                  }
-                }
-              ],
               "resolutionNotes": [
-                "Flying speed equal to walking speed while raging is automatic; falling if you end your turn aloft with nothing else holding you up remains table-managed."
-              ]
+                "Reviewed and intentionally manual: disadvantage on enemies' opportunity attacks and a bonus-action Dash while raging. The flying speed belongs to the level 14 Eagle."
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totem_spirit",
+                "option": "Eagle"
+              }
             },
             {
               "id": "cf_barbarian_3_wolf_path_of_the_totem_warrior",
@@ -401842,7 +401859,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an ally-facing, rage-gated passive advantage grant near you — no vocabulary for a party-facing conditional advantage aura."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totem_spirit",
+                "option": "Wolf"
+              }
             },
             {
               "id": "cf_barbarian_3_elk_path_of_the_totem_warrior",
@@ -401864,7 +401885,11 @@
                     "armorState": "not_heavy"
                   }
                 }
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totem_spirit",
+                "option": "Elk"
+              }
             },
             {
               "id": "cf_barbarian_3_tiger_path_of_the_totem_warrior",
@@ -401875,7 +401900,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-gated jump-distance bonus — jump distance isn't modeled."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totem_spirit",
+                "option": "Tiger"
+              }
             },
             {
               "id": "cf_barbarian_3_battlerager_armor_path_of_the_battlerager",
@@ -402140,6 +402169,29 @@
               ]
             },
             {
+              "id": "cf_barbarian_6_aspect_of_the_beast_path_of_the_totem_warrior",
+              "name": "Aspect of the Beast (Path of the Totem Warrior)",
+              "description": "At 6th level you gain a magical benefit based on a totem animal of your choice. It can be the animal you chose at 3rd level or a different one.",
+              "source": "Player's Handbook (2014) p. 50",
+              "subclass": "sc_barbarian_path_of_the_totem_warrior",
+              "choices": [
+                {
+                  "id": "fc_barbarian_aspect_of_the_beast",
+                  "kind": "selection",
+                  "label": "Aspect of the Beast",
+                  "count": 1,
+                  "options": [
+                    "Bear",
+                    "Eagle",
+                    "Wolf",
+                    "Elk",
+                    "Tiger"
+                  ]
+                }
+              ],
+              "resolution": "automatic"
+            },
+            {
               "id": "cf_barbarian_6_aspect_of_the_bear_path_of_the_totem_warrior",
               "name": "Aspect of the Bear (Path of the Totem Warrior)",
               "description": "You gain the might of a bear. Your carrying capacity (including maximum load and maximum lift) is doubled, and you have advantage on Strength checks made to push, pull, lift, or break objects.",
@@ -402148,7 +402200,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: doubled carrying capacity (a known gap — carrying-capacity categories aren't modeled) and advantage on Strength checks for specific task categories with no supported gate."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_aspect_of_the_beast",
+                "option": "Bear"
+              }
             },
             {
               "id": "cf_barbarian_6_aspect_of_the_eagle_path_of_the_totem_warrior",
@@ -402159,7 +402215,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an extended-vision-range grant (no supported \"see at long range\" senses kind) and Perception-in-dim-light advantage (the same gap already known from Skulker)."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_aspect_of_the_beast",
+                "option": "Eagle"
+              }
             },
             {
               "id": "cf_barbarian_6_aspect_of_the_wolf_path_of_the_totem_warrior",
@@ -402170,7 +402230,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: tracking-while-traveling-fast and stealth-while-traveling-normally — travel-pace-conditional rules aren't modeled."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_aspect_of_the_beast",
+                "option": "Wolf"
+              }
             },
             {
               "id": "cf_barbarian_6_aspect_of_the_elk_path_of_the_totem_warrior",
@@ -402181,7 +402245,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a doubled travel pace for yourself and up to ten nearby companions — travel pace isn't modeled."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_aspect_of_the_beast",
+                "option": "Elk"
+              }
             },
             {
               "id": "cf_barbarian_6_aspect_of_the_tiger_path_of_the_totem_warrior",
@@ -402202,7 +402270,11 @@
                     "Survival"
                   ]
                 }
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_aspect_of_the_beast",
+                "option": "Tiger"
+              }
             },
             {
               "id": "cf_barbarian_6_reckless_abandon_path_of_the_battlerager",
@@ -402551,6 +402623,29 @@
               ]
             },
             {
+              "id": "cf_barbarian_14_totemic_attunement_path_of_the_totem_warrior",
+              "name": "Totemic Attunement (Path of the Totem Warrior)",
+              "description": "At 14th level you gain a magical benefit based on a totem animal of your choice. It can be an animal you chose before or a different one.",
+              "source": "Player's Handbook (2014) p. 50",
+              "subclass": "sc_barbarian_path_of_the_totem_warrior",
+              "choices": [
+                {
+                  "id": "fc_barbarian_totemic_attunement",
+                  "kind": "selection",
+                  "label": "Totemic Attunement",
+                  "count": 1,
+                  "options": [
+                    "Bear",
+                    "Eagle",
+                    "Wolf",
+                    "Elk",
+                    "Tiger"
+                  ]
+                }
+              ],
+              "resolution": "automatic"
+            },
+            {
               "id": "cf_barbarian_14_bear_path_of_the_totem_warrior",
               "name": "Bear (Path of the Totem Warrior)",
               "description": "While you're raging, any creature within 5 feet of you that's hostile to you has disadvantage on attack rolls against targets other than you or another character with this feature. An enemy is immune to this effect if it can't see or hear you or if it can't be frightened.",
@@ -402559,7 +402654,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-and-proximity-gated passive debuff (disadvantage on attacks against others) applied to hostile creatures near you."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totemic_attunement",
+                "option": "Bear"
+              }
             },
             {
               "id": "cf_barbarian_14_eagle_path_of_the_totem_warrior",
@@ -402581,7 +402680,11 @@
                     "duration": "while_raging"
                   }
                 }
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totemic_attunement",
+                "option": "Eagle"
+              }
             },
             {
               "id": "cf_barbarian_14_wolf_path_of_the_totem_warrior",
@@ -402592,7 +402695,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-and-hit-triggered bonus-action prone effect on a target."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totemic_attunement",
+                "option": "Wolf"
+              }
             },
             {
               "id": "cf_barbarian_14_elk_path_of_the_totem_warrior",
@@ -402603,7 +402710,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-gated bonus-action movement-through-creatures effect with a saving-throw-gated prone-and-damage rider."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totemic_attunement",
+                "option": "Elk"
+              }
             },
             {
               "id": "cf_barbarian_14_tiger_path_of_the_totem_warrior",
@@ -402614,7 +402725,11 @@
               "subclass": "sc_barbarian_path_of_the_totem_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a movement-and-rage-conditional bonus-action extra attack — the runtime has no way to display or consume an attack count (a known gap — see \"Missing runtime vocabulary\")."
-              ]
+              ],
+              "requiresSelection": {
+                "choiceId": "fc_barbarian_totemic_attunement",
+                "option": "Tiger"
+              }
             },
             {
               "id": "cf_barbarian_14_spiked_retribution_path_of_the_battlerager",
@@ -402783,6 +402898,14 @@
                   "maximum": 24
                 }
               ]
+            }
+          ],
+          "resources": [
+            {
+              "name": "Rage",
+              "uses": "unlimited",
+              "recovery": "long_rest",
+              "spendCondition": "rage"
             }
           ]
         }
@@ -408123,7 +408246,14 @@
             "8": 1,
             "9": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Wild Shape",
+              "uses": "unlimited",
+              "recovery": "short_rest"
+            }
+          ]
         }
       ],
       "primaryAbility": "wis",
@@ -411162,10 +411292,7 @@
               "uses": 5,
               "recovery": "long_rest"
             }
-          ],
-          "spellSlots": {
-            "1": 2
-          }
+          ]
         },
         {
           "level": 2,
@@ -413180,9 +413307,6 @@
               ]
             }
           ],
-          "spellSlots": {
-            "1": 2
-          },
           "spellsPrepared": 0
         },
         {
@@ -422325,7 +422449,6 @@
   "species": [
     {
       "id": "r_dragonborn",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dragonborn",
       "speed": 30,
@@ -422553,7 +422676,6 @@
     },
     {
       "id": "r_dwarf_hill",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dwarf, Hill",
       "speed": 25,
@@ -422695,7 +422817,6 @@
     },
     {
       "id": "r_dwarf_mountain",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Dwarf, Mountain",
       "speed": 25,
@@ -422838,7 +422959,6 @@
     },
     {
       "id": "r_elf_drow_dark",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Elf, Drow / Dark",
       "speed": 30,
@@ -423148,7 +423268,6 @@
     },
     {
       "id": "r_elf_wood",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Elf, Wood",
       "speed": 35,
@@ -423265,7 +423384,6 @@
     },
     {
       "id": "r_gnome_forest",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Gnome, Forest",
       "speed": 25,
@@ -423359,7 +423477,6 @@
     },
     {
       "id": "r_gnome_rock",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Gnome, Rock",
       "speed": 25,
@@ -423541,7 +423658,6 @@
     },
     {
       "id": "r_half_orc",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Half-Orc",
       "speed": 30,
@@ -423640,7 +423756,6 @@
     },
     {
       "id": "r_halfling_lightfoot",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Halfling, Lightfoot",
       "speed": 25,
@@ -423715,7 +423830,6 @@
     },
     {
       "id": "r_halfling_stout",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Halfling, Stout",
       "speed": 25,
@@ -423842,7 +423956,6 @@
     },
     {
       "id": "r_tiefling",
-      "choices": { "coreLanguageChoice": {"fixed": ["Common"], "count": 2, "from": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"]} },
       "ruleset": "5e",
       "name": "Tiefling",
       "speed": 30,
