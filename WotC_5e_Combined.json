@@ -403730,6 +403730,17 @@
               "subclass": "sc_barbarian_path_of_wild_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated detection action with no target-selection or display vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "magic_awareness",
+                  "label": "Magic Awareness",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -404014,6 +404025,17 @@
               "subclass": "sc_barbarian_path_of_wild_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated action granting a choice of a rollable check bonus or a spell-slot restoration to a chosen creature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "bolstering_magic",
+                  "label": "Bolstering Magic",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -404148,6 +404170,19 @@
               "subclass": "sc_barbarian_path_of_the_ancestral_guardian",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated free cast chosen between two specific spells — no vocabulary for a raw two-named-spell choice."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "consult_the_spirits",
+                  "label": "Consult the Spirits",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -404215,6 +404250,17 @@
               "subclass": "sc_barbarian_path_of_the_beast",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-and-hit-triggered, saving-throw-gated choice of a forced-reaction-attack or bonus damage effect on the target."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "infectious_fury",
+                  "label": "Infectious Fury",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -404460,6 +404506,17 @@
               "subclass": "sc_barbarian_path_of_the_beast",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rage-entry-triggered temporary-HP grant to yourself plus a shared bonus-damage benefit granted to multiple chosen allies for the rage's duration."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "call_the_hunt",
+                  "label": "Call the Hunt",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405008,6 +405065,19 @@
               "subclass": "sc_bard_college_of_glamour",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a timed performance granting a saving-throw-gated charm effect on multiple chosen targets."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "enthralling_performance",
+                  "label": "Enthralling Performance",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405118,6 +405188,19 @@
               "subclass": "sc_bard_college_of_whispers",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a timed conversation granting a saving-throw-gated frighten effect on a target."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "words_of_terror",
+                  "label": "Words of Terror",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405140,6 +405223,18 @@
               "subclass": "sc_bard_college_of_creation",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered temporary item creation with a value cap and resource-spend override."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "performance_of_creation",
+                  "label": "Performance of Creation",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405312,11 +405407,29 @@
               "name": "Additional Magical Secrets (College of Lore)",
               "description": "At 6th level, you learn two spells of your choice from any class. A spell you choose must be of a level you can cast, as shown on the Bard table, or a cantrip. The chosen spells count as bard spells for you but don't count against the number of bard spells you know.",
               "source": "Player's Handbook (2014) p. 55",
-              "resolution": "manual",
+              "resolution": "automatic",
               "subclass": "sc_bard_college_of_lore",
-              "resolutionNotes": [
-                "Reviewed and intentionally manual: a free-form pick of two spells from any class — the app doesn't support an unrestricted cross-class spell choice."
-              ]
+              "choices": [
+                {
+                  "id": "fc_bard_additional_magical_secrets",
+                  "kind": "spell",
+                  "lists": [
+                    "sl_artificer",
+                    "sl_bard",
+                    "sl_cleric",
+                    "sl_druid",
+                    "sl_paladin",
+                    "sl_ranger",
+                    "sl_sorcerer",
+                    "sl_warlock",
+                    "sl_wizard"
+                  ],
+                  "count": 2,
+                  "maxLevel": 3,
+                  "mode": "known"
+                }
+              ],
+              "hidden": true
             },
             {
               "id": "cf_bard_6_extra_attack_college_of_valor",
@@ -405339,6 +405452,18 @@
               "subclass": "sc_bard_college_of_glamour",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-spend bonus action granting a repeatable free spell cast plus a passive save-auto-fail rider on an existing charm."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "mantle_of_majesty",
+                  "label": "Mantle of Majesty",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405362,6 +405487,19 @@
               "subclass": "sc_bard_college_of_whispers",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a death-triggered reaction capturing a disguise, followed by an action-triggered transformation with an opposed-check-based detection mechanic."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "mantle_of_whispers",
+                  "label": "Mantle of Whispers",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405373,6 +405511,18 @@
               "subclass": "sc_bard_college_of_creation",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a summoned, independently-acting animated item companion with its own stat block and action options."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "animating_performance",
+                  "label": "Animating Performance",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405395,6 +405545,18 @@
               "subclass": "sc_bard_college_of_eloquence",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered, resource-gated comprehension effect on multiple chosen creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "universal_speech",
+                  "label": "Universal Speech",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405406,6 +405568,18 @@
               "subclass": "sc_bard_college_of_spirits",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a long, multi-participant ritual granting a free-form temporary spell pick restricted to two schools — the same restricted-spell-choice gap already known from several feats."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "spirit_session",
+                  "label": "Spirit Session",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -405527,7 +405701,8 @@
                   ],
                   "count": 2,
                   "maxLevel": 5,
-                  "mode": "known"
+                  "mode": "known",
+                  "includedInKnown": true
                 }
               ],
               "hidden": true
@@ -405659,7 +405834,8 @@
                   ],
                   "count": 2,
                   "maxLevel": 7,
-                  "mode": "known"
+                  "mode": "known",
+                  "includedInKnown": true
                 }
               ],
               "hidden": true
@@ -405695,6 +405871,19 @@
               "subclass": "sc_bard_college_of_glamour",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-spend bonus action imposing a saving throw on any creature that attacks you, redirecting the attack on a failure."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "unbreakable_majesty",
+                  "label": "Unbreakable Majesty",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405717,6 +405906,18 @@
               "subclass": "sc_bard_college_of_whispers",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered, saving-throw-gated long-duration charm with a bespoke secret-revealing mechanic."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "shadow_lore",
+                  "label": "Shadow Lore",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405739,6 +405940,19 @@
               "subclass": "sc_bard_college_of_eloquence",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction that regrants a Bardic Inspiration die contingent on another creature's roll succeeding — no vocabulary for branching on a roll outcome."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "infectious_inspiration",
+                  "label": "Infectious Inspiration",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "cha",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -405887,7 +406101,8 @@
                   ],
                   "count": 2,
                   "maxLevel": 9,
-                  "mode": "known"
+                  "mode": "known",
+                  "includedInKnown": true
                 }
               ],
               "hidden": true
@@ -406389,6 +406604,20 @@
               "subclass": "sc_cleric_light_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction imposing disadvantage on an incoming attack roll before the outcome is known."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "warding_flare",
+                  "label": "Warding Flare",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -406580,6 +406809,20 @@
               "subclass": "sc_cleric_tempest_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction dealing save-for-half damage to an attacker."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "wrath_of_the_storm",
+                  "label": "Wrath of the Storm",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -406733,6 +406976,19 @@
               "subclass": "sc_cleric_war_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action weapon attack — no per-feature resource field exists for class features."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "war_priest",
+                  "label": "War Priest",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -407007,6 +407263,18 @@
               "subclass": "sc_cleric_forge_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a long-rest-triggered ritual that temporarily makes a chosen nonmagical item magical."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "blessing_of_the_forge",
+                  "label": "Blessing of the Forge",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -407097,6 +407365,19 @@
               "subclass": "sc_cleric_grave_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated detection action with no runtime target to apply it to."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "eyes_of_the_grave",
+                  "label": "Eyes of the Grave",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -407254,6 +407535,17 @@
               "subclass": "sc_cleric_peace_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bond mechanic granting a proximity-conditional roll bonus to multiple chosen creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "emboldening_bond",
+                  "label": "Emboldening Bond",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -407372,6 +407664,16 @@
                       "range": 300
                     }
                   ]
+                },
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "eyes_of_night_share",
+                  "label": "Eyes of Night (Share)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
                 }
               ],
               "resolutionNotes": [
@@ -407592,6 +407894,10 @@
               "sharedPool": "channel_divinity",
               "uses": 1,
               "recovery": "short_rest"
+            },
+            {
+              "name": "Harness Divine Power",
+              "uses": 1
             }
           ],
           "cantripsKnown": 3
@@ -407788,6 +408094,20 @@
               "subclass": "sc_cleric_grave_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction that downgrades a critical hit to a normal hit, extendable to nearby creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "sentinel_at_deaths_door",
+                  "label": "Sentinel at Death's Door",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -407799,6 +408119,19 @@
               "subclass": "sc_cleric_order_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated casting-time override for enchantment spells."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "embodiment_of_the_law",
+                  "label": "Embodiment of the Law",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -407821,6 +408154,17 @@
               "subclass": "sc_cleric_twilight_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated, lighting-condition-gated flying speed grant."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "steps_of_night",
+                  "label": "Steps of Night",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -407835,6 +408179,10 @@
               "sharedPool": "channel_divinity",
               "uses": 2,
               "recovery": "short_rest"
+            },
+            {
+              "name": "Harness Divine Power",
+              "uses": 2
             }
           ],
           "cantripsKnown": 4
@@ -408187,6 +408535,18 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a percentile-roll-gated, fully DM-adjudicated wish-like effect — no equivalent anywhere in the schema, and not expected to have one."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "divine_intervention",
+                  "label": "Divine Intervention",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -408371,6 +408731,19 @@
               "subclass": "sc_cleric_knowledge_domain",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated divination ritual with no runtime target to apply it to."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "visions_of_the_past",
+                  "label": "Visions of the Past",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -408607,6 +408980,10 @@
               "sharedPool": "channel_divinity",
               "uses": 3,
               "recovery": "short_rest"
+            },
+            {
+              "name": "Harness Divine Power",
+              "uses": 3
             }
           ],
           "cantripsKnown": 5
@@ -408957,6 +409334,18 @@
               "subclass": "sc_druid_circle_of_the_land",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a short-rest resource recovery mechanic tied to spending spell slots — no vocabulary for recovering resources mid-adventuring-day by choice."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "natural_recovery",
+                  "label": "Natural Recovery",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -409380,6 +409769,19 @@
               "subclass": "sc_druid_circle_of_the_shepherd",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a summoned, choice-of-three area aura with distinct passive and reaction benefits per choice."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "spirit_totem",
+                  "label": "Spirit Totem",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -409478,6 +409880,17 @@
               "subclass": "sc_druid_circle_of_stars",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a fixed cantrip/spell grant (structurable in isolation) bundled with a resource-gated free cast and a cosmetic table roll — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "star_map_guiding_bolt",
+                  "label": "Star Map (Guiding Bolt)",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -409564,6 +409977,11 @@
               "name": "Wild Shape",
               "uses": 2,
               "recovery": "short_rest"
+            },
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 2,
+              "subclass": "sc_druid_circle_of_dreams"
             }
           ],
           "cantripsKnown": 2
@@ -409574,7 +409992,14 @@
             "1": 4,
             "2": 2
           },
-          "cantripsKnown": 2
+          "cantripsKnown": 2,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 3,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 4,
@@ -409606,7 +410031,14 @@
             "1": 4,
             "2": 3
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 4,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 5,
@@ -409615,7 +410047,14 @@
             "2": 3,
             "3": 2
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 5,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 6,
@@ -409673,6 +410112,20 @@
               "subclass": "sc_druid_circle_of_spores",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a reaction that raises a corpse as a temporary, independently-acting zombie companion, gated behind a resource pool."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "fungal_infestation",
+                  "label": "Fungal Infestation",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -409684,6 +410137,18 @@
               "subclass": "sc_druid_circle_of_stars",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a daily table roll granting a resource-gated reaction that adds or subtracts a die from another creature's roll."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "cosmic_omen",
+                  "label": "Cosmic Omen",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -409703,7 +410168,14 @@
             "2": 3,
             "3": 3
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 6,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 7,
@@ -409713,7 +410185,14 @@
             "3": 3,
             "4": 1
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 7,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 8,
@@ -409747,7 +410226,14 @@
             "3": 3,
             "4": 2
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 8,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 9,
@@ -409758,7 +410244,14 @@
             "4": 3,
             "5": 1
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 9,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 10,
@@ -409822,6 +410315,19 @@
               "subclass": "sc_druid_circle_of_dreams",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action or action teleport for yourself or another creature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "hidden_paths",
+                  "label": "Hidden Paths",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -409866,6 +410372,18 @@
               "subclass": "sc_druid_circle_of_wildfire",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a death-triggered, resource-gated reaction that heals or damages a creature that enters a specific space."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "cauterizing_flames",
+                  "label": "Cauterizing Flames",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             }
           ],
@@ -409876,7 +410394,14 @@
             "4": 3,
             "5": 2
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 10,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 11,
@@ -409888,7 +410413,14 @@
             "5": 2,
             "6": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 11,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 12,
@@ -409924,7 +410456,14 @@
             "5": 2,
             "6": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 12,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 13,
@@ -409937,7 +410476,14 @@
             "6": 1,
             "7": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 13,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 14,
@@ -409973,6 +410519,18 @@
               "subclass": "sc_druid_circle_of_dreams",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated free cast chosen from three specific spells, one with bespoke rules for its target."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "walker_in_dreams",
+                  "label": "Walker in Dreams",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -409984,6 +410542,18 @@
               "subclass": "sc_druid_circle_of_the_shepherd",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a death/incapacitation-triggered summon of multiple independently-acting companion creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "faithful_summons",
+                  "label": "Faithful Summons",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -410029,6 +410599,18 @@
               "subclass": "sc_druid_circle_of_wildfire",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a death-triggered, resource-gated revival tied to an already-manual companion (Wildfire Spirit)."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "blazing_revival",
+                  "label": "Blazing Revival",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -410041,7 +410623,14 @@
             "6": 1,
             "7": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 14,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 15,
@@ -410055,7 +410644,14 @@
             "7": 1,
             "8": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 15,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 16,
@@ -410093,7 +410689,14 @@
             "7": 1,
             "8": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 16,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 17,
@@ -410108,7 +410711,14 @@
             "8": 1,
             "9": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 17,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 18,
@@ -410145,7 +410755,14 @@
             "8": 1,
             "9": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 18,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 19,
@@ -410184,7 +410801,14 @@
             "8": 1,
             "9": 1
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 19,
+              "subclass": "sc_druid_circle_of_dreams"
+            }
+          ]
         },
         {
           "level": 20,
@@ -410217,6 +410841,11 @@
               "name": "Wild Shape",
               "uses": "unlimited",
               "recovery": "short_rest"
+            },
+            {
+              "name": "Balm of the Summer Court",
+              "uses": 20,
+              "subclass": "sc_druid_circle_of_dreams"
             }
           ]
         }
@@ -410643,6 +411272,19 @@
               },
               "resolutionNotes": [
                 "The maneuver choice is structured; the superiority die and maneuver resolution follow the selected maneuver."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "superior_technique_die",
+                  "label": "Superior Technique Die",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -410851,6 +411493,19 @@
               "subclass": "sc_fighter_arcane_archer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: introduces the Arcane Shot resource pool and a choice of options from a dedicated spell-like list — no per-feature resource field exists for class features (see Missing runtime vocabulary), and the option choices themselves are individually complex triggered effects."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "arcane_shot",
+                  "label": "Arcane Shot",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 2
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -410898,6 +411553,19 @@
               "subclass": "sc_fighter_cavalier",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a hit-triggered mark applying disadvantage to a target's other attack rolls, plus a resource-gated bonus-action counterattack when the marked target damages someone else."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "unwavering_mark",
+                  "label": "Unwavering Mark",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "str",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -410933,6 +411601,18 @@
               "subclass": "sc_fighter_samurai",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus action granting self-advantage and temporary HP — no supported temporary-HP-grant effect type."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "fighting_spirit",
+                  "label": "Fighting Spirit",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 3
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -410980,6 +411660,17 @@
               "subclass": "sc_fighter_rune_knight",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action transformation bundling a size increase, saving-throw/check advantage, and bonus weapon damage."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "giants_might",
+                  "label": "Giant's Might",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -411000,6 +411691,29 @@
               "uses": 4,
               "recovery": "short_rest",
               "subclass": "sc_fighter_battle_master"
+            },
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 4,
+              "subclass": "sc_fighter_psi_warrior"
+            },
+            {
+              "name": "Regain a Psionic Energy Die",
+              "uses": 1,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_psi_warrior"
+            },
+            {
+              "name": "Telekinetic Movement",
+              "uses": 1,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_psi_warrior"
+            },
+            {
+              "name": "Rune Invocations",
+              "uses": 2,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_rune_knight"
             }
           ]
         },
@@ -411044,6 +411758,13 @@
               "resolutionNotes": [
                 "Reviewed and intentionally manual: the well-documented \"Extra Attack count\" gap — the runtime has no way to display or consume an attack count."
               ]
+            }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 6,
+              "subclass": "sc_fighter_psi_warrior"
             }
           ]
         },
@@ -411164,6 +411885,20 @@
               "subclass": "sc_fighter_cavalier",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction granting an AC bonus and conditional resistance to a nearby target."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "warding_maneuver",
+                  "label": "Warding Maneuver",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "con",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -411186,6 +411921,19 @@
               "subclass": "sc_fighter_psi_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: both powers spend the unstructured Psionic Energy resource (see Psionic Power) on a bonus-action flying-speed grant or a saving-throw-gated forced-movement effect."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "psi_powered_leap",
+                  "label": "Psi-Powered Leap",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -411197,6 +411945,18 @@
               "subclass": "sc_fighter_rune_knight",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction forcing an attacker to reroll."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "runic_shield",
+                  "label": "Runic Shield",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             }
           ],
@@ -411206,6 +411966,12 @@
               "uses": 5,
               "recovery": "short_rest",
               "subclass": "sc_fighter_battle_master"
+            },
+            {
+              "name": "Rune Invocations",
+              "uses": 3,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_rune_knight"
             }
           ]
         },
@@ -411252,6 +412018,11 @@
             {
               "name": "Indomitable",
               "uses": 1
+            },
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 8,
+              "subclass": "sc_fighter_psi_warrior"
             }
           ]
         },
@@ -411362,6 +412133,14 @@
                 "Reviewed and intentionally manual: a one-time cosmetic height roll bundled with a scaling increase to an already-manual feature (Giant's Might) — bundled as one feature."
               ]
             }
+          ],
+          "resources": [
+            {
+              "name": "Rune Invocations",
+              "uses": 4,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_rune_knight"
+            }
           ]
         },
         {
@@ -411414,6 +412193,11 @@
             {
               "name": "Indomitable",
               "uses": 2
+            },
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 10,
+              "subclass": "sc_fighter_psi_warrior"
             }
           ]
         },
@@ -411556,6 +412340,18 @@
               "subclass": "sc_fighter_psi_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: spends the unstructured Psionic Energy resource on a bonus-action half-cover grant to multiple chosen creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "bulwark_of_force",
+                  "label": "Bulwark of Force",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -411576,6 +412372,12 @@
               "uses": 6,
               "recovery": "short_rest",
               "subclass": "sc_fighter_battle_master"
+            },
+            {
+              "name": "Rune Invocations",
+              "uses": 10,
+              "recovery": "short_rest",
+              "subclass": "sc_fighter_rune_knight"
             }
           ]
         },
@@ -411618,6 +412420,11 @@
             {
               "name": "Indomitable",
               "uses": 3
+            },
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 12,
+              "subclass": "sc_fighter_psi_warrior"
             }
           ]
         },
@@ -411706,6 +412513,18 @@
               "subclass": "sc_fighter_samurai",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction that grants an interrupting extra turn at 0 HP — no vocabulary for altering turn order."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "strength_before_death",
+                  "label": "Strength before Death",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -411717,6 +412536,18 @@
               "subclass": "sc_fighter_psi_warrior",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a fixed spell grant (structurable in isolation) bundled with a resource-gated free cast and a concentration-triggered repeating bonus-action attack — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "telekinetic_master",
+                  "label": "Telekinetic Master",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -412668,6 +413499,18 @@
               ],
               "resolutionNotes": [
                 "The Tongue of Dragons language choice is structured. Draconic Presence (a once-per-long-rest reroll limited to Intimidation/Persuasion checks) and Draconic Strike (changing an unarmed strike's damage type on the fly) both have no supported vocabulary and remain manual."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "draconic_disciple",
+                  "label": "Draconic Disciple",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -412679,6 +413522,17 @@
               "subclass": "sc_monk_way_of_the_ascendant_dragon",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated AoE save-for-half breath attack that replaces one attack of the Attack action — no vocabulary for replacing a specific attack with an AoE effect."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "breath_of_the_dragon",
+                  "label": "Breath of the Dragon",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -412810,6 +413664,18 @@
               "subclass": "sc_monk_way_of_the_open_hand",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action self-heal for a scaling flat amount — no supported healing-grant effect type."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "wholeness_of_body",
+                  "label": "Wholeness of Body",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -412887,6 +413753,17 @@
               "subclass": "sc_monk_way_of_the_ascendant_dragon",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated flying speed tied to the already-manual Step of the Wind feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "wings_unfurled",
+                  "label": "Wings Unfurled",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -413093,6 +413970,18 @@
               "subclass": "sc_monk_way_of_the_ascendant_dragon",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action aura offering a choice between a repeatable frighten effect or a damage-type resistance shared with allies."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "aspect_of_the_wyrm",
+                  "label": "Aspect of the Wyrm",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -413295,6 +414184,18 @@
               "subclass": "sc_monk_way_of_mercy",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a ki-spend resurrection effect with a condition-cleansing rider — no supported vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "hand_of_ultimate_mercy",
+                  "label": "Hand of Ultimate Mercy",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -413546,6 +414447,20 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated (1 + Charisma modifier, long rest) detection action. The \"1 +\" baseline can't be expressed by the `ability_mod` ScalingValue kind, which only supports a `min` floor, not an additive offset on top of a positive modifier — and detection actions have no runtime target regardless."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "divine_sense",
+                  "label": "Divine Sense",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "cha",
+                    "add": 1,
+                    "min": 0
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -414930,6 +415845,19 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated action ending a spell on self or a willing target — no supported dispel-on-target vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "cleansing_touch",
+                  "label": "Cleansing Touch",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "cha",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -414970,6 +415898,18 @@
               "subclass": "sc_paladin_oath_of_the_ancients",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated HP floor on a near-death reduction, plus unconditional aging immunity with no supported vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "undying_sentinel",
+                  "label": "Undying Sentinel",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415036,6 +415976,20 @@
               "subclass": "sc_paladin_oath_of_glory",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction granting an AC bonus to a target plus a conditional counterattack on a miss."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "glorious_defense",
+                  "label": "Glorious Defense",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "cha",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -415193,6 +416147,18 @@
               "subclass": "sc_paladin_oath_of_devotion",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute AoE damage aura plus a save-advantage rider scoped to specific caster creature types."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "holy_nimbus",
+                  "label": "Holy Nimbus",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415204,6 +416170,18 @@
               "subclass": "sc_paladin_oath_of_the_ancients",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute transformation bundling passive healing, an action-economy change, and enemy save disadvantage."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "elder_champion",
+                  "label": "Elder Champion",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415215,6 +416193,18 @@
               "subclass": "sc_paladin_oath_of_vengeance",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-hour transformation granting a flying speed plus a saving-throw-gated AoE frighten aura."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "avenging_angel",
+                  "label": "Avenging Angel",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415226,6 +416216,18 @@
               "subclass": "sc_paladin_oathbreaker",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute transformation bundling an AoE damage effect, a passive attack-disadvantage aura, and a repeatable bonus-action attack."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "dread_lord",
+                  "label": "Dread Lord",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415237,6 +416239,18 @@
               "subclass": "sc_paladin_oath_of_the_crown",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-hour transformation bundling three passive party-facing and self-facing benefits."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "exalted_champion",
+                  "label": "Exalted Champion",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415248,6 +416262,18 @@
               "subclass": "sc_paladin_oath_of_conquest",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute transformation bundling all-damage resistance, an extra attack, and an expanded critical-hit range — Beholden doesn't resolve critical hits."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "invincible_conqueror",
+                  "label": "Invincible Conqueror",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415270,6 +416296,18 @@
               "subclass": "sc_paladin_oath_of_glory",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute transformation bundling check advantage, a miss-to-hit override, and a reroll-on-fail effect."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "living_legend",
+                  "label": "Living Legend",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -415281,6 +416319,18 @@
               "subclass": "sc_paladin_oath_of_the_watchers",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated 1-minute transformation bundling truesight, targeted attack-roll advantage, and a saving-throw-gated banishment effect."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "mortal_bulwark",
+                  "label": "Mortal Bulwark",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -415754,6 +416804,17 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a hit-triggered mark granting scaling bonus damage on subsequent hits, resource-gated — the same unstructured \"designated target\" mark concept as Monster Slayer's Slayer's Prey, with no per-feature resource field to track the mark's duration either."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "favored_foe",
+                  "label": "Favored Foe",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -416131,6 +417192,19 @@
               "subclass": "sc_ranger_horizon_walker",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated divination action with no target/effect to apply."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "detect_portal",
+                  "label": "Detect Portal",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -416201,6 +417275,19 @@
               "subclass": "sc_ranger_monster_slayer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated information-only action (reveals resistances/immunities/vulnerabilities) with no runtime target to apply that to."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "hunters_sense",
+                  "label": "Hunter's Sense",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -416560,6 +417647,18 @@
               "subclass": "sc_ranger_drakewarden",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: introduces a full summoned-drake stat block that scales with proficiency bonus and takes its own turn — companions aren't modeled."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "drake_companion",
+                  "label": "Drake Companion",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -416803,6 +417902,19 @@
               "subclass": "sc_ranger_horizon_walker",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated free casting of a specific spell with a shortened duration override — no vocabulary for overriding a granted spell's duration."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "ethereal_step",
+                  "label": "Ethereal Step",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -416836,6 +417948,17 @@
               "subclass": "sc_ranger_swarmkeeper",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action flying speed grant."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "writhing_tide",
+                  "label": "Writhing Tide",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -417068,6 +418191,20 @@
               "subclass": "sc_ranger_monster_slayer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction that can counter another creature's spellcasting or teleportation."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "magic_users_nemesis",
+                  "label": "Magic-User's Nemesis",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -417079,6 +418216,18 @@
               "subclass": "sc_ranger_fey_wanderer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: grants a specific spell as a known spell with a free daily casting and an optional concentration-removal modification — the free-cast-with-modified-duration shape has no supported vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "fey_reinforcements",
+                  "label": "Fey Reinforcements",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -417101,6 +418250,18 @@
               "subclass": "sc_ranger_drakewarden",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated AoE save-for-half breath attack tied to the unmodeled drake companion."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "drakes_breath",
+                  "label": "Drake's Breath",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -417310,6 +418471,19 @@
               "subclass": "sc_ranger_fey_wanderer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated free casting of a specific spell with an added \"bring a second creature along\" rider — no vocabulary for modifying a granted spell's targeting."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "misty_wanderer",
+                  "label": "Misty Wanderer",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -417321,6 +418495,18 @@
               "subclass": "sc_ranger_swarmkeeper",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction granting damage resistance plus a teleport."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "swarming_dispersal",
+                  "label": "Swarming Dispersal",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -417332,6 +418518,18 @@
               "subclass": "sc_ranger_drakewarden",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: extends the unmodeled drake companion with more bonus damage, a size increase, and a shared-resistance reaction."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "perfected_bond_reaction",
+                  "label": "Perfected Bond (Reaction)",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             }
           ],
@@ -418234,6 +419432,17 @@
               "subclass": "sc_rogue_phantom",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated, Sneak-Attack-triggered bonus necrotic damage effect applied to a second target."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "wails_from_the_grave",
+                  "label": "Wails from the Grave",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -418267,6 +419476,18 @@
               "subclass": "sc_rogue_soulknife",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: spends the unstructured Psionic Energy resource on an action-triggered telepathic link to multiple chosen creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "psychic_whispers_free",
+                  "label": "Psychic Whispers (Free)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -418314,6 +419535,19 @@
                 "The sheet displays and rolls both attacks. The player applies the free-hand and bonus-action requirements."
               ]
             }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 4,
+              "subclass": "sc_rogue_soulknife"
+            },
+            {
+              "name": "Regain a Psionic Energy Die",
+              "uses": 1,
+              "recovery": "short_rest",
+              "subclass": "sc_rogue_soulknife"
+            }
           ]
         },
         {
@@ -418332,6 +419566,13 @@
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a hit-triggered reaction halving incoming damage — reaction triggers on being hit have no supported vocabulary."
               ]
+            }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 6,
+              "subclass": "sc_rogue_soulknife"
             }
           ]
         },
@@ -418489,6 +419730,13 @@
                 "Reviewed and intentionally manual: spends the unstructured Psionic Energy resource on a roll-distance bonus-action teleport."
               ]
             }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 8,
+              "subclass": "sc_rogue_soulknife"
+            }
           ]
         },
         {
@@ -418559,6 +419807,19 @@
               "subclass": "sc_rogue_inquisitive",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated detection action scoped to illusions and shapechangers, which the app doesn't model as a distinct target category."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "unerring_eye",
+                  "label": "Unerring Eye",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "wis",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -418603,6 +419864,18 @@
               "subclass": "sc_rogue_phantom",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated transformation granting a flying speed, disadvantage against you, and movement-through-obstacles."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "ghost_walk",
+                  "label": "Ghost Walk",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -418614,7 +419887,26 @@
               "subclass": "sc_rogue_soulknife",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated (long rest, or the unstructured Psionic Energy die) invisibility effect with damage/save-triggered early termination."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "psychic_veil",
+                  "label": "Psychic Veil",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
+            }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 10,
+              "subclass": "sc_rogue_soulknife"
             }
           ]
         },
@@ -418671,6 +419963,19 @@
               "subclass": "sc_rogue_arcane_trickster",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a reaction that negates and temporarily steals a spell cast against you, gated behind a saving throw the app doesn't resolve."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "spell_thief",
+                  "label": "Spell Thief",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -418771,7 +420076,26 @@
               "subclass": "sc_rogue_soulknife",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a Sneak-Attack-triggered saving-throw-gated stun, rechargeable by spending the unstructured Psionic Energy resource."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "rend_mind",
+                  "label": "Rend Mind",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
+            }
+          ],
+          "resources": [
+            {
+              "name": "Psionic Energy Dice",
+              "uses": 12,
+              "subclass": "sc_rogue_soulknife"
             }
           ]
         },
@@ -419225,6 +420549,18 @@
               "subclass": "sc_sorcerer_wild_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a self-targeted advantage grant (no supported \"grant yourself advantage on your next roll\" vocabulary) whose recovery is tied to a DM-triggered roll on the Wild Magic Surge table."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "tides_of_chaos",
+                  "label": "Tides of Chaos",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -419247,6 +420583,19 @@
               "subclass": "sc_sorcerer_divine_soul",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-spend bonus applied after a failed save or missed attack roll, before the result is known — no vocabulary for a conditional post-roll bonus."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "favored_by_the_gods",
+                  "label": "Favored by the Gods",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -419296,6 +420645,18 @@
               "subclass": "sc_sorcerer_shadow_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a saving-throw-gated HP floor triggered by being reduced to 0, with a critical-hit and damage-type exception."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "strength_of_the_grave",
+                  "label": "Strength of the Grave",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -419459,6 +420820,18 @@
               "subclass": "sc_sorcerer_clockwork_soul",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction that cancels advantage/disadvantage on another creature's roll."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "restore_balance",
+                  "label": "Restore Balance",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -419519,6 +420892,18 @@
               ],
               "resolutionNotes": [
                 "All 15 spells (5 levels × 3 lunar phases) are known regardless of phase, so the merged spell table is a correct \"spells known\" grant. Choosing a phase each long rest and the once-per-long-rest free cast of a 1st-level spell from that phase have no supported vocabulary and remain manual."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "lunar_phase_spell",
+                  "label": "Lunar Phase Spell",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -419802,6 +421187,17 @@
               "subclass": "sc_sorcerer_lunar_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated cost reduction on Metamagic tied to which lunar phase (chosen in an already-manual feature) is active and which school the spell belongs to."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "lunar_boons",
+                  "label": "Lunar Boons",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420104,6 +421500,18 @@
               "subclass": "sc_sorcerer_clockwork_soul",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a bonus-action state granting advantage-denial and a roll-floor for 1 minute, with a resource-spend re-use option."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "trance_of_order",
+                  "label": "Trance of Order",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420268,6 +421676,18 @@
               "subclass": "sc_sorcerer_divine_soul",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action healing effect conditioned on your current HP total."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "unearthly_recovery",
+                  "label": "Unearthly Recovery",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420290,6 +421710,19 @@
               "subclass": "sc_sorcerer_storm_sorcery",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a flat damage immunity (structurable in isolation) bundled with a resource-gated flying-speed grant to multiple chosen creatures — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "wind_soul",
+                  "label": "Wind Soul",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420301,6 +421734,18 @@
               "subclass": "sc_sorcerer_aberrant_mind",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered teleport with an AoE saving-throw-gated damage-and-pull effect at the origin point."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "warping_implosion",
+                  "label": "Warping Implosion",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420312,6 +421757,18 @@
               "subclass": "sc_sorcerer_clockwork_soul",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated AoE action healing multiple chosen creatures, repairing objects, and ending existing spells."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "clockwork_cavalcade",
+                  "label": "Clockwork Cavalcade",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -420323,6 +421780,18 @@
               "subclass": "sc_sorcerer_lunar_magic",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus action whose effect branches on which lunar phase (chosen in an already-manual feature) is active, each branch involving AoE saves, damage, healing, or teleportation."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "lunar_phenomenon",
+                  "label": "Lunar Phenomenon",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -420683,6 +422152,19 @@
               "subclass": "sc_warlock_the_archfey",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered AoE saving-throw-gated charm or frighten effect."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "fey_presence",
+                  "label": "Fey Presence",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421297,6 +422779,17 @@
               "subclass": "sc_warlock_the_fathomless",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated summoned, movable attacking object with level-scaling damage."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "tentacle_of_the_deeps",
+                  "label": "Tentacle of the Deeps",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421368,6 +422861,18 @@
               "subclass": "sc_warlock_the_genie",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an item grant bundled with an action-triggered pocket-dimension refuge and an on-hit bonus damage rider whose type depends on the unstructured genie-kind choice."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "genies_vessel_bottled_respite",
+                  "label": "Genie's Vessel (Bottled Respite)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421453,6 +422958,17 @@
               "subclass": "sc_warlock_the_undead",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated transformation granting temporary HP (unsupported), an on-hit saving-throw-gated frighten, and a condition immunity gated on the transformation's active state."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "form_of_dread",
+                  "label": "Form of Dread",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -421460,7 +422976,14 @@
             "1": 1
           },
           "cantripsKnown": 2,
-          "spellsPrepared": 2
+          "spellsPrepared": 2,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 2,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 2,
@@ -421490,7 +423013,14 @@
             "1": 2
           },
           "cantripsKnown": 2,
-          "spellsPrepared": 3
+          "spellsPrepared": 3,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 3,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 3,
@@ -421555,6 +423085,17 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated failed-check reroll boost usable by whichever creature is wearing the amulet — not necessarily the warlock — which is more than the existing proficiency-bonus-scaled resource vocabulary can express (the amulet is transferable equipment, not a character-bound resource)."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "pact_of_the_talisman",
+                  "label": "Pact of the Talisman",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -421562,7 +423103,14 @@
             "2": 2
           },
           "cantripsKnown": 2,
-          "spellsPrepared": 4
+          "spellsPrepared": 4,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 4,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 4,
@@ -421600,7 +423148,14 @@
             "2": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 5
+          "spellsPrepared": 5,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 5,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 5,
@@ -421608,7 +423163,14 @@
             "3": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 6
+          "spellsPrepared": 6,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 6,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 6,
@@ -421622,6 +423184,20 @@
               "subclass": "sc_warlock_the_archfey",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a damage-triggered reaction granting invisibility and a teleport."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "misty_escape",
+                  "label": "Misty Escape",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -421633,6 +423209,19 @@
               "subclass": "sc_warlock_the_fiend",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-spend bonus applied after seeing a roll but before its result — no vocabulary for a conditional post-roll bonus."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "dark_ones_own_luck",
+                  "label": "Dark One's Own Luck",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421644,6 +423233,20 @@
               "subclass": "sc_warlock_the_great_old_one",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a reaction imposing disadvantage on an attacker, with a conditional advantage rider on a miss."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "entropic_ward",
+                  "label": "Entropic Ward",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -421655,6 +423258,18 @@
               "subclass": "sc_warlock_the_undying",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated healing effect triggered by succeeding on a death save or stabilizing another creature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "defy_death",
+                  "label": "Defy Death",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421735,6 +423350,17 @@
               "subclass": "sc_warlock_the_genie",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: the damage resistance depends on the unstructured genie-kind choice (Otherworldly Patron: The Genie). The flying-speed bonus action's use pool scales with proficiency bonus, which class-level resources can't express (only a flat numeric count), so it isn't tracked either."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "elemental_gift",
+                  "label": "Elemental Gift",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421753,7 +423379,14 @@
             "3": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 7
+          "spellsPrepared": 7,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 7,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 7,
@@ -421761,7 +423394,14 @@
             "4": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 8
+          "spellsPrepared": 8,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 8,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 8,
@@ -421799,7 +423439,14 @@
             "4": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 9
+          "spellsPrepared": 9,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 9,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 9,
@@ -421807,7 +423454,14 @@
             "5": 2
           },
           "cantripsKnown": 3,
-          "spellsPrepared": 10
+          "spellsPrepared": 10,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 10,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 10,
@@ -421917,6 +423571,18 @@
               ],
               "resolutionNotes": [
                 "Evard's Black Tentacles is granted as a known spell. Its once-per-long-rest free cast has no per-feature use-pool field to track, and the temporary hit points on cast and the damage-can't-break-concentration rider have no supported vocabulary; all three remain manual."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "grasping_tentacles",
+                  "label": "Grasping Tentacles",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -421955,7 +423621,14 @@
             "5": 2
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 10
+          "spellsPrepared": 10,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 11,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 11,
@@ -421990,7 +423663,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 11
+          "spellsPrepared": 11,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 12,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 12,
@@ -422032,7 +423712,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 11
+          "spellsPrepared": 11,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 13,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 13,
@@ -422067,7 +423754,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 12
+          "spellsPrepared": 12,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 14,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 14,
@@ -422081,6 +423775,19 @@
               "subclass": "sc_warlock_the_archfey",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered, saving-throw-gated charm/frighten effect with a damage-triggered early end."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "dark_delirium",
+                  "label": "Dark Delirium",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422092,6 +423799,18 @@
               "subclass": "sc_warlock_the_fiend",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an on-hit triggered banishment-and-return effect with conditional bonus damage."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "hurl_through_hell",
+                  "label": "Hurl Through Hell",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422114,6 +423833,19 @@
               "subclass": "sc_warlock_the_undying",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated bonus-action healing effect with a narrative limb-reattachment rider."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "indestructible_life",
+                  "label": "Indestructible Life",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422125,6 +423857,18 @@
               "subclass": "sc_warlock_the_celestial",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a death-save-triggered self-revival with an AoE saving-throw-gated damage-and-blind effect on nearby creatures."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "searing_vengeance",
+                  "label": "Searing Vengeance",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422147,6 +423891,19 @@
               "subclass": "sc_warlock_the_fathomless",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated group teleport to a body of water."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "fathomless_plunge",
+                  "label": "Fathomless Plunge",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422169,6 +423926,18 @@
               "subclass": "sc_warlock_the_undead",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an action-triggered astral-projection-like transformation granting damage resistance, component-free casting for two schools, and flight — the resistance is gated on this feature's own active state, which isn't itself structured."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "spirit_projection",
+                  "label": "Spirit Projection",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -422176,7 +423945,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 12
+          "spellsPrepared": 12,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 15,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 15,
@@ -422211,7 +423987,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 13
+          "spellsPrepared": 13,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 16,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 16,
@@ -422253,7 +424036,14 @@
             "5": 3
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 13
+          "spellsPrepared": 13,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 17,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 17,
@@ -422288,7 +424078,14 @@
             "5": 4
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 14
+          "spellsPrepared": 14,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 18,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 18,
@@ -422296,7 +424093,14 @@
             "5": 4
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 14
+          "spellsPrepared": 14,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 19,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 19,
@@ -422338,7 +424142,14 @@
             "5": 4
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 15
+          "spellsPrepared": 15,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 20,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         },
         {
           "level": 20,
@@ -422369,7 +424180,14 @@
             "5": 4
           },
           "cantripsKnown": 4,
-          "spellsPrepared": 15
+          "spellsPrepared": 15,
+          "resources": [
+            {
+              "name": "Healing Light",
+              "uses": 21,
+              "subclass": "sc_warlock_the_celestial"
+            }
+          ]
         }
       ],
       "primaryAbility": "cha",
@@ -422621,6 +424439,18 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a once-per-day, short-rest-gated recovery of expended spell slots up to a level budget (half wizard level, none 6th or higher). No effect type exists for recovering a player-chosen combination of spell slots under a budget constraint — the same gap confirmed manual for Druid's Natural Recovery and Sorcerer's Font of Magic/Unearthly Recovery."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "arcane_recovery",
+                  "label": "Arcane Recovery",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422671,6 +424501,18 @@
               "subclass": "sc_wizard_school_of_abjuration",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a cast-triggered damage-absorbing pool that regenerates on further casts — no supported HP-shield resource shape."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "arcane_ward",
+                  "label": "Arcane Ward",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422907,6 +424749,17 @@
               "subclass": "sc_wizard_bladesinging",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an opt-in, resource-gated transformation granting four distinct benefits (AC, speed, check advantage, save bonus) — none can be safely gated because the transformation's own active state isn't structured."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "bladesong",
+                  "label": "Bladesong",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422929,6 +424782,18 @@
               "subclass": "sc_wizard_order_of_scribes",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: an item grant bundled with a per-cast damage-type swap and a ritual-casting-time reduction — bundled as one feature, neither rider has supported vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "awakened_spellbook_quick_ritual",
+                  "label": "Awakened Spellbook (Quick Ritual)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -422954,7 +424819,14 @@
           "spellSlots": {
             "1": 3
           },
-          "cantripsKnown": 3
+          "cantripsKnown": 3,
+          "resources": [
+            {
+              "name": "Portent",
+              "uses": 2,
+              "subclass": "sc_wizard_school_of_divination"
+            }
+          ]
         },
         {
           "level": 3,
@@ -423078,6 +424950,18 @@
               "subclass": "sc_wizard_school_of_conjuration",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated teleport or swap with a willing creature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "benign_transposition",
+                  "label": "Benign Transposition",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423178,6 +425062,17 @@
               "subclass": "sc_wizard_order_of_scribes",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated summoned sensor tied to an already-manual feature (Awakened Spellbook), letting you cast spells from its location."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "manifest_mind_cast_through",
+                  "label": "Manifest Mind (Cast Through)",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423205,7 +425100,14 @@
             "2": 3,
             "3": 3
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Manifest Mind",
+              "uses": 1,
+              "subclass": "sc_wizard_order_of_scribes"
+            }
+          ]
         },
         {
           "level": 7,
@@ -423336,6 +425238,19 @@
               "subclass": "sc_wizard_school_of_divination",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a rest-gated action granting a choice of one of four distinct sensory benefits."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "the_third_eye",
+                  "label": "The Third Eye",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423369,6 +425284,19 @@
               "subclass": "sc_wizard_school_of_illusion",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction causing an incoming attack to automatically miss."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "illusory_step",
+                  "label": "Illusory Step",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423400,6 +425328,19 @@
               "subclass": "sc_wizard_school_of_transmutation",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a fixed spell grant (structurable in isolation) bundled with a resource-gated free cast restricted to self-targeting and a CR cap — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "shapechanger",
+                  "label": "Shapechanger",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423621,6 +425562,18 @@
               "subclass": "sc_wizard_school_of_evocation",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a cast-time damage-maximization choice with escalating self-damage on repeated use — Beholden doesn't resolve spell damage rolls."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "overchannel",
+                  "label": "Overchannel",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -423687,6 +425640,19 @@
               "subclass": "sc_wizard_order_of_scribes",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: passive Arcana-check advantage (structurable in isolation) bundled with a resource-gated total-damage-negation reaction that costs spells from an already-manual feature (Awakened Spellbook) — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "one_with_the_word",
+                  "label": "One with the Word",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -423718,7 +425684,14 @@
             "6": 1,
             "7": 1
           },
-          "cantripsKnown": 5
+          "cantripsKnown": 5,
+          "resources": [
+            {
+              "name": "Portent",
+              "uses": 3,
+              "subclass": "sc_wizard_school_of_divination"
+            }
+          ]
         },
         {
           "level": 15,
@@ -423921,6 +425894,19 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: the same already-in-spellbook scoping gap as Spell Mastery — no way to restrict a choice to a player-specific spell subset rather than a whole spell list."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "signature_spells",
+                  "label": "Signature Spells",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 2
+                  },
+                  "reset": "short_or_long_rest",
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -424342,6 +426328,17 @@
               "subclass": "sc_artificer_armorer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a choice between two multi-benefit armor configurations (Guardian/Infiltrator), each granting its own weapon, a resource-gated bonus action, and passive bonuses."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "defensive_field",
+                  "label": "Defensive Field",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -424426,6 +426423,18 @@
               "subclass": "sc_artificer_artillerist",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a summoned, independently-acting companion object with its own stat block, action options, and a choice-of-effect table."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "eldritch_cannon",
+                  "label": "Eldritch Cannon",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -424516,7 +426525,7 @@
                   "type": "proficiency_grant",
                   "category": "weapon",
                   "grants": [
-                    "Martial weapons"
+                    "Martial Weapons"
                   ]
                 },
                 {
@@ -424602,7 +426611,14 @@
           "spellSlots": {
             "1": 3
           },
-          "cantripsKnown": 2
+          "cantripsKnown": 2,
+          "resources": [
+            {
+              "name": "Experimental Elixir",
+              "uses": 1,
+              "subclass": "sc_artificer_alchemist"
+            }
+          ]
         },
         {
           "level": 4,
@@ -424686,7 +426702,14 @@
             "1": 4,
             "2": 2
           },
-          "cantripsKnown": 2
+          "cantripsKnown": 2,
+          "resources": [
+            {
+              "name": "Experimental Elixir",
+              "uses": 2,
+              "subclass": "sc_artificer_alchemist"
+            }
+          ]
         },
         {
           "level": 7,
@@ -424699,6 +426722,20 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a resource-gated reaction adding Intelligence modifier to another creature's ability check or saving throw — reaction-triggered grants to another creature have no supported vocabulary."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "flash_of_genius",
+                  "label": "Flash of Genius",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             }
           ],
@@ -424729,6 +426766,19 @@
               "subclass": "sc_artificer_alchemist",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a passive bonus to an already-manual feature (Experimental Elixir) plus a resource-gated free spell cast tied to a specific spellcasting focus."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "restorative_reagents",
+                  "label": "Restorative Reagents",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "min": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -424840,6 +426890,20 @@
               "resolution": "manual",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a long-rest-gated item enchantment that stores a spell for any holder to trigger — no vocabulary for storing an effect in an item independent of the caster."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "spell_storing_item",
+                  "label": "Spell-Storing Item",
+                  "max": {
+                    "kind": "ability_mod",
+                    "ability": "int",
+                    "multiplier": 2,
+                    "min": 2
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             }
           ],
@@ -424904,6 +426968,28 @@
               "subclass": "sc_artificer_alchemist",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: resistance and condition immunity (both structurable in isolation) paired with resource-gated free spell casts tied to a specific spellcasting focus — bundled as one feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "greater_restoration_chemical_mastery",
+                  "label": "Greater Restoration (Chemical Mastery)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                },
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "heal_chemical_mastery",
+                  "label": "Heal (Chemical Mastery)",
+                  "max": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "restoreAmount": "all"
+                }
               ]
             },
             {
@@ -424915,6 +427001,18 @@
               "subclass": "sc_artificer_armorer",
               "resolutionNotes": [
                 "Reviewed and intentionally manual: a reaction/passive benefit that branches on which Armor Model (Guardian/Infiltrator) was chosen in an already-manual feature."
+              ],
+              "effects": [
+                {
+                  "type": "resource_grant",
+                  "resourceKey": "perfected_armor",
+                  "label": "Perfected Armor",
+                  "max": {
+                    "kind": "proficiency_bonus"
+                  },
+                  "restoreAmount": "all",
+                  "actionType": "reaction"
+                }
               ]
             },
             {
@@ -424946,7 +427044,14 @@
             "3": 3,
             "4": 2
           },
-          "cantripsKnown": 4
+          "cantripsKnown": 4,
+          "resources": [
+            {
+              "name": "Experimental Elixir",
+              "uses": 3,
+              "subclass": "sc_artificer_alchemist"
+            }
+          ]
         },
         {
           "level": 16,

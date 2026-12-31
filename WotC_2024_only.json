@@ -131426,7 +131426,7 @@
                   "type": "proficiency_grant",
                   "category": "weapon",
                   "grants": [
-                    "Martial weapons"
+                    "Martial Weapons"
                   ]
                 },
                 {
@@ -146578,59 +146578,6 @@
           "resolution": "mixed",
           "effects": [
             {
-              "type": "choice_bundle",
-              "requiredLevel": 3,
-              "choice": {
-                "count": {
-                  "kind": "fixed",
-                  "value": 1
-                }
-              },
-              "options": [
-                {
-                  "optionId": "heavenly_wings",
-                  "label": "Heavenly Wings",
-                  "effects": [
-                    {
-                      "type": "speed",
-                      "mode": "grant_mode",
-                      "movementMode": "fly",
-                      "amount": {
-                        "kind": "named_progression",
-                        "key": "equal_to_speed"
-                      },
-                      "gate": {
-                        "duration": "special",
-                        "notes": "Only while activated."
-                      }
-                    }
-                  ]
-                },
-                {
-                  "optionId": "inner_radiance",
-                  "label": "Inner Radiance",
-                  "effects": [
-                    {
-                      "type": "action",
-                      "activation": "no_action",
-                      "description": "Shed Bright Light in a 10-foot radius and Dim Light for an additional 10 feet; at the end of each of your turns, each creature within 10 feet of you takes Radiant damage equal to your Proficiency Bonus."
-                    }
-                  ]
-                },
-                {
-                  "optionId": "necrotic_shroud",
-                  "label": "Necrotic Shroud",
-                  "effects": [
-                    {
-                      "type": "action",
-                      "activation": "no_action",
-                      "description": "Creatures other than your allies within 10 feet of you must succeed on a Charisma saving throw (DC 8 plus your Charisma modifier and Proficiency Bonus) or have the Frightened condition until the end of your next turn."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "type": "resource_grant",
               "resourceKey": "celestial_revelation_uses",
               "label": "Celestial Revelation",
@@ -148650,16 +148597,10 @@
       "size": "M",
       "speed": 30,
       "choices": {
-        "hasChosenSize": true,
-        "skillChoice": {
-          "count": 1,
-          "from": null
-        },
-        "toolChoice": {
-          "count": 1,
-          "from": null
-        },
-        "languageChoice": {
+        "coreLanguageChoice": {
+          "fixed": [
+            "Common"
+          ],
           "count": 2,
           "from": [
             "Common Sign Language",
@@ -148672,6 +148613,15 @@
             "Halfling",
             "Orc"
           ]
+        },
+        "hasChosenSize": true,
+        "skillChoice": {
+          "count": 1,
+          "from": null
+        },
+        "toolChoice": {
+          "count": 1,
+          "from": null
         }
       },
       "traits": [
@@ -158439,7 +158389,6 @@
       "ruleset": "5.5e",
       "name": "Magic Initiate (Cleric)",
       "source": "Player's Handbook (5.5e) p. 201",
-      "repeatable": true,
       "description": "You gain the following benefits.\n\nTwo Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).\n\nLevel 1 Spell. Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.\n\nSpell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.\n\nRepeatable: You can take this feat more than once, but you must choose a different spell list each time.",
       "resolution": "mixed",
       "mechanics": {
@@ -158521,7 +158470,6 @@
       "id": "f_magic_initiate_wizard",
       "ruleset": "5.5e",
       "name": "Magic Initiate (Wizard)",
-      "repeatable": true,
       "description": "You gain the following benefits.\n\nTwo Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat).\n\nLevel 1 Spell. Choose a level 1 spell from the same list you selected for this feat's cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.\n\nSpell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.\n\nRepeatable. You can take this feat more than once, but you must choose a different spell list each time.",
       "resolution": "mixed",
       "mechanics": {
