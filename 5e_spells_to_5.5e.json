@@ -29,13 +29,13 @@
         }
       ],
       "description": [
-        "You draw the moisture from every creature in a 30-foot cube centered on a point you choose within range. Each creature in that area must make a Constitution saving throw. Constructs and undead aren't affected, and plants and water elementals make this saving throw with disadvantage. A creature takes 12d8 necrotic damage on a failed save, or half as much damage on a successful one. Nonmagical plants in the area that aren't creatures, such as trees and shrubs, wither and die instantly.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "You draw the moisture from every creature in a 30-foot cube centered on a point you choose within range. Each creature in that area must make a Constitution saving throw. Constructs and undead aren't affected, and plants and water elementals make this saving throw with disadvantage. A creature takes 12d8 necrotic damage on a failed save, or half as much damage on a successful one. Nonmagical plants in the area that aren't creatures, such as trees and shrubs, wither and die instantly."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_absorb_elements",
@@ -103,8 +103,7 @@
       ],
       "description": [
         "The spell captures some of the incoming energy, lessening its effect on you and storing it for your next melee attack. You have resistance to the triggering damage type until the start of your next turn. Also, the first time you hit with a melee attack on your next turn, the target takes an extra 1d6 damage of the triggering type, and the spell ends.",
-        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each slot level above 1st."
       ],
       "access": [
         "sl_druid",
@@ -177,13 +176,13 @@
       ],
       "description": [
         "A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one.",
-        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_air_bubble",
@@ -236,31 +235,38 @@
       "rolls": [
         {
           "formula": "4d4",
-          "description": "3"
+          "level": 3,
+          "effect": "psychic"
         },
         {
           "formula": "5d4",
-          "description": "4"
+          "level": 4,
+          "effect": "psychic"
         },
         {
           "formula": "6d4",
-          "description": "5"
+          "level": 5,
+          "effect": "psychic"
         },
         {
           "formula": "7d4",
-          "description": "6"
+          "level": 6,
+          "effect": "psychic"
         },
         {
           "formula": "8d4",
-          "description": "7"
+          "level": 7,
+          "effect": "psychic"
         },
         {
           "formula": "9d4",
-          "description": "8"
+          "level": 8,
+          "effect": "psychic"
         },
         {
           "formula": "10d4",
-          "description": "9"
+          "level": 9,
+          "effect": "psychic"
         }
       ],
       "description": [
@@ -272,7 +278,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_ashardalons_stride",
@@ -362,8 +369,7 @@
         }
       },
       "description": [
-        "You establish a telepathic link with one beast you touch that is friendly to you or charmed by you. The spell fails if the beast's Intelligence score is 4 or higher. Until the spell ends, the link is active while you and the beast are within line of sight of each other. Through the link, the beast can understand your telepathic messages to it, and it can telepathically communicate simple emotions and concepts back to you. While the link is active, the beast gains advantage on attack rolls against any creature within 5 feet of you that you can see.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "You establish a telepathic link with one beast you touch that is friendly to you or charmed by you. The spell fails if the beast's Intelligence score is 4 or higher. Until the spell ends, the link is active while you and the beast are within line of sight of each other. Through the link, the beast can understand your telepathic messages to it, and it can telepathically communicate simple emotions and concepts back to you. While the link is active, the beast gains advantage on attack rolls against any creature within 5 feet of you that you can see."
       ],
       "access": [
         "sl_druid",
@@ -397,12 +403,12 @@
       "description": [
         "You cause up to six pillars of stone to burst from places on the ground that you can see within range. Each pillar is a cylinder that has a diameter of 5 feet and a height of up to 30 feet. The ground where a pillar appears must be wide enough for its diameter, and you can target the ground under a creature if that creature is Medium or smaller. Each pillar has AC 5 and 30 hit points. When reduced to 0 hit points, a pillar crumbles into rubble, which creates an area of difficult terrain with a 10-foot radius that lasts until the rubble is cleared. Each 5-foot-diameter portion of the area requires at least 1 minute to clear by hand. If a pillar is created under a creature, that creature must succeed on a Dexterity saving throw or be lifted by the pillar. A creature can choose to fail the save. If a pillar is prevented from reaching its full height because of a ceiling or other obstacle, a creature on the pillar takes 6d6 bludgeoning damage and is restrained, pinched between the pillar and the obstacle. The restrained creature can use an action to make a Strength or Dexterity check (the creature's choice) against the spell's save DC. On a success, the creature is no longer restrained and must either move off the pillar or fall off it.",
         "At Higher Levels: When you cast this spell using a spell slot of 7th level or higher, you can create two additional pillars for each slot level above 6th.",
-        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws."
       ],
       "access": [
         "sl_druid"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_booming_blade",
@@ -450,8 +456,7 @@
       ],
       "description": [
         "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within 5 feet of you. On a hit, the target suffers the weapon attack's normal effects and then becomes sheathed in booming energy until the start of your next turn. If the target willingly moves 5 feet or more before then, the target takes 1d8 thunder damage, and the spell ends.",
-        "Cantrip Upgrade: At 5th level, the melee attack deals an extra 1d8 thunder damage to the target on a hit, and the damage the target takes for moving increases to 2d8. Both damage rolls increase by 1d8 at 11th level (2d8 and 3d8) and again at 17th level (3d8 and 4d8).",
-        "Source:\tTasha's Cauldron of Everything p. 106, Sword Coast Adventurer's Guide p. 142"
+        "Cantrip Upgrade: At 5th level, the melee attack deals an extra 1d8 thunder damage to the target on a hit, and the damage the target takes for moving increases to 2d8. Both damage rolls increase by 1d8 at 11th level (2d8 and 3d8) and again at 17th level (3d8 and 4d8)."
       ],
       "access": [
         "sl_artificer",
@@ -473,7 +478,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a book worth at least 25 gp"
+          "material": "a book worth at least 25 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "1 Hour"
@@ -628,14 +634,14 @@
       ],
       "description": [
         "Choose one object weighing 1 to 5 pounds within range that isn't being worn or carried. The object flies in a straight line up to 90 feet in a direction you choose before falling to the ground, stopping early if it impacts against a solid surface. If the object would strike a creature, that creature must make a Dexterity saving throw. On a failed save, the object strikes the target and stops moving. When the object strikes something, the object and what it strikes each take 3d8 bludgeoning damage.",
-        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, the maximum weight of objects that you can target with this spell increases by 5 pounds, and the damage increases by 1d8, for each slot level above 1st.",
-        "Source:\tXanathar's Guide to Everything p. 150, Elemental Evil Player's Companion p. 15"
+        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, the maximum weight of objects that you can target with this spell increases by 5 pounds, and the damage increases by 1d8, for each slot level above 1st."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_catnap",
@@ -692,7 +698,8 @@
       "access": [
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_ceremony",
@@ -707,7 +714,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "25 gp worth of powdered silver, which the spell consumes"
+          "material": "25 gp worth of powdered silver, which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -801,12 +809,12 @@
         "You hurl an undulating, warbling mass of chaotic energy at one creature in range. Make a ranged spell attack against the target. On a hit, the target takes 2d8 + 1d6 damage. Choose one of the d8s. The number rolled on that die determines the attack's damage type, as shown below.",
         "Chaos Bolt:\nd8 | Damage Type\n1 | Acid\n2 | Cold\n3 | Fire\n4 | Force\n5 | Lightning\n6 | Poison\n7 | Psychic\n8 | Thunder",
         "If you roll the same number on both d8s, the chaotic energy leaps from the target to a different creature of your choice within 30 feet of it. Make a new attack roll against the new target, and make a new damage roll, which could cause the chaotic energy to leap again. A creature can be targeted only once by each casting of this spell.",
-        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, each target takes 1d6 extra damage of the type rolled for each slot level above 1st.",
-        "Source:\tXanathar's Guide to Everything p. 151, Guildmasters' Guide to Ravnica"
+        "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, each target takes 1d6 extra damage of the type rolled for each slot level above 1st."
       ],
       "access": [
         "sl_sorcerer"
-      ]
+      ],
+      "check": "attack"
     },
     {
       "id": "s_control_flames",
@@ -831,8 +839,7 @@
         "• You instantaneously extinguish the flames within the cube.",
         "• You double or halve the area of bright light and dim light cast by the flame, change its color, or both. The change lasts for 1 hour.",
         "• You cause simple shapes—such as the vague form of a creature, an inanimate object, or a location—to appear within the flames and animate as you like. The shapes last for 1 hour.",
-        "If you cast this spell multiple times, you can have up to three non-instantaneous effects created by it active at a time, and you can dismiss such an effect as an action.",
-        "Source:\tXanathar's Guide to Everything p. 152, Elemental Evil Player's Companion p. 16"
+        "If you cast this spell multiple times, you can have up to three non-instantaneous effects created by it active at a time, and you can dismiss such an effect as an action."
       ],
       "access": [
         "sl_druid",
@@ -864,14 +871,14 @@
         "Gusts: A wind picks up within the cube, continually blowing in a horizontal direction you designate. You choose the intensity of the wind: calm, moderate, or strong. If the wind is moderate or strong, ranged weapon attacks that pass through it or that are made against targets within the cube have disadvantage on their attack rolls. If the wind is strong, any creature moving against the wind must spend 1 extra foot of movement for each foot moved.",
         "Downdraft: You cause a sustained blast of strong wind to blow downward from the top of the cube. Ranged weapon attacks that pass through the cube or that are made against targets within it have disadvantage on their attack rolls. A creature must make a Strength saving throw if it flies into the cube for the first time on a turn or starts its turn there flying. On a failed save, the creature is knocked prone.",
         "Updraft: You cause a sustained updraft within the cube, rising upward from the cube's bottom side. Creatures that end a fall within the cube take only half damage from the fall. When a creature in the cube makes a vertical jump, the creature can jump up to 10 feet higher than normal.",
-        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.",
-        "Source:\tXanathar's Guide to Everything p. 152, Elemental Evil Player's Companion p. 16"
+        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_create_bonfire",
@@ -916,8 +923,7 @@
       ],
       "description": [
         "You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a 5-foot cube. Any creature in the bonfire's space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage. A creature must also make the saving throw when it moves into the bonfire's space for the first time on a turn or ends its turn there. The bonfire ignites flammable objects in its area that aren't being worn or carried.",
-        "Cantrip Upgrade: The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
-        "Source:\tXanathar's Guide to Everything p. 152, Elemental Evil Player's Companion p. 16"
+        "Cantrip Upgrade: The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8)."
       ],
       "access": [
         "sl_druid",
@@ -925,7 +931,8 @@
         "sl_warlock",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_create_homunculus",
@@ -940,7 +947,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "clay, ash, and mandrake root, all of which the spell consumes, and a jewel-encrusted dagger worth at least 1,000 gp"
+          "material": "clay, ash, and mandrake root, all of which the spell consumes, and a jewel-encrusted dagger worth at least 1,000 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -972,7 +980,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a vial of quicksilver worth 500 gp and a life-sized human doll, both of which the spell consumes, and an intricate crystal rod worth at least 1,500 gp that is not consumed"
+          "material": "a vial of quicksilver worth 500 gp and a life-sized human doll, both of which the spell consumes, and an intricate crystal rod worth at least 1,500 gp that is not consumed",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -998,7 +1007,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a crystal rod worth at least 5,000 gp, which the spell consumes"
+          "material": "a crystal rod worth at least 5,000 gp, which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -1044,7 +1054,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "attack"
     },
     {
       "id": "s_danse_macabre",
@@ -1087,7 +1098,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a sunburst pendant worth at least 100 gp"
+          "material": "a sunburst pendant worth at least 100 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -1106,7 +1118,8 @@
       "access": [
         "sl_cleric",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_distort_value",
@@ -1149,7 +1162,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a statuette of a dragon, worth at least 500 gp"
+          "material": "a statuette of a dragon, worth at least 500 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -1172,7 +1186,8 @@
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_dream_of_the_blue_veil",
@@ -1299,14 +1314,14 @@
       ],
       "description": [
         "Choose an unoccupied 5-foot cube of air that you can see within range. An elemental force that resembles a dust devil appears in the cube and lasts for the spell's duration. Any creature that ends its turn within 5 feet of the dust devil must make a Strength saving throw. On a failed save, the creature takes 1d8 bludgeoning damage and is pushed 10 feet away from the dust devil. On a successful save, the creature takes half as much damage and isn't pushed. As a bonus action, you can move the dust devil up to 30 feet in any direction. If the dust devil moves over sand, dust, loose dirt, or light gravel, it sucks up the material and forms a 10-foot-radius cloud of debris around itself that lasts until the start of your next turn. The cloud heavily obscures its area.",
-        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.",
-        "Source:\tXanathar's Guide to Everything p. 154, Elemental Evil Player's Companion p. 17"
+        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_earth_tremor",
@@ -1376,15 +1391,15 @@
       "description": [
         "You cause a tremor in the ground within range. Each creature other than you in that area must make a Dexterity saving throw. On a failed save, a creature takes 1d6 bludgeoning damage and is knocked prone. If the ground in that area is loose earth or stone, it becomes difficult terrain until cleared, with each 5-foot-diameter portion requiring at least 1 minute to clear by hand.",
         "At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
-        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.",
-        "Source:\tXanathar's Guide to Everything p. 155, Elemental Evil Player's Companion p. 17"
+        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage."
       ],
       "access": [
         "sl_bard",
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_earthbind",
@@ -1405,15 +1420,15 @@
         }
       },
       "description": [
-        "Choose one creature you can see within range. Yellow strips of magical energy loop around the creature. The target must succeed on a Strength saving throw, or its flying speed (if any) is reduced to 0 feet for the spell's duration. An airborne creature affected by this spell safely descends at 60 feet per round until it reaches the ground or the spell ends.",
-        "Source:\tXanathar's Guide to Everything p. 154, Elemental Evil Player's Companion p. 17"
+        "Choose one creature you can see within range. Yellow strips of magical energy loop around the creature. The target must succeed on a Strength saving throw, or its flying speed (if any) is reduced to 0 feet for the spell's duration. An airborne creature affected by this spell safely descends at 60 feet per round until it reaches the ground or the spell ends."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_elemental_bane",
@@ -1442,36 +1457,15 @@
       ],
       "description": [
         "Choose one creature you can see within range, and choose one of the following damage types: acid, cold, fire, lightning, or thunder. The target must succeed on a Constitution saving throw or be affected by the spell for its duration. The first time each turn the affected target takes damage of the chosen type, the target takes an extra 2d6 damage of that type. Moreover, the target loses any resistance to that damage type until the spell ends.",
-        "At Higher Levels: When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th. The creatures must be within 30 feet of each other when you target them.",
-        "Source:\tXanathar's Guide to Everything p. 155, Elemental Evil Player's Companion p. 17"
+        "At Higher Levels: When you cast this spell using a spell slot of 5th level or higher, you can target one additional creature for each slot level above 4th. The creatures must be within 30 feet of each other when you target them."
       ],
       "access": [
         "sl_druid",
         "sl_warlock",
         "sl_wizard",
         "sl_artificer"
-      ]
-    },
-    {
-      "id": "s_encode_thoughts",
-      "ruleset": "5.5e",
-      "name": "Encode Thoughts",
-      "source": "Guildmasters' Guide to Ravnica p. 47",
-      "level": 0,
-      "school": "Enchantment",
-      "casting": {
-        "time": "Action",
-        "range": "Self",
-        "components": {
-          "somatic": true
-        },
-        "duration": {
-          "description": "8 Hours"
-        }
-      },
-      "description": [
-        "Putting a finger to your head, you pull a memory, an idea, or a message from your mind and transform it into a tangible string of glowing energy called a thought strand, which persists for the duration or until you cast this spell again. The thought strand appears in an unoccupied space within 5 feet of you as a Tiny, weightless, semisolid object that can be held and carried like a ribbon. It is otherwise stationary. If you cast this spell while concentrating on a spell or an ability that allows you to read or manipulate the thoughts of others (such as detect thoughts or modify memory), you can transform the thoughts or memories you read, rather than your own, into a thought strand. Casting this spell while holding a thought strand allows you to instantly receive whatever memory, idea, or message the thought strand contains. (Casting detect thoughts on the strand has the same effect.)"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_enervation",
@@ -1493,6 +1487,11 @@
         }
       },
       "rolls": [
+        {
+          "formula": "4d8",
+          "description": "Necrotic Damage",
+          "level": 5
+        },
         {
           "formula": "5d8",
           "description": "Necrotic Damage",
@@ -1522,7 +1521,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_erupting_earth",
@@ -1582,14 +1582,14 @@
       ],
       "description": [
         "Choose a point you can see on the ground within range. A fountain of churned earth and stone erupts in a 20-foot cube centered on that point. Each creature in that area must make a Dexterity saving throw. A creature takes 3d12 bludgeoning damage on a failed save, or half as much damage on a successful one. Additionally, the ground in that area becomes difficult terrain until cleared. Each 5-foot-square portion of the area requires at least 1 minute to clear by hand.",
-        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d12 for each slot level above 3rd.",
-        "Source:\tXanathar's Guide to Everything p. 155, Elemental Evil Player's Companion p. 17"
+        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d12 for each slot level above 3rd."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_far_step",
@@ -1645,7 +1645,8 @@
         "sl_bard",
         "sl_cleric",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_feeblemind",
@@ -1680,7 +1681,8 @@
         "sl_druid",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "int"
     },
     {
       "id": "s_find_greater_steed",
@@ -1720,7 +1722,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a platinum-plated dragon scale, worth at least 500 gp"
+          "material": "a platinum-plated dragon scale, worth at least 500 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -1766,8 +1769,7 @@
       ],
       "description": [
         "You touch a quiver containing arrows or bolts. When a target is hit by a ranged weapon attack using a piece of ammunition drawn from the quiver, the target takes an extra 1d6 fire damage. The spell's magic ends on a piece of ammunition when it hits or misses, and the spell ends when twelve pieces of ammunition have been drawn from the quiver.",
-        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the number of pieces of ammunition you can affect with this spell increases by two for each slot level above 3rd.",
-        "Source:\tXanathar's Guide to Everything p. 156, Elemental Evil Player's Companion p. 18"
+        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the number of pieces of ammunition you can affect with this spell increases by two for each slot level above 3rd."
       ],
       "access": [
         "sl_druid",
@@ -1876,7 +1878,8 @@
       ],
       "access": [
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_frostbite",
@@ -1920,8 +1923,7 @@
       ],
       "description": [
         "You cause numbing frost to form on one creature that you can see within range. The target must make a Constitution saving throw. On a failed save, the target takes 1d6 cold damage, and it has disadvantage on the next weapon attack roll it makes before the end of its next turn.",
-        "Cantrip Upgrade: The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
-        "Source:\tXanathar's Guide to Everything p. 156, Elemental Evil Player's Companion p. 18"
+        "Cantrip Upgrade: The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6)."
       ],
       "access": [
         "sl_druid",
@@ -1929,7 +1931,8 @@
         "sl_warlock",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_galders_speedy_courier",
@@ -1944,7 +1947,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "25 gold pieces, or mineral goods of equivalent value, which the spell consumes"
+          "material": "25 gold pieces, or mineral goods of equivalent value, which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "10 Minutes"
@@ -2030,7 +2034,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "2 gp which the spell consumes"
+          "material": "2 gp which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -2085,8 +2090,7 @@
       ],
       "description": [
         "You brandish the weapon used in the spell's casting and make a melee attack with it against one creature within 5 feet of you. On a hit, the target suffers the weapon attack's normal effects, and you can cause green fire to leap from the target to a different creature of your choice that you can see within 5 feet of it. The second creature takes fire damage equal to your spellcasting ability modifier.",
-        "Cantrip Upgrade: At 5th level, the melee attack deals an extra 1d8 fire damage to the target on a hit, and the fire damage to the second creature increases to 1d8 + your spellcasting ability modifier. Both damage rolls increase by 1d8 at 11th level (2d8 and 2d8) and 17th level (3d8 and 3d8).",
-        "Source:\tTasha's Cauldron of Everything p. 107, Sword Coast Adventurer's Guide p. 143"
+        "Cantrip Upgrade: At 5th level, the melee attack deals an extra 1d8 fire damage to the target on a hit, and the fire damage to the second creature increases to 1d8 + your spellcasting ability modifier. Both damage rolls increase by 1d8 at 11th level (2d8 and 2d8) and 17th level (3d8 and 3d8)."
       ],
       "access": [
         "sl_artificer",
@@ -2153,14 +2157,14 @@
         "You seize the air and compel it to create one of the following effects at a point you can see within range:",
         "• One Medium or smaller creature that you choose must succeed on a Strength saving throw or be pushed up to 5 feet away from you.",
         "• You create a small blast of air capable of moving one object that is neither held nor carried and that weighs no more than 5 pounds. The object is pushed up to 10 feet away from you. It isn't pushed with enough force to cause damage.",
-        "• You create a harmless sensory effect using air, such as causing leaves to rustle, wind to slam shutters closed, or your clothing to ripple in a breeze.",
-        "Source:\tXanathar's Guide to Everything p. 157, Elemental Evil Player's Companion p. 19, Wayfinder's Guide to Eberron p. 107, Eberron: Rising from the Last War p. 50"
+        "• You create a harmless sensory effect using air, such as causing leaves to rustle, wind to slam shutters closed, or your clothing to ripple in a breeze."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_healing_spirit",
@@ -2185,42 +2189,50 @@
         {
           "formula": "1d6",
           "description": "Heal",
-          "level": 2
+          "level": 2,
+          "effect": "healing"
         },
         {
           "formula": "2d6",
           "description": "Heal",
-          "level": 3
+          "level": 3,
+          "effect": "healing"
         },
         {
           "formula": "3d6",
           "description": "Heal",
-          "level": 4
+          "level": 4,
+          "effect": "healing"
         },
         {
           "formula": "4d6",
           "description": "Heal",
-          "level": 5
+          "level": 5,
+          "effect": "healing"
         },
         {
           "formula": "5d6",
           "description": "Heal",
-          "level": 6
+          "level": 6,
+          "effect": "healing"
         },
         {
           "formula": "6d6",
           "description": "Heal",
-          "level": 7
+          "level": 7,
+          "effect": "healing"
         },
         {
           "formula": "7d6",
           "description": "Heal",
-          "level": 8
+          "level": 8,
+          "effect": "healing"
         },
         {
           "formula": "8d6",
           "description": "Heal",
-          "level": 9
+          "level": 9,
+          "effect": "healing"
         }
       ],
       "description": [
@@ -2258,7 +2270,22 @@
       "access": [
         "sl_cleric",
         "sl_paladin"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "4d8",
+          "description": "Burst",
+          "level": 5,
+          "effect": "radiant"
+        },
+        {
+          "formula": "2d8",
+          "description": "Weapon Damage",
+          "level": 5,
+          "effect": "radiant"
+        }
+      ],
+      "check": "con"
     },
     {
       "id": "s_illusory_dragon",
@@ -2289,7 +2316,8 @@
       ],
       "access": [
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_immolation",
@@ -2310,13 +2338,26 @@
         }
       },
       "description": [
-        "Flames wreathe one creature you can see within range. The target must make a Dexterity saving throw. It takes 8d6 fire damage on a failed save, or half as much damage on a successful one. On a failed save, the target also burns for the spell's duration. The burning target sheds bright light in a 30-foot radius and dim light for an additional 30 feet. At the end of each of its turns, the target repeats the saving throw. It takes 4d6 fire damage on a failed save, and the spell ends on a successful one. These magical flames can't be extinguished by nonmagical means. If damage from this spell kills a target, the target is turned to ash.",
-        "Source:\tXanathar's Guide to Everything p. 158, Elemental Evil Player's Companion p. 19"
+        "Flames wreathe one creature you can see within range. The target must make a Dexterity saving throw. It takes 8d6 fire damage on a failed save, or half as much damage on a successful one. On a failed save, the target also burns for the spell's duration. The burning target sheds bright light in a 30-foot radius and dim light for an additional 30 feet. At the end of each of its turns, the target repeats the saving throw. It takes 4d6 fire damage on a failed save, and the spell ends on a successful one. These magical flames can't be extinguished by nonmagical means. If damage from this spell kills a target, the target is turned to ash."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "8d6",
+          "level": 5,
+          "effect": "fire"
+        },
+        {
+          "formula": "4d6",
+          "description": "Burning",
+          "level": 5,
+          "effect": "fire"
+        }
+      ],
+      "check": "dex"
     },
     {
       "id": "s_incite_greed",
@@ -2331,7 +2372,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a gem worth at least 50 gp"
+          "material": "a gem worth at least 50 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -2346,7 +2388,8 @@
         "sl_cleric",
         "sl_wizard",
         "sl_warlock"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_infernal_calling",
@@ -2361,7 +2404,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a ruby worth at least 999 gp"
+          "material": "a ruby worth at least 999 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Hour",
@@ -2411,7 +2455,30 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "1d6",
+          "level": 0,
+          "effect": "poison"
+        },
+        {
+          "formula": "2d6",
+          "level": 5,
+          "effect": "poison"
+        },
+        {
+          "formula": "3d6",
+          "level": 11,
+          "effect": "poison"
+        },
+        {
+          "formula": "4d6",
+          "level": 17,
+          "effect": "poison"
+        }
+      ],
+      "check": "con"
     },
     {
       "id": "s_intellect_fortress",
@@ -2466,15 +2533,29 @@
         "Flames race across your body, shedding bright light in a 30-foot radius and dim light for an additional 30 feet for the spell's duration. The flames don't harm you. Until the spell ends, you gain the following benefits:",
         "• You are immune to fire damage and have resistance to cold damage.",
         "• Any creature that moves within 5 feet of you for the first time on a turn or ends its turn there takes 1d10 fire damage.",
-        "• You can use your action to create a line of fire 15 feet long and 5 feet wide extending from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 4d8 fire damage on a failed save, or half as much damage on a successful one.",
-        "Source:\tXanathar's Guide to Everything p. 159, Elemental Evil Player's Companion p. 19"
+        "• You can use your action to create a line of fire 15 feet long and 5 feet wide extending from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 4d8 fire damage on a failed save, or half as much damage on a successful one."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "4d8",
+          "description": "Line of Fire",
+          "level": 6,
+          "effect": "fire"
+        },
+        {
+          "formula": "1d10",
+          "description": "Aura",
+          "level": 6,
+          "effect": "fire"
+        }
+      ],
+      "check": "dex"
     },
     {
       "id": "s_investiture_of_ice",
@@ -2506,15 +2587,15 @@
         "• You are immune to cold damage and have resistance to fire damage.",
         "• You can move across difficult terrain created by ice or snow without spending extra movement.",
         "• The ground in a 10-foot radius around you is icy and is difficult terrain for creatures other than you. The radius moves with you.",
-        "• You can use your action to create a 15-foot cone of freezing wind extending from your outstretched hand in a direction you choose. Each creature in the cone must make a Constitution saving throw. A creature takes 4d6 cold damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect has its speed halved until the start of your next turn.",
-        "Source:\tXanathar's Guide to Everything p. 159, Elemental Evil Player's Companion p. 19"
+        "• You can use your action to create a 15-foot cone of freezing wind extending from your outstretched hand in a direction you choose. Each creature in the cone must make a Constitution saving throw. A creature takes 4d6 cold damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect has its speed halved until the start of your next turn."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_investiture_of_stone",
@@ -2541,15 +2622,15 @@
         "• You can use your action to create a small earthquake on the ground in a 15-foot radius centered on you. Other creatures on that ground must succeed on a Dexterity saving throw or be knocked prone.",
         "• You can move across difficult terrain made of earth or stone without spending extra movement. You can move through solid earth or stone as if it was air and without destabilizing it, but you can't end your movement there. If you do so, you are ejected to the nearest unoccupied space, this spell ends, and you are stunned until the end of your next turn.",
         "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.",
-        "Stunned:\n• A stunned creature is incapacitated, meaning it can't take actions or reactions, can't move, and can speak only falteringly.\n• The creature automatically fails Strength and Dexterity saving throws.\n• Attack rolls against the creature have advantage.",
-        "Source:\tXanathar's Guide to Everything p. 159, Elemental Evil Player's Companion p. 19"
+        "Stunned:\n• A stunned creature is incapacitated, meaning it can't take actions or reactions, can't move, and can speak only falteringly.\n• The creature automatically fails Strength and Dexterity saving throws.\n• Attack rolls against the creature have advantage."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_investiture_of_wind",
@@ -2580,15 +2661,15 @@
         "Until the spell ends, wind whirls around you, and you gain the following benefits:",
         "• Ranged weapon attacks made against you have disadvantage on the attack roll.",
         "• You gain a flying speed of 60 feet. If you are still flying when the spell ends, you fall, unless you can somehow prevent it.",
-        "• You can use your action to create a 15-foot cube of swirling wind centered on a point you can see within 60 feet of you. Each creature in that area must make a Constitution saving throw. A creature takes 2d10 bludgeoning damage on a failed save, or half as much damage on a successful one. If a Large or smaller creature fails the save, that creature is also pushed up to 10 feet away from the center of the cube.",
-        "Source:\tXanathar's Guide to Everything p. 160, Elemental Evil Player's Companion p. 20"
+        "• You can use your action to create a 15-foot cube of swirling wind centered on a point you can see within 60 feet of you. Each creature in that area must make a Constitution saving throw. A creature takes 2d10 bludgeoning damage on a failed save, or half as much damage on a successful one. If a Large or smaller creature fails the save, that creature is also pushed up to 10 feet away from the center of the cube."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_invulnerability",
@@ -2603,7 +2684,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a small piece of adamantine worth at least 500 gp, which the spell consumes"
+          "material": "a small piece of adamantine worth at least 500 gp, which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 10 Minutes",
@@ -2629,7 +2711,8 @@
         "range": "60 feet",
         "components": {
           "somatic": true,
-          "material": "a coin and 2 gp which the spell consumes"
+          "material": "a coin and 2 gp which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "1 Minute"
@@ -2640,7 +2723,8 @@
       ],
       "access": [
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_jims_magic_missile",
@@ -2655,7 +2739,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "1 gp which the spell consumes"
+          "material": "1 gp which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -2668,7 +2753,15 @@
       ],
       "access": [
         "sl_wizard"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "2d4",
+          "level": 1,
+          "effect": "force"
+        }
+      ],
+      "check": "attack"
     },
     {
       "id": "s_kinetic_jaunt",
@@ -2809,15 +2902,15 @@
       ],
       "description": [
         "You create a lash of lightning energy that strikes at one creature of your choice that you can see within 15 feet of you. The target must succeed on a Strength saving throw or be pulled up to 10 feet in a straight line toward you and then take 1d8 lightning damage if it is within 5 feet of you.",
-        "Cantrip Upgrade: This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).",
-        "Source:\tTasha's Cauldron of Everything p. 107, Sword Coast Adventurer's Guide p. 143"
+        "Cantrip Upgrade: This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8)."
       ],
       "access": [
         "sl_artificer",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_maddening_darkness",
@@ -2850,7 +2943,8 @@
       "access": [
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_maelstrom",
@@ -2879,12 +2973,12 @@
         }
       ],
       "description": [
-        "A swirling mass of 5-foot-deep water appears in a 30-foot radius centered on a point you can see within range. The point must be on the ground or in a body of water. Until the spell ends, that area is difficult terrain, and any creature that starts its turn there must succeed on a Strength saving throw or take 6d6 bludgeoning damage and be pulled 10 feet toward the center.",
-        "Source:\tXanathar's Guide to Everything p. 160, Elemental Evil Player's Companion p. 20"
+        "A swirling mass of 5-foot-deep water appears in a 30-foot radius centered on a point you can see within range. The point must be on the ground or in a body of water. Until the spell ends, that area is difficult terrain, and any creature that starts its turn there must succeed on a Strength saving throw or take 6d6 bludgeoning damage and be pulled 10 feet toward the center."
       ],
       "access": [
         "sl_druid"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_magic_stone",
@@ -2910,14 +3004,14 @@
         }
       ],
       "description": [
-        "You touch one to three pebbles and imbue them with magic. You or someone else can make a ranged spell attack with one of the pebbles by throwing it or hurling it with a sling. If thrown, a pebble has a range of 60 feet. If someone else attacks with a pebble, that attacker adds your spellcasting ability modifier, not the attacker's, to the attack roll. On a hit, the target takes bludgeoning damage equal to 1d6 + your spellcasting ability modifier. Whether the attack hits or misses, the spell then ends on the stone. If you cast this spell again, the spell ends on any pebbles still affected by your previous casting.",
-        "Source:\tXanathar's Guide to Everything p. 160, Elemental Evil Player's Companion p. 20"
+        "You touch one to three pebbles and imbue them with magic. You or someone else can make a ranged spell attack with one of the pebbles by throwing it or hurling it with a sling. If thrown, a pebble has a range of 60 feet. If someone else attacks with a pebble, that attacker adds your spellcasting ability modifier, not the attacker's, to the attack roll. On a hit, the target takes bludgeoning damage equal to 1d6 + your spellcasting ability modifier. Whether the attack hits or misses, the spell then ends on the stone. If you cast this spell again, the spell ends on any pebbles still affected by your previous casting."
       ],
       "access": [
         "sl_druid",
         "sl_warlock",
         "sl_artificer"
-      ]
+      ],
+      "check": "attack"
     },
     {
       "id": "s_mass_polymorph",
@@ -2946,7 +3040,8 @@
         "sl_bard",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_maximilians_earthen_grasp",
@@ -2976,13 +3071,13 @@
       ],
       "description": [
         "You choose a 5-foot-square unoccupied space on the ground that you can see within range. A Medium hand made from compacted soil rises there and reaches for one creature you can see within 5 feet of it. The target must make a Strength saving throw. On a failed save, the target takes 2d6 bludgeoning damage and is restrained for the spell's duration. As an action, you can cause the hand to crush the restrained target, which must make a Strength saving throw. The target takes 2d6 bludgeoning damage on a failed save, or half as much damage on a successful one. To break out, the restrained target can use its action to make a Strength check against your spell save DC. On a success, the target escapes and is no longer restrained by the hand. As an action, you can cause the hand to reach for a different creature or to move to a different unoccupied space within range. The hand releases a restrained target if you do either.",
-        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
-        "Source:\tXanathar's Guide to Everything p. 161, Elemental Evil Player's Companion p. 20"
+        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_melfs_minute_meteors",
@@ -3012,13 +3107,13 @@
       ],
       "description": [
         "You create six tiny meteors in your space. They float in the air and orbit you for the spell's duration. When you cast the spell—and as a bonus action on each of your turns thereafter—you can expend one or two of the meteors, sending them streaking toward a point or points you choose within 120 feet of you. Once a meteor reaches its destination or impacts against a solid surface, the meteor explodes. Each creature within 5 feet of the point where the meteor explodes must make a Dexterity saving throw. A creature takes 2d6 fire damage on a failed save, or half as much damage on a successful one.",
-        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the number of meteors created increases by two for each slot level above 3rd.",
-        "Source:\tXanathar's Guide to Everything p. 161, Elemental Evil Player's Companion p. 20"
+        "At Higher Levels: When you cast this spell using a spell slot of 4th level or higher, the number of meteors created increases by two for each slot level above 3rd."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_mental_prison",
@@ -3046,7 +3141,21 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "rolls": [
+        {
+          "formula": "5d10",
+          "level": 6,
+          "effect": "psychic"
+        },
+        {
+          "formula": "10d10",
+          "description": "Leaving the Prison",
+          "level": 6,
+          "effect": "psychic"
+        }
+      ],
+      "check": "int"
     },
     {
       "id": "s_mighty_fortress",
@@ -3061,7 +3170,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a diamond worth at least 500 gp, which the spell consumes"
+          "material": "a diamond worth at least 500 gp, which the spell consumes",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Instantaneous"
@@ -3096,8 +3206,7 @@
         "• If you target an area of loose earth, you can instantaneously excavate it, move it along the ground, and deposit it up to 5 feet away. This movement doesn't involve enough force to cause damage.",
         "• You cause shapes, colors, or both to appear on the dirt or stone, spelling out words, creating images, or shaping patterns. The changes last for 1 hour.",
         "• If the dirt or stone you target is on the ground, you cause it to become difficult terrain. Alternatively, you can cause the ground to become normal terrain if it is already difficult terrain. This change lasts for 1 hour.",
-        "If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.",
-        "Source:\tXanathar's Guide to Everything p. 162, Elemental Evil Player's Companion p. 21"
+        "If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action."
       ],
       "access": [
         "sl_druid",
@@ -3162,7 +3271,8 @@
         "sl_bard",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_negative_energy_flood",
@@ -3193,7 +3303,8 @@
       "access": [
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_power_word_pain",
@@ -3219,7 +3330,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_primal_savagery",
@@ -3266,7 +3378,8 @@
       ],
       "access": [
         "sl_druid"
-      ]
+      ],
+      "check": "attack"
     },
     {
       "id": "s_primordial_ward",
@@ -3288,8 +3401,7 @@
         }
       },
       "description": [
-        "You have resistance to acid, cold, fire, lightning, and thunder damage for the spell's duration. When you take damage of one of those types, you can use your reaction to gain immunity to that type of damage, including against the triggering damage. If you do so, the resistances end, and you have the immunity until the end of your next turn, at which time the spell ends.",
-        "Source:\tXanathar's Guide to Everything p. 163, Elemental Evil Player's Companion p. 21"
+        "You have resistance to acid, cold, fire, lightning, and thunder damage for the spell's duration. When you take damage of one of those types, you can use your reaction to gain immunity to that type of damage, including against the triggering damage. If you do so, the resistances end, and you have the immunity until the end of your next turn, at which time the spell ends."
       ],
       "access": [
         "sl_druid"
@@ -3326,7 +3438,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "int"
     },
     {
       "id": "s_pyrotechnics",
@@ -3350,15 +3463,15 @@
         "Choose an area of nonmagical flame that you can see and that fits within a 5-foot cube within range. You can extinguish the fire in that area, and you create either fireworks or smoke when you do so.",
         "Fireworks: The target explodes with a dazzling display of colors. Each creature within 10 feet of the target must succeed on a Constitution saving throw or become blinded until the end of your next turn.",
         "Smoke: Thick black smoke spreads out from the target in a 20-foot radius, moving around corners. The area of the smoke is heavily obscured. The smoke persists for 1 minute or until a strong wind disperses it.",
-        "Blinded:\n• A blinded creature can't see and automatically fails any ability check that requires sight.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.",
-        "Source:\tXanathar's Guide to Everything p. 163, Elemental Evil Player's Companion p. 21"
+        "Blinded:\n• A blinded creature can't see and automatically fails any ability check that requires sight.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage."
       ],
       "access": [
         "sl_bard",
         "sl_sorcerer",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_raulothims_psychic_lance",
@@ -3418,7 +3531,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "int"
     },
     {
       "id": "s_rimes_binding_ice",
@@ -3487,7 +3601,8 @@
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_scatter",
@@ -3513,7 +3628,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "wis"
     },
     {
       "id": "s_shadow_blade",
@@ -3579,7 +3695,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "an undead eyeball encased in a gem worth at least 150 gp"
+          "material": "an undead eyeball encased in a gem worth at least 150 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -3622,8 +3739,7 @@
         "• You cause the water to form into simple shapes and animate at your direction. This change lasts for 1 hour.",
         "• You change the water's color or opacity. The water must be changed in the same way throughout. This change lasts for 1 hour.",
         "• You freeze the water, provided that there are no creatures in it. The water unfreezes in 1 hour.",
-        "If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.",
-        "Source:\tXanathar's Guide to Everything p. 164, Elemental Evil Player's Companion p. 21, Explorer's Guide to Wildemount"
+        "If you cast this spell multiple times, you can have no more than two of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action."
       ],
       "access": [
         "sl_druid",
@@ -3663,7 +3779,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_silvery_barbs",
@@ -3741,8 +3858,7 @@
       },
       "ritual": true,
       "description": [
-        "You cause up to ten words to form in a part of the sky you can see. The words appear to be made of cloud and remain in place for the spell's duration. The words dissipate when the spell ends. A strong wind can disperse the clouds and end the spell early.",
-        "Source:\tXanathar's Guide to Everything p. 165, Elemental Evil Player's Companion p. 22"
+        "You cause up to ten words to form in a part of the sky you can see. The words appear to be made of cloud and remain in place for the spell's duration. The words dissipate when the spell ends. A strong wind can disperse the clouds and end the spell early."
       ],
       "access": [
         "sl_bard",
@@ -3778,7 +3894,8 @@
         "sl_ranger",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_snillocs_snowball_swarm",
@@ -3843,13 +3960,13 @@
       ],
       "description": [
         "A flurry of magic snowballs erupts from a point you choose within range. Each creature in a 5-foot-radius sphere centered on that point must make a Dexterity saving throw. A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.",
-        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.",
-        "Source:\tXanathar's Guide to Everything p. 165, Elemental Evil Player's Companion p. 22"
+        "At Higher Levels: When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_soul_cage",
@@ -3864,7 +3981,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a tiny silver cage worth 100 gp"
+          "material": "a tiny silver cage worth 100 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "8 Hours"
@@ -3900,7 +4018,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a gilded playing card worth at least 400 gp and depicting an avatar of death"
+          "material": "a gilded playing card worth at least 400 gp and depicting an avatar of death",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Hour",
@@ -3991,35 +4110,43 @@
       "rolls": [
         {
           "formula": "2d10",
-          "description": "2"
+          "level": 2,
+          "effect": "force"
         },
         {
           "formula": "3d10",
-          "description": "3"
+          "level": 3,
+          "effect": "force"
         },
         {
           "formula": "4d10",
-          "description": "4"
+          "level": 4,
+          "effect": "force"
         },
         {
           "formula": "5d10",
-          "description": "5"
+          "level": 5,
+          "effect": "force"
         },
         {
           "formula": "6d10",
-          "description": "6"
+          "level": 6,
+          "effect": "force"
         },
         {
           "formula": "7d10",
-          "description": "7"
+          "level": 7,
+          "effect": "force"
         },
         {
           "formula": "8d10",
-          "description": "8"
+          "level": 8,
+          "effect": "force"
         },
         {
           "formula": "9d10",
-          "description": "9"
+          "level": 9,
+          "effect": "force"
         }
       ],
       "description": [
@@ -4032,7 +4159,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_storm_sphere",
@@ -4063,17 +4191,67 @@
           "formula": "4d6",
           "description": "Lightning Damage",
           "level": 4
+        },
+        {
+          "formula": "3d6",
+          "description": "Bludgeoning Damage",
+          "level": 5
+        },
+        {
+          "formula": "5d6",
+          "description": "Lightning Damage",
+          "level": 5
+        },
+        {
+          "formula": "4d6",
+          "description": "Bludgeoning Damage",
+          "level": 6
+        },
+        {
+          "formula": "6d6",
+          "description": "Lightning Damage",
+          "level": 6
+        },
+        {
+          "formula": "5d6",
+          "description": "Bludgeoning Damage",
+          "level": 7
+        },
+        {
+          "formula": "7d6",
+          "description": "Lightning Damage",
+          "level": 7
+        },
+        {
+          "formula": "6d6",
+          "description": "Bludgeoning Damage",
+          "level": 8
+        },
+        {
+          "formula": "8d6",
+          "description": "Lightning Damage",
+          "level": 8
+        },
+        {
+          "formula": "7d6",
+          "description": "Bludgeoning Damage",
+          "level": 9
+        },
+        {
+          "formula": "9d6",
+          "description": "Lightning Damage",
+          "level": 9
         }
       ],
       "description": [
         "A 20-foot-radius sphere of whirling air springs into existence, centered on a point you choose within range. The sphere remains for the spell's duration. Each creature in the sphere when it appears or that ends its turn there must succeed on a Strength saving throw or take 2d6 bludgeoning damage. The sphere's space is difficult terrain. Until the spell ends, you can use a bonus action on each of your turns to cause a bolt of lightning to leap from the center of the sphere toward one creature you choose within 60 feet of the center. Make a ranged spell attack. You have advantage on the attack roll if the target is in the sphere. On a hit, the target takes 4d6 lightning damage. Creatures within 30 feet of the sphere have disadvantage on Wisdom (Perception) checks made to listen.",
-        "At Higher Levels: When you cast this spell using a spell slot of 5th level or higher, the damage for each of its effects increases by 1d6 for each slot level above 4th.",
-        "Source:\tXanathar's Guide to Everything p. 166, Elemental Evil Player's Companion p. 22"
+        "At Higher Levels: When you cast this spell using a spell slot of 5th level or higher, the damage for each of its effects increases by 1d6 for each slot level above 4th."
       ],
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_summon_greater_demon",
@@ -4107,7 +4285,8 @@
       "access": [
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "cha"
     },
     {
       "id": "s_summon_lesser_demons",
@@ -4153,7 +4332,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "tears inside a gem worth at least 300 gp"
+          "material": "tears inside a gem worth at least 300 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Hour",
@@ -4210,15 +4390,15 @@
       ],
       "description": [
         "You create a momentary circle of spectral blades that sweep around you. All other creatures within 5 feet of you must succeed on a Dexterity saving throw or take 1d6 force damage",
-        "Cantrip Upgrade: This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
-        "Source:\tTasha's Cauldron of Everything p. 115, Sword Coast Adventurer's Guide p. 143"
+        "Cantrip Upgrade: This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6)."
       ],
       "access": [
         "sl_artificer",
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_tashas_caustic_brew",
@@ -4295,7 +4475,8 @@
         "sl_artificer",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_tashas_mind_whip",
@@ -4327,7 +4508,8 @@
       "access": [
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "int"
     },
     {
       "id": "s_tashas_otherworldly_guise",
@@ -4342,7 +4524,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "an object engraved with a symbol of the Outer Planes, worth at least 500 gp"
+          "material": "an object engraved with a symbol of the Outer Planes, worth at least 500 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "Concentration, up to 1 Minute",
@@ -4377,7 +4560,8 @@
         "components": {
           "verbal": true,
           "somatic": true,
-          "material": "a holy symbol worth at least 5 gp"
+          "material": "a holy symbol worth at least 5 gp",
+          "costlyMaterial": true
         },
         "duration": {
           "description": "24 Hours"
@@ -4394,7 +4578,8 @@
       ],
       "access": [
         "sl_cleric"
-      ]
+      ],
+      "check": "cha"
     },
     {
       "id": "s_tensers_transformation",
@@ -4498,7 +4683,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_tidal_wave",
@@ -4527,14 +4713,14 @@
       ],
       "description": [
         "You conjure up a wave of water that crashes down on an area within range. The area can be up to 30 feet long, up to 10 feet wide, and up to 10 feet tall. Each creature in that area must make a Dexterity saving throw. On a failed save, a creature takes 4d8 bludgeoning damage and is knocked prone. On a successful save, a creature takes half as much damage and isn't knocked prone. The water then spreads out across the ground in all directions, extinguishing unprotected flames in its area and within 30 feet of it, and then it vanishes.",
-        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.",
-        "Source:\tXanathar's Guide to Everything p. 168, Elemental Evil Player's Companion p. 22"
+        "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_tiny_servant",
@@ -4592,14 +4778,14 @@
         "You choose an area of stone or mud that you can see that fits within a 40-foot cube and is within range, and choose one of the following effects.",
         "Transmute Rock to Mud: Nonmagical rock of any sort in the area becomes an equal volume of thick, flowing mud that remains for the spell's duration. The ground in the spell's area becomes muddy enough that creatures can sink into it. Each foot that a creature moves through the mud costs 4 feet of movement, and any creature on the ground when you cast the spell must make a Strength saving throw. A creature must also make the saving throw when it moves into the area for the first time on a turn or ends its turn there. On a failed save, a creature sinks into the mud and is restrained, though it can use an action to end the restrained condition on itself by pulling itself free of the mud. If you cast the spell on a ceiling, the mud falls. Any creature under the mud when it falls must make a Dexterity saving throw. A creature takes 4d8 bludgeoning damage on a failed save, or half as much damage on a successful one.",
         "Transmute Mud to Rock: Nonmagical mud or quicksand in the area no more than 10 feet deep transforms into soft stone for the spell's duration. Any creature in the mud when it transforms must make a Dexterity saving throw. On a successful save, a creature is shunted safely to the surface in an unoccupied space. On a failed save, a creature becomes restrained by the rock. A restrained creature, or another creature within reach, can use an action to try to break the rock by succeeding on a DC 20 Strength check or by dealing damage to it. The rock has AC 15 and 25 hit points, and it is immune to poison and psychic damage.",
-        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
-        "Source:\tXanathar's Guide to Everything p. 169, Elemental Evil Player's Companion p. 22"
+        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws."
       ],
       "access": [
         "sl_druid",
         "sl_wizard",
         "sl_artificer"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_vortex_warp",
@@ -4627,7 +4813,8 @@
         "sl_artificer",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_wall_of_light",
@@ -4685,7 +4872,8 @@
         "sl_sorcerer",
         "sl_warlock",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_wall_of_sand",
@@ -4709,8 +4897,7 @@
       },
       "description": [
         "You create a wall of swirling sand on the ground at a point you can see within range. You can make the wall up to 30 feet long, 10 feet high, and 10 feet thick, and it vanishes when the spell ends. It blocks line of sight but not movement. A creature is blinded while in the wall's space and must spend 3 feet of movement for every 1 foot it moves there.",
-        "Blinded:\n• A blinded creature can't see and automatically fails any ability check that requires sight.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.",
-        "Source:\tXanathar's Guide to Everything p. 170, Elemental Evil Player's Companion p. 23"
+        "Blinded:\n• A blinded creature can't see and automatically fails any ability check that requires sight.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage."
       ],
       "access": [
         "sl_wizard"
@@ -4737,8 +4924,7 @@
         }
       },
       "description": [
-        "You create a wall of water on the ground at a point you can see within range. You can make the wall up to 30 feet long, 10 feet high, and 1 foot thick, or you can make a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall vanishes when the spell ends. The wall's space is difficult terrain. Any ranged weapon attack that enters the wall's space has disadvantage on the attack roll, and fire damage is halved if the fire effect passes through the wall to reach its target. Spells that deal cold damage that pass through the wall cause the area of the wall they pass through to freeze solid (at least a 5-foot-square section is frozen). Each 5-foot-square frozen section has AC 5 and 15 hit points. Reducing a frozen section to 0 hit points destroys it. When a section is destroyed, the wall's water doesn't fill it.",
-        "Source:\tXanathar's Guide to Everything p. 170, Elemental Evil Player's Companion p. 23, Volo's Guide to Monsters p. 116, Mythic Odysseys of Theros"
+        "You create a wall of water on the ground at a point you can see within range. You can make the wall up to 30 feet long, 10 feet high, and 1 foot thick, or you can make a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall vanishes when the spell ends. The wall's space is difficult terrain. Any ranged weapon attack that enters the wall's space has disadvantage on the attack roll, and fire damage is halved if the fire effect passes through the wall to reach its target. Spells that deal cold damage that pass through the wall cause the area of the wall they pass through to freeze solid (at least a 5-foot-square section is frozen). Each 5-foot-square frozen section has AC 5 and 15 hit points. Reducing a frozen section to 0 hit points destroys it. When a section is destroyed, the wall's water doesn't fill it."
       ],
       "access": [
         "sl_druid",
@@ -4766,8 +4952,7 @@
       },
       "description": [
         "A strong wind (20 miles per hour) blows around you in a 10-foot radius and moves with you, remaining centered on you. The wind lasts for the spell's duration. The wind has the following effects:",
-        "• It deafened you and other creatures in its area.\n• It extinguishes unprotected flames in its area that are torch-sized or smaller.\n• It hedges out vapor, gas, and fog that can be dispersed by strong wind.\n• The area is difficult terrain for creatures other than you.\n• The attack rolls of ranged weapon attacks have disadvantage if the attacks pass in or out of the wind.",
-        "Source:\tXanathar's Guide to Everything p. 170, Elemental Evil Player's Companion p. 23"
+        "• It deafened you and other creatures in its area.\n• It extinguishes unprotected flames in its area that are torch-sized or smaller.\n• It hedges out vapor, gas, and fog that can be dispersed by strong wind.\n• The area is difficult terrain for creatures other than you.\n• The attack rolls of ranged weapon attacks have disadvantage if the attacks pass in or out of the wind."
       ],
       "access": [
         "sl_bard",
@@ -4828,14 +5013,14 @@
       "description": [
         "You conjure up a sphere of water with a 5-foot radius at a point you can see within range. The sphere can hover but no more than 10 feet off the ground. The sphere remains for the spell's duration. Any creature in the sphere's space must make a Strength saving throw. On a successful save, a creature is ejected from that space to the nearest unoccupied space of the creature's choice outside the sphere. A Huge or larger creature succeeds on the saving throw automatically, and a Large or smaller creature can choose to fail it. On a failed save, a creature is restrained by the sphere and is engulfed by the water. At the end of each of its turns, a restrained target can repeat the saving throw, ending the effect on itself on a success. The sphere can restrain as many as four Medium or smaller creatures or one Large creature. If the sphere restrains a creature that causes it to exceed this capacity, a random creature that was already restrained by the sphere falls out of it and lands prone in a space within 5 feet of it. As an action, you can move the sphere up to 30 feet in a straight line. If it moves over a pit, a cliff, or other drop-off, it safely descends until it is hovering 10 feet above the ground. Any creature restrained by the sphere moves with it. You can ram the sphere into creatures, forcing them to make the saving throw. When the spell ends, the sphere falls to the ground and extinguishes all normal flames within 30 feet of it. Any creature restrained by the sphere is knocked prone in the space where it falls. The water then vanishes.",
         "Prone:\n• A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n• The creature has disadvantage on attack rolls.\n• An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.",
-        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
-        "Source:\tXanathar's Guide to Everything p. 170, Elemental Evil Player's Companion p. 23"
+        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "str"
     },
     {
       "id": "s_whirlwind",
@@ -4868,14 +5053,14 @@
       ],
       "description": [
         "A whirlwind howls down to a point that you can see on the ground within range. The whirlwind is a 10-foot-radius, 30-foot-high cylinder centered on that point. Until the spell ends, you can use your action to move the whirlwind up to 30 feet in any direction along the ground. The whirlwind sucks up any Medium or smaller objects that aren't secured to anything and that aren't worn or carried by anyone. A creature must make a Dexterity saving throw the first time on a turn that it enters the whirlwind or that the whirlwind enters its space, including when the whirlwind first appears. A creature takes 10d6 bludgeoning damage on a failed save, or half as much damage on a successful one. In addition, a Large or smaller creature that fails the save must succeed on a Strength saving throw or become restrained in the whirlwind until the spell ends. When a creature starts its turn restrained by the whirlwind, the creature is pulled 5 feet higher inside it, unless the creature is at the top. A restrained creature moves with the whirlwind and falls when the spell ends, unless the creature has some means to stay aloft. A restrained creature can use an action to make a Strength or Dexterity check against your spell save DC. If successful, the creature is no longer restrained by the whirlwind and is hurled 3d6 × 10 feet away from it in a random direction.",
-        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
-        "Source:\tXanathar's Guide to Everything p. 171, Elemental Evil Player's Companion p. 24"
+        "Restrained:\n• A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws."
       ],
       "access": [
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_wither_and_bloom",
@@ -4938,7 +5123,8 @@
         "sl_druid",
         "sl_sorcerer",
         "sl_wizard"
-      ]
+      ],
+      "check": "con"
     },
     {
       "id": "s_wrath_of_nature",
@@ -4979,7 +5165,8 @@
       "access": [
         "sl_druid",
         "sl_ranger"
-      ]
+      ],
+      "check": "dex"
     },
     {
       "id": "s_zephyr_strike",

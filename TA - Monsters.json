@@ -25,7 +25,7 @@
         "value": 15
       },
       "hitPoints": {
-        "formula": "5d100"
+        "average": 500
       },
       "movement": {
         "swim": 40
@@ -68,7 +68,7 @@
       "actions": [
         {
           "id": "action_1",
-          "name": "Fire Canon",
+          "name": "Fire Cannon",
           "description": "Fires one Cannonball (2 Crew, One Round)"
         }
       ]
@@ -77,6 +77,7 @@
       "id": "m_intoner",
       "ruleset": "5.5e",
       "name": "Intoner",
+      "source": "Pointy Hat",
       "classification": {
         "size": "M",
         "type": "humanoid",
@@ -96,6 +97,9 @@
       },
       "hitPoints": {
         "formula": "30d8+90"
+      },
+      "movement": {
+        "walk": 30
       },
       "abilities": {
         "str": 11,
@@ -147,34 +151,37 @@
         {
           "id": "action_1",
           "name": "Magic Resistance",
-          "description": "The intoner has advantage on saving throws against\n\t\t\t\tspells and other magical effects."
+          "description": "The intoner has advantage on saving throws against spells and other magical effects."
         },
         {
           "id": "action_2",
           "name": "Phoenix Song",
-          "description": "A destroyed intoner gains a new body as long as its Magnum Opus is known.,If more than 10,000 people remember its Magnum Opus, it takes 1d10 days to reform;,if more than 1,000 people remember, it takes 1d8 weeks to reform;,if more than 100 people remember, it takes 1d6 months to reform;,if fewer than 99 people remember, it takes 1d4 years to reform.,The new body appears within 5 feet of the most recent person to hum or perform its\n\t\t\t\tMagnum Opus."
+          "description": "A destroyed intoner gains a new body as long as its Magnum Opus is known. If more than 10,000 people remember its Magnum Opus, it takes 1d10 days to reform; if more than 1,000 people remember, it takes 1d8 weeks to reform; if more than 100 people remember, it takes 1d6 months to reform; if fewer than 99 people remember, it takes 1d4 years to reform. The new body appears within 5 feet of the most recent person to hum or perform its Magnum Opus."
         },
         {
           "id": "action_3",
           "name": "Spellcasting",
-          "description": "The intoner casts one of the following spells, requiring no material components and using Charisma as its spellcasting ability (spell save DC 19, +11 to hit with spell attacks):\n\t\t\t\t&#x25CF;At will: minor illusion, prestidigitation, vicious mockery, charm person\n\t\t\t\t&#x25CF;3/day each: counterspell, cure wounds, shatter, suggestion,\tthunderwave (cast as a 3rd-level spell)\n\t\t\t\t&#x25CF;2/day each: confusion, dominate person, modify memory\n\t\t\t\t&#x25CF;1/day each: irresistible dance, mass suggestion, finger of death"
+          "description": "The intoner casts one of the following spells, requiring no material components and using Charisma as its spellcasting ability (spell save DC 19, +11 to hit with spell attacks):\n●At will: minor illusion, prestidigitation, vicious mockery, charm person\n●3/day each: counterspell, cure wounds, shatter, suggestion, thunderwave (cast as a 3rd-level spell)\n●2/day each: confusion, dominate person, modify memory\n●1/day each: irresistible dance, mass suggestion, finger of death"
         },
         {
           "id": "action_4",
           "name": "Standing Ovation",
-          "description": "The presence of the intoner&#x2019;s living phylacteries strengthens it. For each\tconscious creature within a 10-foot radius of the intoner that knows its Magnum\tOpus, the intoner gains +1 to its melee and spell attack rolls."
+          "description": "The presence of the intoner’s living phylacteries strengthens it. For each conscious creature within a 10-foot radius of the intoner that knows its Magnum Opus, the intoner gains +1 to its melee and spell attack rolls."
         },
         {
           "id": "action_5",
-          "name": "Concerto (Recharge 6).",
-          "description": "The intoner directs a creature friendly to the intoner with proficiency with a\n\t\t\t\tmusical instrument to perform its\n\t\t\t\tMagnum Opus, attempting to turn all within earshot into living phylacteries for the\n\t\t\t\tintoner. Until the end of the friendly creature&#x2019;s next turn, neither it nor\n\t\t\t\tthe intoner can take any actions or bonus actions. At the end of the chosen\n\t\t\t\tcreature&#x2019;s turn, all creatures that can hear it must make a DC 17 Wisdom\n\t\t\t\tsaving throw or become infected with the intoner&#x2019;s Magnum Opus, becoming part\n\t\t\t\tof its living phylactery."
+          "name": "Concerto (Recharge 6)",
+          "description": "The intoner directs a creature friendly to the intoner with proficiency with a musical instrument to perform its Magnum Opus, attempting to turn all within earshot into living phylacteries for the intoner. Until the end of the friendly creature’s next turn, neither it nor the intoner can take any actions or bonus actions. At the end of the chosen creature’s turn, all creatures that can hear it must make a DC 17 Wisdom saving throw or become infected with the intoner’s Magnum Opus, becoming part of its living phylactery.",
+          "recharge": {
+            "roll": 6
+          }
         }
       ],
       "actions": [
         {
           "id": "action_1",
           "name": "Siren Shriek",
-          "description": "Melee Spell Attack: +11 to hit, reach 5 ft., one creature. Hit: 10 (3d6) thunder\tdamage. The target must succeed on a DC 17 Wisdom saving throw or be compelled until the end of the intoner&#x2019;s next turn. While compelled by this effect, the\t\t\ttarget has disadvantage on attack rolls on the intoner, and can&#x2019;t willingly\n\t\t\t\t move away from it. If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Siren Shriek of all intoners for the next 24 hours",
+          "description": "Melee Spell Attack: +11 to hit, reach 5 ft., one creature. Hit: 10 (3d6) thunder damage. The target must succeed on a DC 17 Wisdom saving throw or be compelled until the end of the intoner’s next turn. While compelled by this effect, the target has disadvantage on attack rolls on the intoner, and can’t willingly move away from it. If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Siren Shriek of all intoners for the next 24 hours",
           "attack": {
             "toHit": 11,
             "reach": "5ft",
@@ -188,7 +195,7 @@
         {
           "id": "action_2",
           "name": "Charming Chorus",
-          "description": "The intoner targets one humanoid it can see within 30 feet of it. If the target\n\t\t\t\tcan hear the intoner, it must succeed on a DC\n\t\t\t\t17 Wisdom saving throw or be magically charmed. The charmed target obeys the\n\t\t\t\tintoner&#x2019;s verbal or telepathic commands. If the target suffers any harm or\n\t\t\t\treceives a suicidal command, it can repeat the saving throw, ending the effect on a\n\t\t\t\tsuccess. If the target successfully saves against the effect, or if the effect on it\n\t\t\t\tends, the target is immune to this intoner&#x2019;s Charm for the next 24 hours."
+          "description": "The intoner targets one humanoid it can see within 30 feet of it. If the target can hear the intoner, it must succeed on a DC 17 Wisdom saving throw or be magically charmed. The charmed target obeys the intoner’s verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this intoner’s Charm for the next 24 hours."
         }
       ],
       "spells": [
@@ -253,7 +260,7 @@
         {
           "id": "action_3",
           "name": "Choral Dirge (Costs 3 Actions).",
-          "description": "Each creature currently charmed by the intoner must make a DC 17 Constitution\n\t\t\t\tsaving throw, taking 36 (8d8) psychic damage on a failed save, or half as much\n\t\t\t\tdamage on a successful one and is no longer charmed. The targets&#x2019; hit point\n\t\t\t\tmaximum is reduced by an amount equal to the damage taken. This reduction lasts\n\t\t\t\tuntil the target finishes a long rest. The target dies if this effect reduces its\n\t\t\t\thit point maximum to 0.",
+          "description": "Each creature currently charmed by the intoner must make a DC 17 Constitution saving throw, taking 36 (8d8) psychic damage on a failed save, or half as much damage on a successful one and is no longer charmed. The targets’ hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
           "damage": {
             "roll": "8d8",
             "type": "psychic"
@@ -265,6 +272,7 @@
       "id": "m_skilled_crew",
       "ruleset": "5.5e",
       "name": "Skilled Crew",
+      "source": "Ghosts of Saltmarsh p. 247",
       "classification": {
         "size": "M",
         "type": "humanoid",
@@ -310,11 +318,6 @@
       ],
       "traits": [
         {
-          "id": "action_1",
-          "name": "Source",
-          "description": "Ghosts of Saltmarsh p. 247"
-        },
-        {
           "id": "action_2",
           "name": "Cargo Hauler",
           "description": "The bosun has advantage on Strength checks."
@@ -322,18 +325,18 @@
         {
           "id": "action_3",
           "name": "Sea Legs",
-          "description": "The bosun has advantage on ability checks and saving throws to resist being\n\t\t\t\tknocked prone."
+          "description": "The bosun has advantage on ability checks and saving throws to resist being knocked prone."
         }
       ],
       "actions": [
         {
           "id": "action_1",
           "name": "Light Hammer",
-          "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft., or range 20/60 ft., one\n\t\t\t\ttarget. Hit 5 (1d4+3) bludgeoning damage.",
+          "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft., or range 20/60 ft., one target. Hit 5 (1d4+3) bludgeoning damage.",
           "attack": {
             "toHit": 5,
             "reach": "5ft",
-            "range": "WeaponAttack:+5tohit",
+            "range": "20/60 ft",
             "melee": true,
             "ranged": true
           },
@@ -345,7 +348,7 @@
         {
           "id": "action_2",
           "name": "Hook",
-          "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit 7 (1d8+3) piercing\n\t\t\t\tdamage, and the target is grappled (escape DC 13).",
+          "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit 7 (1d8+3) piercing damage, and the target is grappled (escape DC 13).",
           "attack": {
             "toHit": 5,
             "reach": "5ft",

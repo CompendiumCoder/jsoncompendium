@@ -33,7 +33,17 @@
       ],
       "rolls": [
         {
-          "formula": "2d6"
+          "formula": "1d6"
+        }
+      ],
+      "effects": [
+        {
+          "type": "defense",
+          "mode": "damage_resistance",
+          "targets": [
+            "Fire",
+            "Cold"
+          ]
         }
       ],
       "description": [
@@ -46,6 +56,7 @@
       "id": "i_adventurers_belt",
       "ruleset": "5.5e",
       "name": "Adventurer's Belt",
+      "source": "Tarentha Arcana",
       "type": "Adventuring Gear",
       "rarity": "common",
       "weight": 5,
@@ -62,7 +73,7 @@
       "id": "i_armor_of_ambriel",
       "ruleset": "5.5e",
       "name": "Armor of Ambriel",
-      "source": "Tarantha Arcana",
+      "source": "Tarentha Arcana",
       "type": "Heavy Armor",
       "rarity": "legendary",
       "magical": true,
@@ -71,6 +82,20 @@
       "armor": {
         "ac": 19
       },
+      "spells": {
+        "s_fly": {
+          "uses": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "defense",
+          "mode": "damage_immunity",
+          "targets": [
+            "Necrotic"
+          ]
+        }
+      ],
       "description": [
         "A golden armor, over beautiful white chainmail made of Mithril.",
         "You're considered Proficient with this armour while wearing it. No AC bonus from Dexterity.",
@@ -113,6 +138,7 @@
       "id": "i_black_feather_pendant",
       "ruleset": "5.5e",
       "name": "Black Feather Pendant",
+      "source": "Tarentha Arcana",
       "type": "Adventuring Gear",
       "rarity": "uncommon",
       "weight": 1,
@@ -145,6 +171,11 @@
           "amount": 2
         }
       ],
+      "spells": {
+        "s_sunbeam": {
+          "uses": 1
+        }
+      },
       "description": [
         "Lathander's Blessing: Once per Long Rest, when your hit points are reduced to 0, you regain 2-12 hit points. Allies within 9m also regain 1-6 hit points.",
         "Lathander's Light: Sheds holy light in a 6m radius. In combat, fiends and undead standing in the light are Blinded, unlesss they succeed a Constitution Saving Throw.",
@@ -157,7 +188,7 @@
       "id": "i_bloodreaver",
       "ruleset": "5.5e",
       "name": "Bloodreaver",
-      "source": "Tarentha's Arcana",
+      "source": "Tarentha Arcana",
       "type": "Melee Weapon",
       "rarity": "rare",
       "magical": true,
@@ -209,6 +240,7 @@
       "id": "i_bracers_of_mutual_destruction",
       "ruleset": "5.5e",
       "name": "Bracers of Mutual Destruction",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "rare",
       "magical": true,
@@ -236,8 +268,13 @@
         "damageType": "B",
         "properties": [
           "M",
-          "2H"
+          "V"
         ]
+      },
+      "spells": {
+        "s_unseen_servant": {
+          "uses": 3
+        }
       },
       "description": [
         "Grants 3 charges per day of the spell: Unseen Servant",
@@ -302,6 +339,7 @@
       "id": "i_crystal_of_nephil_life",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Life)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -314,6 +352,7 @@
       "id": "i_crystal_of_nephil_matter",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Matter)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -326,6 +365,7 @@
       "id": "i_crystal_of_nephil_mind",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Mind)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -341,6 +381,7 @@
       "id": "i_crystal_of_nephil_nature",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Nature)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -356,6 +397,7 @@
       "id": "i_crystal_of_nephil_soul",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Soul)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -371,6 +413,7 @@
       "id": "i_crystal_of_nephil_space",
       "ruleset": "5.5e",
       "name": "Crystal of Nephil (Space)",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -423,6 +466,7 @@
       "id": "i_dagger_of_shock",
       "ruleset": "5.5e",
       "name": "Dagger of Shock",
+      "source": "Tarentha Arcana",
       "type": "Melee Weapon",
       "rarity": "uncommon",
       "magical": true,
@@ -587,6 +631,7 @@
       "id": "i_gold_ingot",
       "ruleset": "5.5e",
       "name": "Gold Ingot",
+      "source": "Tarentha Arcana",
       "type": "Currency",
       "rarity": "common",
       "weight": 27,
@@ -702,6 +747,7 @@
       "id": "i_helm_of_yurtrus",
       "ruleset": "5.5e",
       "name": "Helm of Yurtrus",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "rare",
       "magical": true,
@@ -711,7 +757,7 @@
         "damage": "2d4",
         "damageType": "P"
       },
-      "description": "This helm grants immunity to poison damage and the poisoned condition. It also bestows upon the wearer a bite attack which has a reach of 5 feet. \n\t\tYour proficiency bonus applies to the attack roll. On a hit, the target takes piercing damage equal to 2d4 + your Strength modifier and must succeed on a DC 14 Constitution saving throw or take 2d4 poison damage."
+      "description": "This helm grants immunity to poison damage and the poisoned condition. It also bestows upon the wearer a bite attack which has a reach of 5 feet. Your proficiency bonus applies to the attack roll. On a hit, the target takes piercing damage equal to 2d4 + your Strength modifier and must succeed on a DC 14 Constitution saving throw or take 2d4 poison damage."
     },
     {
       "id": "i_key_tana",
@@ -791,6 +837,15 @@
           "formula": "2d8"
         }
       ],
+      "effects": [
+        {
+          "type": "defense",
+          "mode": "damage_resistance",
+          "targets": [
+            "Lightning"
+          ]
+        }
+      ],
       "description": [
         "Forged by Shakiko MacLeod in lightning. It releases small, harmless lightning bolts periodically after slaying a creature.",
         "Upon killing a creature, receive an extra 100XP.",
@@ -827,7 +882,8 @@
       "weight": 6,
       "weapon": {
         "damage": "1d6",
-        "damageType": "P"
+        "damageType": "P",
+        "range": "80/320"
       },
       "modifiers": [
         {
@@ -848,6 +904,7 @@
       "id": "i_necklace_of_loss",
       "ruleset": "5.5e",
       "name": "Necklace of Loss",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "artifact",
       "magical": true,
@@ -862,6 +919,7 @@
       "id": "i_necklace_of_stoneskin",
       "ruleset": "5.5e",
       "name": "Necklace of Stoneskin",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -970,8 +1028,7 @@
         "damage": "1d6+2",
         "damageType": "P",
         "properties": [
-          "L",
-          "V"
+          "L"
         ]
       },
       "modifiers": [
@@ -986,6 +1043,7 @@
       "id": "i_ring_of_dragon_riding",
       "ruleset": "5.5e",
       "name": "Ring of Dragon Riding",
+      "source": "Tarentha Arcana",
       "type": "Ring",
       "rarity": "very rare",
       "magical": true,
@@ -998,6 +1056,7 @@
       "id": "i_ring_of_fire",
       "ruleset": "5.5e",
       "name": "Ring of Fire",
+      "source": "Tarentha Arcana",
       "type": "Ring",
       "rarity": "rare",
       "magical": true,
@@ -1010,6 +1069,7 @@
       "id": "i_ring_of_tracking",
       "ruleset": "5.5e",
       "name": "Ring of Tracking",
+      "source": "Tarentha Arcana",
       "type": "Ring",
       "rarity": "uncommon",
       "magical": true,
@@ -1023,6 +1083,7 @@
       "id": "i_rock_of_healing",
       "ruleset": "5.5e",
       "name": "Rock of Healing",
+      "source": "Tarentha Arcana",
       "type": "Ring",
       "rarity": "uncommon",
       "magical": true,
@@ -1038,6 +1099,7 @@
       "id": "i_scroll_of_divinity",
       "ruleset": "5.5e",
       "name": "Scroll of Divinity",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "common",
       "magical": true,
@@ -1055,7 +1117,7 @@
       "id": "i_scythe_of_ghouls",
       "ruleset": "5.5e",
       "name": "Scythe of Ghouls",
-      "source": "Tarentha's Arcana",
+      "source": "Tarentha Arcana",
       "type": "Melee Weapon",
       "rarity": "rare",
       "magical": true,
@@ -1104,6 +1166,12 @@
           "amount": 1
         }
       ],
+      "spells": {
+        "s_aid": {
+          "uses": 1,
+          "level": 3
+        }
+      },
       "description": [
         "While holding this shield, you have a +1 bonus to AC. This bonus is in addition to the shield's normal bonus to AC.",
         "Grants Aid (Level 3 Abjuration spell) once per Long Rest."
@@ -1113,6 +1181,7 @@
       "id": "i_sir_bearrington",
       "ruleset": "5.5e",
       "name": "Sir Bearrington",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
@@ -1187,9 +1256,19 @@
       "magical": true,
       "attunement": true,
       "weight": 6,
+      "proficiency": "martial, longbow",
       "weapon": {
         "damage": "1d8+1",
-        "damageType": "P"
+        "damageType": "P",
+        "range": "150/600",
+        "properties": [
+          "M",
+          "A",
+          "H",
+          "2H"
+        ],
+        "mastery": "Slow",
+        "ammo": "arrow"
       },
       "description": "Arcane Vehemence: Once per Short Rest, you regain a Level 1 spell slot when you land a Critical Hit with the Spellthief."
     },
@@ -1201,6 +1280,7 @@
       "type": "Staff",
       "rarity": "rare",
       "magical": true,
+      "attunement": true,
       "weight": 5,
       "weapon": {
         "damage": "1d6",
@@ -1208,7 +1288,7 @@
         "damageType": "B",
         "properties": [
           "M",
-          "2H"
+          "V"
         ]
       },
       "modifiers": [
@@ -1226,6 +1306,15 @@
           "formula": "1d8 + 8"
         }
       ],
+      "spells": {
+        "s_create_undead": {
+          "uses": 1
+        },
+        "s_spare_the_dying": {
+          "uses": 1,
+          "note": "Cast by the staff itself when the wielder drops to 0 HP"
+        }
+      },
       "description": [
         "The staff is made of bones and glows a eerily pale blue, with a faint scent of death.",
         "The Staff deals an extra necrotic damage of 1d8.",
@@ -1249,8 +1338,7 @@
         "damage": "1d6",
         "damageType": "S",
         "properties": [
-          "M",
-          "V"
+          "M"
         ]
       },
       "modifiers": [
@@ -1301,6 +1389,7 @@
       "id": "i_tome_of_the_lich",
       "ruleset": "5.5e",
       "name": "Tome of the Lich",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "artifact",
       "magical": true,
@@ -1320,6 +1409,7 @@
       "id": "i_tome_of_undead",
       "ruleset": "5.5e",
       "name": "Tome of Undead",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "very rare",
       "magical": true,
@@ -1348,6 +1438,7 @@
       "id": "i_wand_of_tomato_throwing",
       "ruleset": "5.5e",
       "name": "Wand of Tomato Throwing",
+      "source": "Tarentha Arcana",
       "type": "Wondrous Item",
       "rarity": "uncommon",
       "magical": true,
