@@ -27,6 +27,19 @@ function withDatabase(run) {
   try { return run(db); } finally { db.close(); }
 }
 
+// Features are numbered per class ("level_3_feature_7"), and a pick is saved under the number of its feature.
+// Two classes with a pick under the same number would overwrite each other's: give one of them its own "id".
+for (const [file, document] of documents) {
+  const owners = new Map();
+  for (const entry of document.classes ?? []) for (const { features = [] } of entry.levels ?? []) for (const feature of features)
+    (feature.choices ?? []).forEach((choice, index) => {
+      if (["weapon_mastery", "expertise", "feat"].includes(choice.kind)) return;
+      const key = `${entry.ruleset} ${choice.id ?? `${feature.id}:choice:${index}`}`, other = owners.get(key);
+      if (other && other !== entry.id) problem(file, `classes ${other} and ${entry.id} share the choice "${key}"`);
+      owners.set(key, entry.id);
+    });
+}
+
 // Every file must import on top of what it says it needs, and need no more than that.
 for (const file of files) {
   withDatabase((db) => {
@@ -66,6 +79,9 @@ for (const file of files) {
         if (attack?.range && !/^\d+(\/\d+)? ft$/.test(attack.range)) problem(file, `${name} ${action} has the range "${attack.range}"`);
       }
       if (!entry.source && ["spells", "monsters", "items", "feats", "backgrounds"].includes(category)) noSource += 1;
+      // "Intelligence, Wisdom, or Charisma is your spellcasting ability (choose when you select this feat)."
+      if (category === "feats" && /Intelligence, Wisdom, or Charisma is your spellcasting ability/.test(entry.description) && !entry.mechanics?.spellcastingAbilityFromChoiceId)
+        problem(file, `${name} does not let the player choose its spellcasting ability`);
       // Every Artificer subclass has its own spells that are always prepared.
       if (category === "classes" && entry.id === "c_artificer") {
         const lists = new Set(entry.levels.flatMap((level) => level.features ?? []).filter((feature) => feature.preparedSpellProgression).map((feature) => feature.subclass));
