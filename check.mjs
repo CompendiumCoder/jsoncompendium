@@ -15,8 +15,16 @@ const { importNativeCompendiumDocument, previewNativeCompendiumDocument, parseNa
 
 const { lostFields } = await load("server/src/services/compendium/lostFields.ts");
 
-const { bases, needs, withoutSource } = JSON.parse(fs.readFileSync(path.join(folder, "import-order.json"), "utf8"));
-const files = [...bases, ...fs.readdirSync(folder).filter((file) => file.endsWith(".json") && file !== "import-order.json" && !bases.includes(file)).sort()];
+// The two rulebooks are imported first.
+const bases = ["WotC_2024_only.json", "WotC_5e_Combined.json"];
+// Files that only import after another one.
+const needs = {
+  "5e_spells_to_5.5e.json": ["WotC_2024_only.json"],
+  "TA - Monsters.json": ["WotC_2024_only.json"],
+};
+// How many entries are known to have no source.
+const withoutSource = { "WotC_2024_only.json": 25 };
+const files = [...bases, ...fs.readdirSync(folder).filter((file) => file.endsWith(".json") && !bases.includes(file)).sort()];
 const documents = new Map(files.map((file) => [file, JSON.parse(fs.readFileSync(path.join(folder, file), "utf8"))]));
 const problems = [];
 const problem = (file, text) => problems.push(`${file}: ${text}`);

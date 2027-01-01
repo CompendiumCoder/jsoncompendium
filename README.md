@@ -20,4 +20,4 @@ Importing a file again changes only the entries that differ. When two files hold
 node compendium/check.mjs
 ```
 
-Run this from the folder that holds both `compendium` and `beholden` after changing a file. It imports everything into an empty database in memory, never into your own, and lists what is wrong. `import-order.json` tells it which files need another one first, and how many entries are known to have no source.
+Run this from the folder that holds both `compendium` and `beholden` after changing a file. It imports everything into an empty database in memory, never into your own, and lists what is wrong. The top of the script lists which files need another one first, and how many entries are known to have no source.
